@@ -240,8 +240,8 @@ const articleContent: ArticleContent = {
       a: "Low-carb dining can affect how medications like insulin or sulfonylureas work, so monitoring is essential. If you are on glucose-lowering drugs, watch your readings closely and discuss any changes with your clinician. Adjustments to medication doses should only happen under professional guidance — never on your own.",
     },
     {
-      q: "Can low-carb restaurant dining reverse type 2 diabetes?",
-      a: "Some studies suggest that sustained carbohydrate restriction may lead to remission in a subset of people with type 2 diabetes, but the evidence is limited and often short-term. Long-term data are needed to confirm whether low-carb dining alone can reverse the condition for all patients. It is best understood as one component of a broader management plan.",
+      q: "Can low-carb restaurant dining improve type 2 diabetes?",
+      a: "Some studies suggest that sustained carbohydrate restriction may lead to remission in a subset of people with type 2 diabetes, but the evidence is limited and often short-term. Long-term data are needed to confirm whether low-carb dining alone can improve the condition for all patients. It is best understood as one component of a broader management plan.",
     },
     {
       q: "How strictly do I need to follow a low-carb approach when dining out?",
@@ -834,19 +834,19 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
                 Main Pillar Guide
               </p>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Dining Out Is One Pillar. See the Complete 5-Pillar Reversal Protocol.
+                Dining Out Is One Pillar. See the Complete 5-Pillar Improvement Protocol.
               </h3>
               <p className="text-gray-700 mb-4">
                 Smart restaurant choices work best as part of a complete strategy — combined with
                 home cooking, intermittent fasting, exercise, targeted supplements, and sleep
-                optimization. Our 2026 reversal guide covers the full protocol backed by the DPP
+                optimization. Our 2026 improvement guide covers the full protocol backed by the DPP
                 Outcomes Study and ADA 2026 Standards of Care.
               </p>
               <Link
                 to="/blog/reverse-prediabetes-2026"
                 className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
               >
-                Read: How to Reverse Prediabetes in 2026 — The Complete Protocol
+                Read: How to Improve Prediabetes in 2026 — The Complete Protocol
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

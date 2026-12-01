@@ -46,7 +46,7 @@ const CATEGORY_CONFIG: Record<BlogCategoryKey, CategoryConfig> = {
   prediabetes: {
     title: 'Prediabetes Support',
     description:
-      'Understand prediabetes, recognize warning signs, and learn how to reverse it naturally',
+      'Understand prediabetes, recognize warning signs, and learn how to improve it naturally',
     icon: Heart,
     color: 'emerald',
   },
@@ -94,7 +94,7 @@ const CATEGORY_CONFIG: Record<BlogCategoryKey, CategoryConfig> = {
 const COMING_SOON: Record<BlogCategoryKey, Article[]> = {
   prediabetes: [
     { title: 'Coming Soon: Managing Prediabetes at Work', excerpt: 'Strategies for maintaining healthy habits in a busy work environment.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
-    { title: 'Coming Soon: Family Support & Accountability', excerpt: 'How to involve your loved ones in your reversal journey.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
+    { title: 'Coming Soon: Family Support & Accountability', excerpt: 'How to involve your loved ones in your improvement journey.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
   ],
   diet: [
     { title: 'Coming Soon: Meal Prep for Blood Sugar Success', excerpt: 'Easy meal prep strategies to stay consistent with your diet plan.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
@@ -231,7 +231,7 @@ const BlogPage = (): JSX.Element => {
               Prediabetes & Blood Sugar Insights
             </h1>
             <p className="text-lg md:text-xl max-w-2xl mx-auto text-teal-100">
-              Evidence-based guides to reverse prediabetes naturally and take
+              Evidence-based guides to improve prediabetes naturally and take
               control of your health
             </p>
           </div>
@@ -449,10 +449,10 @@ const BlogPage = (): JSX.Element => {
         <section className="bg-gradient-to-br from-emerald-600 to-teal-700 text-white py-16">
           <div className="container mx-auto px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold mb-4">
-              Ready to Reverse Your Prediabetes?
+              Ready to Improve Your Prediabetes?
             </h2>
             <p className="text-lg text-emerald-100 mb-8 max-w-2xl mx-auto">
-              Don&apos;t just read about it. Follow our complete 5-step reversal
+              Don&apos;t just read about it. Follow our complete 5-step improvement
               plan with nutrition, exercise, monitoring, supplements, and stress
               management.
             </p>

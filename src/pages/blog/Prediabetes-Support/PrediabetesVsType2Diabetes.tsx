@@ -34,12 +34,12 @@ import { FAQSection } from '@/components/FAQSection';
 // Expanded FAQ data (9 questions)
 const prediabetesFAQs = [
   {
-    question: "Can prediabetes be reversed?",
+    question: "Can prediabetes be improved?",
     answer: "Yes, absolutely. The Diabetes Prevention Program (DPP) study showed that intensive lifestyle intervention reduces progression to type 2 diabetes by 58%. Most people see significant improvements within 3-6 months with consistent diet, exercise, and weight loss changes."
   },
   {
     question: "What is the difference between prediabetes and type 2 diabetes?",
-    answer: "Prediabetes is a warning stage with elevated blood sugar (A1C 5.7-6.4%, fasting glucose 100-125 mg/dL). Type 2 diabetes is a diagnosis with higher readings (A1C ≥6.5%, fasting glucose ≥126 mg/dL). The key difference: prediabetes is reversible; type 2 requires lifelong management."
+    answer: "Prediabetes is a warning stage with elevated blood sugar (A1C 5.7-6.4%, fasting glucose 100-125 mg/dL). Type 2 diabetes is a diagnosis with higher readings (A1C ≥6.5%, fasting glucose ≥126 mg/dL). The key difference: prediabetes can often be improved; type 2 requires lifelong management."
   },
   {
     question: "If I have prediabetes, will I definitely get type 2 diabetes?",
@@ -54,8 +54,8 @@ const prediabetesFAQs = [
     answer: "Yes. About 80% of people with prediabetes don't realize they have it because prediabetes usually has no symptoms. The only way to know is through blood testing (fasting glucose, A1C, or glucose tolerance test)."
   },
   {
-    question: "How quickly can prediabetes be reversed?",
-    answer: "Most people see significant improvements within 2-4 weeks with committed lifestyle changes. Fasting glucose typically drops 5-12 mg/dL by week 4. Full reversal (return to normal A1C) often takes 3-6 months of consistent effort."
+    question: "How quickly can prediabetes be improved?",
+    answer: "Most people see significant improvements within 2-4 weeks with committed lifestyle changes. Fasting glucose typically drops 5-12 mg/dL by week 4. Significant improvement (return to normal A1C) often takes 3-6 months of consistent effort."
   },
   {
     question: "Do I need medication for prediabetes?",
@@ -86,7 +86,7 @@ const defaultRelatedArticles = [
   {
     toSlug: 'best-foods-blood-sugar',
     toTitle: 'The Best Foods for Blood Sugar Control: Complete Guide',
-    reason: 'Diet is the foundation of prediabetes reversal; these foods stabilize glucose levels naturally.',
+    reason: 'Diet is the foundation of prediabetes improvement; these foods stabilize glucose levels naturally.',
     relevanceScore: 0.92,
     placement: 'after-verdict'
   },
@@ -177,7 +177,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
     <>
       <SEO
         title="What Is Prediabetes vs. Type 2 Diabetes? A Complete Guide to the Differences, Risks, and Next Steps"
-        description="Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment—plus why one is reversible and the other requires lifelong management."
+        description="Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment—plus why one can often be improved and the other requires lifelong management."
         keywords="prediabetes vs type 2 diabetes, difference between prediabetes and diabetes, prediabetes, type 2 diabetes, diabetes prevention"
         image={prediabetesImage}
         url="/blog/prediabetes-vs-type2-diabetes"
@@ -267,7 +267,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="text-emerald-600 font-bold mr-2">•</span>
-                    <span><strong>Status:</strong> Warning stage (reversible)</span>
+                    <span><strong>Status:</strong> Warning stage (improvable)</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-emerald-600 font-bold mr-2">•</span>
@@ -312,7 +312,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
             <div className="mt-6 bg-white rounded-lg p-4 border-l-4 border-blue-500">
               <p className="text-gray-800">
-                <strong>🔑 The Critical Insight:</strong> Prediabetes is your body's final warning before type 2 diabetes becomes a lifelong condition. This window—where blood sugar is elevated but not yet causing damage—is your best opportunity to reverse course. Action now can prevent a lifetime of medication and health complications.
+                <strong>🔑 The Critical Insight:</strong> Prediabetes is your body's final warning before type 2 diabetes becomes a lifelong condition. This window—where blood sugar is elevated but not yet causing damage—is your best opportunity to improve your trajectory. Action now can prevent a lifetime of medication and health complications.
               </p>
             </div>
           </section>
@@ -327,7 +327,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-lg mb-6">
               <h3 className="text-xl font-bold text-yellow-900 mb-3">🟡 Prediabetes: The Yellow Light</h3>
               <p className="text-yellow-800">
-                Your blood sugar levels are elevated—higher than normal but not yet high enough to be classified as diabetes. Your body is sending a warning: "Something isn't working right with how I'm processing glucose." The good news? You can often reverse this entirely by changing course.
+                Your blood sugar levels are elevated—higher than normal but not yet high enough to be classified as diabetes. Your body is sending a warning: "Something isn't working right with how I'm processing glucose." The good news? You can often improve this entirely by changing course.
               </p>
             </div>
 
@@ -406,7 +406,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
               </div>
 
               <div className="bg-gradient-to-br from-emerald-50 to-green-50 border-2 border-emerald-400 rounded-xl p-6">
-                <h3 className="text-2xl font-bold text-emerald-900 mb-3">✅ The Reversibility Window</h3>
+                <h3 className="text-2xl font-bold text-emerald-900 mb-3">✅ The Improvement Window</h3>
                 <div className="space-y-2 text-sm text-emerald-800">
                   <p><strong>DPP Study Result:</strong> 58% reduction in diabetes progression with lifestyle changes</p>
                   <p><strong>Without Intervention:</strong> 30-40% progress to type 2 within 5 years</p>
@@ -420,7 +420,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-lg">
               <h3 className="text-xl font-bold text-amber-900 mb-3">📈 Why This Matters</h3>
               <p className="text-amber-800 mb-3">
-                The 2026 CDC report shows that diabetes and prediabetes affect nearly <strong>half of all American adults</strong>. Yet this crisis is largely preventable and reversible—especially at the prediabetes stage.
+                The 2026 CDC report shows that diabetes and prediabetes affect nearly <strong>half of all American adults</strong>. Yet this crisis is largely preventable and improvable—especially at the prediabetes stage.
               </p>
               <p className="text-amber-800">
                 <strong>Acting sooner helps more.</strong> If you're in the prediabetes category, starting lifestyle changes now gives you the best chance of seeing meaningful improvement within 3-6 months — but there's no fixed deadline after which change stops being worthwhile.
@@ -536,7 +536,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             </div>
 
             <div className="mb-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Can Type 2 Diabetes Be Reversed?</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Can Type 2 Diabetes Be Improved?</h3>
               <p className="text-gray-700 mb-4 leading-relaxed">
                 While type 2 diabetes is typically considered chronic, <strong>significant weight loss (15% or more)</strong> can lead to <strong>remission</strong> in many cases. The DiRECT trial demonstrated remission rates of 46% at one year with intensive dietary intervention.
               </p>
@@ -595,7 +595,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                   {[
                     { factor: 'A1C Range', prediabetes: '5.7%–6.4%', type2: '≥6.5%' },
                     { factor: 'Fasting Glucose', prediabetes: '100–125 mg/dL', type2: '≥126 mg/dL' },
-                    { factor: 'Reversibility', prediabetes: 'Highly reversible', type2: 'Manageable, remission possible' },
+                    { factor: 'Improvement', prediabetes: 'Highly improvable', type2: 'Manageable, remission possible' },
                     { factor: 'Primary Treatment', prediabetes: 'Lifestyle changes', type2: 'Medication + lifestyle' },
                     { factor: 'Typical Onset', prediabetes: 'Gradual, often silent', type2: 'Gradual, sometimes acute' },
                     { factor: 'Complication Risk', prediabetes: 'Elevated but not yet damaging', type2: 'Significantly elevated' },
@@ -631,7 +631,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
               <div className="bg-white border-l-4 border-orange-500 p-6 rounded-lg shadow-sm">
                 <h4 className="font-bold text-orange-900 mb-2">Stage 3: Prediabetes (Your Optimal Intervention Window)</h4>
-                <p className="text-gray-700">Pancreas struggles to keep up. Blood glucose rises above normal. This is when you can still reverse course completely with lifestyle changes. 58% reduction in progression with action.</p>
+                <p className="text-gray-700">Pancreas struggles to keep up. Blood glucose rises above normal. This is when you can still improve your trajectory completely with lifestyle changes. 58% reduction in progression with action.</p>
               </div>
 
               <div className="bg-white border-l-4 border-red-500 p-6 rounded-lg shadow-sm">
@@ -643,7 +643,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="mt-8 bg-gradient-to-r from-emerald-50 to-green-50 border-2 border-emerald-300 rounded-xl p-6">
               <p className="text-emerald-900 flex items-start">
                 <TrendingDown className="w-6 h-6 mr-3 text-emerald-600 flex-shrink-0 mt-0.5" />
-                <span><strong>Critical Insight:</strong> Most people spend years in Stage 2 and Stage 3 without knowing it. By the time they're diagnosed with type 2 diabetes (Stage 4), significant damage has often already begun. Early detection and intervention can stop—or even reverse—this progression.</span>
+                <span><strong>Critical Insight:</strong> Most people spend years in Stage 2 and Stage 3 without knowing it. By the time they're diagnosed with type 2 diabetes (Stage 4), significant damage has often already begun. Early detection and intervention can stop—or even improve—this progression.</span>
               </p>
             </div>
           </section>
@@ -655,7 +655,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 Free Download — No Credit Card Needed
               </p>
               <h2 className="text-3xl font-bold mb-4">
-                You're Still in the Reversibility Window. Here's Your First Step.
+                You're Still in the Improvement Window. Here's Your First Step.
               </h2>
               <p className="text-lg text-purple-100 mb-6 max-w-xl mx-auto">
                 The DPP study showed a <strong>58% reduction</strong> in diabetes progression with lifestyle changes.
@@ -891,7 +891,7 @@ export default PrediabetesVsType2Diabetes;
 
 export const blogMeta: BlogArticleMeta = {
   title: "What Is Prediabetes vs. Type 2 Diabetes? A Complete Guide to the Differences, Risks, and Next Steps",
-  excerpt: "Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment — plus why one is reversible and the other requires lifelong management.",
+  excerpt: "Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment — plus why one can often be improved and the other requires lifelong management.",
   readTime: "10 min read",
   image: "/images/blog/prediabetes-vs-type2-cover.webp",
   path: "/blog/prediabetes-vs-type2-diabetes",

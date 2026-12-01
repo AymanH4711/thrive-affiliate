@@ -5,7 +5,7 @@
 // needsReview: true  |  issues: 3  |  LLM score: 8/10
 //   [medium] citation_mismatch: Removed "(Baska, 2021)" — cited for chromium/chromium but the reference is about something else — "Berberine in the Treatment of Diabetes Mellitus: A Review"
 //   [medium] citation_mismatch: Removed "(Zhang, 2020)" — cited for gymnema sylvestre/gymnema sylvestre but the reference is about something else — "Gut microbiome-related effects of berberine and probiotics on type 2 diabetes (t"
-//   [medium] diagnostic_claim: States a disease outcome without hedging — "Prediabetes can be reversed"
+//   [medium] diagnostic_claim: States a disease outcome without hedging — "Prediabetes can be improved"
 // This comment is generated automatically — review before publishing, it does not replace manual review.
 // Images: copy these 3 file(s) from the pSEO tool's
 // articles/images-for-blog/ folder to the matching path under public/ in the React project:

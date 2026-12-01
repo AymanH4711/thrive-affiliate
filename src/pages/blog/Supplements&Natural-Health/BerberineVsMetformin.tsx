@@ -558,7 +558,7 @@ const BerberineVsMetformin: React.FC = () => {
               <div className="bg-purple-50 border-2 border-purple-300 rounded-xl p-6">
                 <h4 className="text-lg font-bold text-purple-900 mb-3">The Ideal Approach:</h4>
                 <p className="text-purple-800">
-                  <strong>Use berberine as part of a comprehensive 5-step reversal plan</strong> that includes 
+                  <strong>Use berberine as part of a comprehensive 5-step improvement plan</strong> that includes
                   diet optimization, regular exercise, glucose monitoring, proper sleep, and stress management. 
                   Berberine works best <strong>alongside</strong> lifestyle changes, not as a standalone solution. 
                   Many people see significant results in 6–8 weeks with this integrated approach.
@@ -604,7 +604,7 @@ const BerberineVsMetformin: React.FC = () => {
           {/* CTA */}
           <section className="mb-16 bg-gradient-to-br from-emerald-600 to-teal-600 text-white rounded-xl p-10 text-center">
             <Zap className="w-12 h-12 text-emerald-200 mx-auto mb-4" />
-            <h2 className="text-3xl font-bold mb-4">Ready to Start Your Reversal Plan?</h2>
+            <h2 className="text-3xl font-bold mb-4">Ready to Start Your Improvement Plan?</h2>
             <p className="text-lg text-emerald-100 mb-8">
               Berberine is powerful, but it works best combined with diet, exercise, monitoring, and stress management. 
               Follow our complete 5-step protocol for maximum results.
@@ -613,7 +613,7 @@ const BerberineVsMetformin: React.FC = () => {
               to="/prediabetes-plan"
               className="inline-flex items-center justify-center gap-2 bg-white text-emerald-600 font-bold px-8 py-4 rounded-xl hover:bg-emerald-50 transition"
             >
-              View 5-Step Reversal Plan
+              View 5-Step Improvement Plan
               <ArrowRight className="w-5 h-5" />
             </Link>
           </section>

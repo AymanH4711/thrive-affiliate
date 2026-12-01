@@ -67,7 +67,7 @@ export default function PrediabetesSupportHub() {
 
   const faqs = [
     {
-      q: 'Can prediabetes be reversed?',
+      q: 'Can prediabetes be improved?',
       a: 'Yes. Multiple large clinical trials — including the landmark Diabetes Prevention Program — have shown that diet, exercise, and lifestyle changes reduce progression to type 2 diabetes by 58% in the general population and by 71% in adults over 60.',
     },
     {
@@ -93,7 +93,7 @@ export default function PrediabetesSupportHub() {
       <SEO
         title="Prediabetes Support Hub | ThriveHealth360"
         description="Your complete prediabetes support centre. Understand what prediabetes is, check your risk, and access evidence-based guides for diet, exercise, monitoring, and more."
-        keywords="prediabetes support, what is prediabetes, prediabetes hub, reverse prediabetes, insulin resistance guide"
+        keywords="prediabetes support, what is prediabetes, prediabetes hub, improve prediabetes, insulin resistance guide"
         image="/images/prediabetes-support-hero.webp"
         url="/prediabetes-support"
       />
@@ -219,7 +219,7 @@ export default function PrediabetesSupportHub() {
                   Prediabetes is a condition in which blood glucose levels are higher than normal — but not yet high enough to be diagnosed as type 2 diabetes. The underlying cause is <strong>insulin resistance</strong>: your body's cells no longer respond efficiently to insulin, so glucose accumulates in the bloodstream.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Unlike type 2 diabetes, prediabetes hasn't crossed the line into a formal diagnosis — and the underlying metabolic changes are <strong>largely reversible</strong> through evidence-based lifestyle interventions. But "reversible" doesn't mean "harmless": research links prediabetes to early changes in the kidneys, nerves, and blood vessels, which is exactly why catching it early matters. The challenge is that most people have no obvious symptoms and are never told they have it.
+                  Unlike type 2 diabetes, prediabetes hasn't crossed the line into a formal diagnosis — and the underlying metabolic changes can often be <strong>improved</strong> through evidence-based lifestyle interventions. But "can be improved" doesn't mean "harmless": research links prediabetes to early changes in the kidneys, nerves, and blood vessels, which is exactly why catching it early matters. The challenge is that most people have no obvious symptoms and are never told they have it.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
                   The Diabetes Prevention Program — the largest lifestyle intervention trial ever conducted — demonstrated that diet and exercise reduced progression to diabetes by <strong>58%</strong>, outperforming even medication for most participants.
@@ -228,7 +228,7 @@ export default function PrediabetesSupportHub() {
               <div className="space-y-4">
                 {[
                   { icon: Heart,       title: 'It Is Common',    desc: 'Nearly 1 in 2.3 US adults has prediabetes. Globally, an estimated 635 million adults have impaired glucose tolerance (IDF Diabetes Atlas, 2024 data).' },
-                  { icon: TrendingDown,title: 'It Is Reversible', desc: 'Diet, exercise, sleep, and stress management can normalise blood sugar and restore insulin sensitivity — even without medication.' },
+                  { icon: TrendingDown,title: 'It Can Be Improved', desc: 'Diet, exercise, sleep, and stress management can normalise blood sugar and restore insulin sensitivity — even without medication.' },
                   { icon: Shield,      title: 'It Is Time-Sensitive', desc: 'Without action, 15–30% of people with prediabetes develop type 2 diabetes within 5 years. Early action dramatically reduces that risk.' },
                   { icon: Users,       title: 'It Is Often Silent', desc: 'Most people have no obvious symptoms. A simple blood test — fasting glucose or A1C — is the only way to know for certain.' },
                 ].map((card, i) => (

@@ -119,8 +119,8 @@ const articleContent: ArticleContent = {
       "a": "The diet is generally safe for most people, but because it can lower blood glucose, it may interact with medications that also lower glucose, such as insulin or sulfonylureas. It is essential to monitor readings closely and consult your clinician before making any medication adjustments."
     },
     {
-      "q": "Can Gluco Shield Pro reverse type 2 diabetes?",
-      "a": "While dietary changes can lead to remission in some individuals, especially those with early or prediabetes, the evidence for reversing established type 2 diabetes is limited. Long‑term studies are needed to confirm sustained remission."
+      "q": "Can Gluco Shield Pro improve type 2 diabetes?",
+      "a": "While dietary changes can lead to remission in some individuals, especially those with early or prediabetes, the evidence for improving established type 2 diabetes is limited. Long‑term studies are needed to confirm sustained remission."
     },
     {
       "q": "How strictly do I need to follow the Gluco Shield Pro diet plan?",

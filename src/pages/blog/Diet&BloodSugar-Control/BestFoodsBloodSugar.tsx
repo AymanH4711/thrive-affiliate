@@ -92,7 +92,7 @@ const bestFoods: Food[] = [
     gl: 0,
     badge: "Zero Impact",
     benefit: "Zero impact on blood sugar; supports insulin sensitivity via magnesium",
-    mechanism: "Magnesium activates AMPK-dependent glucose metabolism; among the most effective dietary strategies for reversing prediabetes [1]",
+    mechanism: "Magnesium activates AMPK-dependent glucose metabolism; among the most effective dietary strategies for improving prediabetes [1]",
     serving: "2-3 cups raw daily or 1 cup cooked",
     tips: "Add to smoothies, salads, or sauté with olive oil + garlic",
     icon: Leaf
@@ -269,7 +269,7 @@ const citations = [
     pmid: '38068801',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10707766/',
     covers: ['Leafy Greens', 'Legumes', 'General Diet'],
-    finding: "This review identifies a Mediterranean-style, low-glycemic dietary pattern built around leafy greens, legumes, and whole grains as one of the most effective non-pharmacological strategies for reversing prediabetes to normoglycemia.",
+    finding: "This review identifies a Mediterranean-style, low-glycemic dietary pattern built around leafy greens, legumes, and whole grains as one of the most effective non-pharmacological strategies for improving prediabetes to normoglycemia.",
     actionable: "Consume 2–3 cups leafy greens and 1 serving of legumes daily as a foundation for supporting healthy blood sugar."
   },
   {

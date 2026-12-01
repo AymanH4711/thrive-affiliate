@@ -93,12 +93,12 @@ const citations = [
 // Interactive FAQ Data
 const faqs = [
   {
-    question: "Can prediabetes be reversed?",
-    answer: "Yes. Research shows that many people can meaningfully improve or reverse prediabetes with sustained lifestyle changes. The landmark Diabetes Prevention Program (DPP) found a 58% reduction in progression to Type 2 diabetes through diet and exercise — and some follow-up studies show even higher rates of blood sugar normalisation. The key is early intervention."
+    question: "Can prediabetes be improved?",
+    answer: "Yes. Research shows that many people can meaningfully improve or bring prediabetes back toward a normal range with sustained lifestyle changes. The landmark Diabetes Prevention Program (DPP) found a 58% reduction in progression to Type 2 diabetes through diet and exercise — and some follow-up studies show even higher rates of blood sugar normalisation. The key is early intervention."
   },
   {
-    question: "How long does it take to reverse prediabetes?",
-    answer: "Many people see measurable improvement within 3-6 months of consistent lifestyle changes. The size of the change varies from person to person."
+    question: "How long does it take to improve prediabetes?",
+    answer: "Clinical trials reported changes over 3-6 months of consistent lifestyle changes. The size of the change varies from person to person."
   },
   {
     question: "Do I need medication for prediabetes?",
@@ -114,7 +114,7 @@ const faqs = [
   },
   {
     question: "What's the difference between prediabetes and Type 2 diabetes?",
-    answer: "Prediabetes means blood sugar is elevated but not yet in the diabetes range. It's reversible. Type 2 diabetes is more advanced and requires more intensive management, though still manageable."
+    answer: "Prediabetes means blood sugar is elevated but not yet in the diabetes range. It can be improved. Type 2 diabetes is more advanced and requires more intensive management, though still manageable."
   },
   {
     question: "Are supplements helpful for prediabetes?",
@@ -264,7 +264,7 @@ const FiveWarningSignsPrediabetes = () => {
       <SEO
         title="5 Warning Signs of Prediabetes (And What to Do About It)"
         description="Learn the 5 early warning signs of prediabetes you shouldn't ignore. Recognize fatigue, thirst, vision changes, slow healing & dark patches. Get tested today."
-        keywords="prediabetes warning signs, prediabetes symptoms, signs of prediabetes, early warning signs diabetes, prediabetes reversal"
+        keywords="prediabetes warning signs, prediabetes symptoms, signs of prediabetes, early warning signs diabetes, improve prediabetes"
         image={heroImage}
         url="/blog/5-warning-signs-of-prediabetes"
         pillarId="prediabetes"
@@ -355,7 +355,7 @@ const FiveWarningSignsPrediabetes = () => {
               onError={handleImageError}
             />
             <figcaption className="text-center text-sm text-gray-600 mt-4">
-              Recognizing these 5 warning signs early can help you reverse prediabetes before it progresses.
+              Recognizing these 5 warning signs early can help you improve prediabetes before it progresses.
             </figcaption>
           </figure>
 
@@ -373,7 +373,7 @@ const FiveWarningSignsPrediabetes = () => {
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
               In this article, you'll learn the 5 warning signs your body may send before prediabetes becomes Type 2
               diabetes—and what those signs actually mean. More importantly, you'll learn that prediabetes can often
-              be improved or reversed with the right approach.
+              be improved or brought back toward a normal range with the right approach.
             </p>
             <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 mb-6 text-sm">
               Looking for the complete list? Our{' '}
@@ -387,7 +387,7 @@ const FiveWarningSignsPrediabetes = () => {
               <p className="text-emerald-800">
                 <strong>The good news?</strong> We've created an{' '}
                 <Link to={internalLinks.pillar} className="text-emerald-700 hover:text-emerald-800 font-semibold underline">
-                  evidence-informed 5-step approach to reverse prediabetes →
+                  evidence-informed 5-step approach to improve prediabetes →
                 </Link>{' '}
                 designed to help you bring your blood sugar back toward normal. But first, let's identify whether YOU have these warning signs.
               </p>
@@ -422,7 +422,7 @@ const FiveWarningSignsPrediabetes = () => {
                     <strong>CRITICAL:</strong> An estimated 115.2 million Americans have prediabetes—most don't know it
                   </p>
                   <p className="text-emerald-800 text-sm">
-                    <strong>GOOD NEWS:</strong> Research shows many people can improve or reverse prediabetes with sustained lifestyle changes
+                    <strong>GOOD NEWS:</strong> Research shows many people can improve prediabetes with sustained lifestyle changes
                   </p>
                 </div>
               </div>
@@ -473,7 +473,7 @@ const FiveWarningSignsPrediabetes = () => {
 
             <p className="text-gray-700 mb-6">
               According to the CDC's 2026 National Diabetes Statistics Report, an estimated 115.2 million American
-              adults aged 18 and older have prediabetes—that's more than 1 in 2.3 adults. Even more concerning? Of those with
+              adults aged 18 and older have prediabetes—that's more than 2 in 5 adults. Even more concerning? Of those with
               prediabetes, about 8 in 10 don't know they have it. This is precisely why understanding the warning signs
               becomes your first line of defense.
             </p>
@@ -481,8 +481,8 @@ const FiveWarningSignsPrediabetes = () => {
             <div className="bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg">
               <p className="text-green-800 mb-2">
                 <strong>The evidence is strong:</strong> early intervention dramatically improves outcomes. A landmark study
-                published in the New England Journal of Medicine demonstrated that lifestyle modifications reduce the
-                progression from prediabetes to Type 2 diabetes by 58%—far exceeding metformin alone (Knowler et al., 2002).
+                published in the New England Journal of Medicine demonstrated that lifestyle modifications reduce
+                progression by 58%, compared with 31% for metformin (Knowler et al., 2002).
               </p>
               <p className="text-green-800 text-sm">
                 The DPP followed participants for about three years. Longer-term outcomes depend on maintaining those changes.
@@ -979,7 +979,7 @@ const FiveWarningSignsPrediabetes = () => {
 
             {/* Step 4 */}
             <div className="bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg mb-6">
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Step 4: Follow Our 5-Step Reversal Plan (Starting This Week)</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">Step 4: Follow Our 5-Step Improvement Plan (Starting This Week)</h3>
 
               <h4 className="font-bold text-gray-900 mb-3">The 5-Step Protocol:</h4>
               <ol className="space-y-2 text-gray-700 list-decimal list-inside">
@@ -990,7 +990,7 @@ const FiveWarningSignsPrediabetes = () => {
                 <li>Improve sleep and stress management (both significantly impact glucose metabolism)</li>
               </ol>
               <p className="text-gray-700 mt-3">
-                <strong>Timeline:</strong> Many people see measurable improvement within 3-6 months of consistent implementation.
+                <strong>Timeline:</strong> Clinical trials reported changes over 3–6 months; individual results vary.
               </p>
             </div>
 
@@ -1021,7 +1021,7 @@ const FiveWarningSignsPrediabetes = () => {
 
               <div className="bg-white p-6 rounded-lg mb-6 border-l-4 border-emerald-600">
                 <p className="text-gray-700 mb-4">
-                  <strong>But here's the encouraging news:</strong> Prediabetes is often reversible.
+                  <strong>But here's the encouraging news:</strong> Prediabetes can often be improved.
                   Research suggests that people who follow a comprehensive lifestyle approach can achieve meaningful
                   improvements in blood sugar markers — though timelines vary and most clinical evidence reflects results over
                   3–6 months of sustained effort.
@@ -1038,7 +1038,7 @@ const FiveWarningSignsPrediabetes = () => {
                   to={internalLinks.pillar}
                   className="inline-block bg-emerald-600 text-white hover:bg-emerald-700 px-8 py-4 rounded-xl font-bold text-lg transition shadow-lg"
                 >
-                  Start the 5-Step Reversal Plan →
+                  Start the 5-Step Improvement Plan →
                 </Link>
                 <p className="text-gray-700 mt-4">
                   This is your complete roadmap—from recognizing the signs to tracking your A1C. Prediabetes doesn't
@@ -1175,7 +1175,7 @@ const FiveWarningSignsPrediabetes = () => {
                 No content here is intended to diagnose, treat, cure, or prevent any disease.
                 Insulin resistance is a serious metabolic condition — always consult a qualified healthcare provider
                 before making significant dietary changes or beginning a new exercise protocol, especially if you are
-                taking medications or have an existing health condition. Individual results may vary and reversal is
+                taking medications or have an existing health condition. Individual results may vary and improvement is
                 not guaranteed.
               </p>
             </div>

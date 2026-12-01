@@ -144,7 +144,7 @@ export default function GlucoseMonitoringTools() {
       {/* ── PROGRESS INDICATOR ── */}
       <section className="bg-purple-50 border-b border-purple-100 py-6">
         <div className="container mx-auto px-4 max-w-4xl">
-          <p className="text-sm font-semibold text-purple-800 mb-4">Your Progress Through Reversal:</p>
+          <p className="text-sm font-semibold text-purple-800 mb-4">Your Progress Through Improvement:</p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/prediabetes-diet" className="flex items-center gap-3 hover:opacity-80 transition">
               <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center">

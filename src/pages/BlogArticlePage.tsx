@@ -27,7 +27,7 @@ const articles: Record<string, any> = {
   },
   'best-foods-blood-sugar': {
     title: 'The Best Foods for Blood Sugar Control: Complete Guide',
-    description: 'Complete prediabetes diet guide. Learn which foods stabilize blood sugar, meal timing strategies, and a 7-day meal plan to reverse prediabetes naturally.',
+    description: 'Complete prediabetes diet guide. Learn which foods stabilize blood sugar, meal timing strategies, and a 7-day meal plan to improve prediabetes naturally.',
     category: 'Diet & Blood Sugar',
     pillarId: 'natural-blood-sugar',
     readTime: '10 min read',
@@ -179,7 +179,7 @@ const articles: Record<string, any> = {
       },
       {
         heading: 'Should You Use a CGM?',
-        text: 'YES if: You want to optimize your diet and see real-time data. You\'re serious about reversing prediabetes. You like data-driven decisions. You want to experiment with food/exercise/sleep safely. NO if: You only need periodic snapshot readings. Cost is prohibitive. You don\'t have a smartphone. You prefer simplicity over data.'
+        text: 'YES if: You want to optimize your diet and see real-time data. You\'re serious about improving prediabetes. You like data-driven decisions. You want to experiment with food/exercise/sleep safely. NO if: You only need periodic snapshot readings. Cost is prohibitive. You don\'t have a smartphone. You prefer simplicity over data.'
       },
       {
         heading: 'Getting Started: Which Should You Choose?',
@@ -336,7 +336,7 @@ const articles: Record<string, any> = {
     content: [
       {
         heading: 'Understanding the "Insulin Mimic"',
-        text: 'For seniors navigating the journey of Natural Blood Sugar management, Ceylon cinnamon is more than a spice; it is a metabolic ally. If you are working through diabetes reversal protocols, understanding the "how" is vital.\n\nThink of your cells like a house with a locked door. Insulin is the key that unlocks that door to let blood sugar (glucose) inside to be used for energy. In prediabetes, the lock gets "rusty" (insulin resistance). Ceylon cinnamon acts like a drop of oil on that lock, making the door swing open more easily.\n\nIn clinical terms, this involves GLUT4 translocation and improved insulin sensitivity. By assisting this process, you can maintain steadier postprandial glucose (the sugar levels in your blood after eating) and avoid the "crashing" feeling that follows high-carb meals.'
+        text: 'For seniors navigating the journey of Natural Blood Sugar management, Ceylon cinnamon is more than a spice; it is a metabolic ally. If you are working through diabetes improvement protocols, understanding the "how" is vital.\n\nThink of your cells like a house with a locked door. Insulin is the key that unlocks that door to let blood sugar (glucose) inside to be used for energy. In prediabetes, the lock gets "rusty" (insulin resistance). Ceylon cinnamon acts like a drop of oil on that lock, making the door swing open more easily.\n\nIn clinical terms, this involves GLUT4 translocation and improved insulin sensitivity. By assisting this process, you can maintain steadier postprandial glucose (the sugar levels in your blood after eating) and avoid the "crashing" feeling that follows high-carb meals.'
       },
       {
         heading: 'Why Ceylon Works Better Than Cassia',
@@ -363,7 +363,7 @@ const articles: Record<string, any> = {
       },
       {
         heading: 'Your Next Steps',
-        text: 'If your goal is reversing prediabetes or improving Type 2 diabetes control, Ceylon cinnamon is a scientifically-backed tool.\n\n1. Switch from grocery store "Cinnamon" (usually Cassia) to Certified Ceylon on iHerb\n2. Start with 1,000mg daily and track your fasting glucose\n3. Increase to 1,500mg after week 2 if well tolerated\n4. Combine with the 7-Day Blood Sugar Reset meal plan\n5. Consult your doctor if on diabetes medications before starting\n\nExpect to see 5-12 mg/dL improvement in fasting glucose within 4 weeks. Best results at 8-12 weeks.'
+        text: 'If your goal is improving prediabetes or improving Type 2 diabetes control, Ceylon cinnamon is a scientifically-backed tool.\n\n1. Switch from grocery store "Cinnamon" (usually Cassia) to Certified Ceylon on iHerb\n2. Start with 1,000mg daily and track your fasting glucose\n3. Increase to 1,500mg after week 2 if well tolerated\n4. Combine with the 7-Day Blood Sugar Reset meal plan\n5. Consult your doctor if on diabetes medications before starting\n\nExpect to see 5-12 mg/dL improvement in fasting glucose within 4 weeks. Best results at 8-12 weeks.'
       }
     ],
     resources: [

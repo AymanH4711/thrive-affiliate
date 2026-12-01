@@ -509,7 +509,7 @@ export default function WeightWellness() {
                 <Link to="/prediabetes-support" className="bg-gradient-to-br from-emerald-50 to-teal-50 p-6 rounded-xl border border-emerald-200 hover:shadow-lg transition">
                   <Apple className="w-10 h-10 text-emerald-600 mb-3" aria-hidden="true" />
                   <h3 className="font-bold text-lg mb-2">Prediabetes Support</h3>
-                  <p className="text-gray-600 text-sm mb-4">Complete guide to reversing prediabetes naturally</p>
+                  <p className="text-gray-600 text-sm mb-4">Complete guide to improving prediabetes naturally</p>
                   <span className="text-emerald-600 font-semibold text-sm inline-flex items-center gap-1">
                     Learn More <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </span>

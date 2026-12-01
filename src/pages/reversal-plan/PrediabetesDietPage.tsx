@@ -80,7 +80,7 @@ export default function PrediabetesDietPage() {
         {/* PROGRESS INDICATOR - 5 STEPS INLINE */}
         <section className="bg-emerald-50 border-b border-emerald-100 py-6">
           <div className="container mx-auto px-4 max-w-4xl">
-            <p className="text-sm font-semibold text-emerald-800 mb-4">Your Progress Through Reversal:</p>
+            <p className="text-sm font-semibold text-emerald-800 mb-4">Your Progress Through Improvement:</p>
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <div className="flex items-center gap-4">
@@ -141,7 +141,7 @@ export default function PrediabetesDietPage() {
         {/* WHY DIET MATTERS */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4 max-w-4xl">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Diet is Central to Reversal</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Diet is Central to Improvement</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
               Food directly influences your blood sugar response. Research shows that sustained dietary changes can meaningfully lower HbA1c and improve insulin sensitivity, working alongside — not replacing — any medication your doctor has prescribed.
             </p>
@@ -223,7 +223,7 @@ export default function PrediabetesDietPage() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Foods to Limit or Avoid</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              These foods cause rapid blood sugar spikes or worsen insulin resistance. You don't need to eliminate them permanently—but limiting them significantly supports reversal.
+              These foods cause rapid blood sugar spikes or worsen insulin resistance. You don't need to eliminate them permanently—but limiting them significantly supports improvement.
             </p>
             
             <div className="grid md:grid-cols-2 gap-6">

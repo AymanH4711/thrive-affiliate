@@ -79,7 +79,7 @@ export const authorityPacks: Record<string, AuthorityPack> = {
     pillarId: "prediabetes",
     entities: [
       "Impaired Fasting Glucose (IFG)",
-      "A1C reversion",
+      "A1C improvement",
       "Beta-cell function",
       "Glucose tolerance",
       "Lifestyle intervention",

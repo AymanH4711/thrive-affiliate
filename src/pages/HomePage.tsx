@@ -60,8 +60,8 @@ const LeadMagnet: React.FC = () => {
             The Complete 12-Week Metabolic Reset Protocol
           </h2>
           <p className="text-emerald-100 mb-6 leading-relaxed text-sm">
-            An evidence-based lifestyle guide to support healthy blood sugar and lower your risk of
-            type 2 diabetes — built on peer-reviewed research and practical, real-world strategies.
+            An evidence-based lifestyle guide to support healthy blood sugar and long-term metabolic health
+             — built on peer-reviewed research and practical, real-world strategies.
           </p>
           <ul className="space-y-3">
             {[
@@ -184,7 +184,7 @@ export default function HomePage() {
                 {/* Hero headline – more conversational, less hype (Humanizer + /ghost) */}
                 <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 leading-tight tracking-tight">
                   Tired of energy crashes? <br />
-                  <span className="text-emerald-400 italic">Let's fix your blood sugar – step by step.</span>
+                  <span className="text-emerald-400 italic">Let's support healthy blood sugar – step by step.</span>
                 </h1>
 
                 <p className="text-base text-emerald-100 mb-7 leading-relaxed font-light max-w-lg">

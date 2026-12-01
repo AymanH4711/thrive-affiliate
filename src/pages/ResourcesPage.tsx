@@ -16,7 +16,7 @@ export const ResourcesPage: React.FC = () => {
       description: "Deep-dive frameworks designed to target and restore insulin sensitivity naturally.",
       items: [
         { name: "Glycemic Index Deep-Dive Planners", desc: "Comprehensive companion maps for structuring low-glycemic, high-satiety meals." },
-        { name: "The Metabolic Reversal Blueprint", desc: "Our signature step-by-step curriculum for managing chronic insulin spikes." }
+        { name: "The Metabolic Improvement Blueprint", desc: "Our signature step-by-step curriculum for managing chronic insulin spikes." }
       ]
     }
   ];

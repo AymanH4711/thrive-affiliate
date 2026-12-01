@@ -32,7 +32,7 @@ export default function InsulinResistanceManagement() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "headline": "Insulin Resistance Management Guide",
-    "description": "Complete guide to understanding and managing insulin resistance: root causes, warning signs, and a 3-pillar reversal protocol.",
+    "description": "Complete guide to understanding and managing insulin resistance: root causes, warning signs, and a 3-pillar improvement protocol.",
     "url": "https://thrivehealth360.org/insulin-resistance-management",
     "image": "https://thrivehealth360.org/images/insulin-resistance-hero-thumb-og.webp",
     "dateModified": "2026-01-01",
@@ -46,8 +46,8 @@ export default function InsulinResistanceManagement() {
     <>
       <SEO
         title="Insulin Resistance Management Guide | Thrive Health"
-        description="Complete guide to understanding insulin resistance. Learn the 'Lock & Key' mechanism, 6 warning signs, and a science-backed 3-pillar approach to reversal. Start healing."
-        keywords="insulin resistance, insulin sensitivity, metabolic syndrome, how to reverse insulin resistance, PCOS"
+        description="Complete guide to understanding insulin resistance. Learn the 'Lock & Key' mechanism, 6 warning signs, and a science-backed 3-pillar approach to improvement. Start healing."
+        keywords="insulin resistance, insulin sensitivity, metabolic syndrome, how to improve insulin resistance, PCOS"
         image="/images/insulin-resistance-hero-thumb-og.webp"
         url="/insulin-resistance-management"
         schema={schema}
@@ -71,7 +71,7 @@ export default function InsulinResistanceManagement() {
                   The Silent Driver of Weight Gain & High Blood Sugar
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                  Insulin resistance is one of the most common metabolic conditions today — yet most people don't realize it's reversible. Learn the root cause and how to fix it naturally.
+                  Insulin resistance is one of the most common metabolic conditions today — yet most people don't realize it can often be improved. Learn the root cause and how to fix it naturally.
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-4">
@@ -126,7 +126,7 @@ export default function InsulinResistanceManagement() {
               <button onClick={() => scrollToSection('lock-key')} className="hover:text-emerald-600">Lock & Key</button>
               <button onClick={() => scrollToSection('causes')} className="hover:text-emerald-600">Root Causes</button>
               <button onClick={() => scrollToSection('warning-signs')} className="hover:text-emerald-600">Warning Signs</button>
-              <button onClick={() => scrollToSection('3-pillars')} className="hover:text-emerald-600">3-Pillar Reversal</button>
+              <button onClick={() => scrollToSection('3-pillars')} className="hover:text-emerald-600">3-Pillar Improvement</button>
             </div>
           </div>
         </nav>
@@ -190,7 +190,7 @@ export default function InsulinResistanceManagement() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Root Causes of Insulin Resistance</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Insulin resistance develops from a combination of factors over time. Understanding these helps you target your reversal plan.
+              Insulin resistance develops from a combination of factors over time. Understanding these helps you target your improvement plan.
             </p>
             
             <div className="space-y-6">
@@ -208,7 +208,7 @@ export default function InsulinResistanceManagement() {
                 {
                   title: 'Sedentary Lifestyle',
                   desc: 'Lack of movement reduces muscle glucose uptake.',
-                  stat: 'Regular exercise can reverse this effect relatively quickly — some studies show measurable improvements in insulin sensitivity within weeks of starting'
+                  stat: 'Regular exercise can improve this effect relatively quickly — some studies show measurable improvements in insulin sensitivity within weeks of starting'
                 },
                 {
                   title: 'Poor Sleep & Stress',
@@ -266,9 +266,9 @@ export default function InsulinResistanceManagement() {
         {/* 6. 3-PILLAR REVERSAL PROTOCOL */}
         <section id="3-pillars" className="py-16 bg-emerald-50">
           <div className="container mx-auto px-4 max-w-4xl">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">The 3-Pillar Reversal Protocol</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-6">The 3-Pillar Improvement Protocol</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Reverse insulin resistance by targeting the root causes — nutrition, movement, and recovery together, sustained over time, can meaningfully improve insulin sensitivity, with results varying based on individual starting point, adherence, and which lifestyle factors are addressed.
+              Improve insulin resistance by targeting the root causes — nutrition, movement, and recovery together, sustained over time, can meaningfully improve insulin sensitivity, with results varying based on individual starting point, adherence, and which lifestyle factors are addressed.
             </p>
             
             <div className="space-y-8">
@@ -388,7 +388,7 @@ export default function InsulinResistanceManagement() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Track Your Progress</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Measure these markers every 4-6 weeks to track your reversal. Most see improvements in 1-3 months.
+              Measure these markers every 4-6 weeks to track your improvement. Most see improvements in 1-3 months.
             </p>
             
             <div className="grid md:grid-cols-3 gap-6">
@@ -413,14 +413,14 @@ export default function InsulinResistanceManagement() {
         {/* 8. TIMELINE */}
         <section className="py-16 bg-emerald-50 border-t border-gray-100">
           <div className="container mx-auto px-4 max-w-4xl">
-            <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Your Reversal Timeline</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Your Improvement Timeline</h2>
             
             <div className="space-y-6">
               {[
                 { month: 'Month 1', milestone: 'Improved energy, reduced cravings' },
                 { month: 'Month 2', milestone: 'Better fasting glucose, weight loss' },
                 { month: 'Month 3', milestone: 'Improved A1C, reduced insulin levels' },
-                { month: 'Month 6+', milestone: 'Significant improvement or full reversal possible for many — sustained lifestyle change is key to maintaining results' },
+                { month: 'Month 6+', milestone: 'Significant improvement possible for many — sustained lifestyle change is key to maintaining results' },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4 bg-white border border-emerald-200 rounded-xl p-6">
                   <Calendar className="w-6 h-6 text-emerald-600 flex-shrink-0 mt-1" aria-hidden="true" />
@@ -464,7 +464,7 @@ export default function InsulinResistanceManagement() {
         <section className="py-16 bg-emerald-50 border-t border-emerald-200">
           <div className="container mx-auto px-4 max-w-4xl text-center">
             <h2 className="text-2xl font-bold text-gray-900 mb-4">
-              Ready to Support Your Reversal?
+              Ready to Support Your Improvement?
             </h2>
             <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
               Now that you understand insulin resistance, explore supplements studied for their potential to support cell sensitivity and metabolic health — alongside diet and lifestyle changes.

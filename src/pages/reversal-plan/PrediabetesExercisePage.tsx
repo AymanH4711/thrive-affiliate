@@ -89,7 +89,7 @@ export default function PrediabetesExercisePage() {
         {/* PROGRESS INDICATOR - 5 STEPS INLINE */}
         <section className="bg-blue-50 border-b border-blue-100 py-6">
           <div className="container mx-auto px-4 max-w-4xl">
-            <p className="text-sm font-semibold text-blue-800 mb-4">Your Progress Through Reversal:</p>
+            <p className="text-sm font-semibold text-blue-800 mb-4">Your Progress Through Improvement:</p>
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <Link to="/prediabetes-diet" className="flex items-center gap-4 hover:opacity-80 transition">

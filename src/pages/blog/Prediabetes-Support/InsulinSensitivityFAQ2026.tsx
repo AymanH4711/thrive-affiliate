@@ -188,7 +188,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
               <li><strong>Insulin sensitivity is not a diagnosis.</strong> It describes how readily cells respond to insulin; resistance develops gradually and has several contributors.</li>
               <li><strong>HOMA-IR can be useful for tracking, but cutoffs are not standardized.</strong> Interpret it with the lab range and your clinician, not as a stand-alone diagnosis.</li>
               <li><strong>Movement, sleep, and a sustainable eating pattern have the strongest lifestyle evidence.</strong> Supplements are optional and should be evaluated individually.</li>
-              <li><strong>Timelines vary.</strong> Post-meal glucose can change quickly, while HbA1c reflects roughly three months of glucose exposure. There is no guaranteed “reversal” deadline.</li>
+              <li><strong>Timelines vary.</strong> Post-meal glucose can change quickly, while HbA1c reflects roughly three months of glucose exposure. There is no guaranteed “improvement” deadline.</li>
               <li><strong>Supplement evidence is uneven.</strong> Berberine is the best studied of the options here, but formulations differ and interactions are common.</li>
               <li><strong>Where the evidence is uncertain, this guide says so.</strong> A cautious plan you can sustain is more useful than an aggressive one you cannot.</li>
             </ul>
@@ -277,7 +277,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
               </div>
             </div>
             <p className="text-gray-700 leading-relaxed">
-              Insulin resistance is a major contributor to prediabetes and type 2 diabetes, not the only one. The original Diabetes Prevention Program found that intensive lifestyle change reduced progression by about 58% over roughly three years [8], and long-term follow-up shows that the benefit can persist [2]. There is no guaranteed reversal and no single “right” time to act; earlier, sustained changes are simply easier to build on than waiting for a crisis.
+              Insulin resistance is a major contributor to prediabetes and type 2 diabetes, not the only one. The original Diabetes Prevention Program found that intensive lifestyle change reduced progression by about 58% over roughly three years [8], and long-term follow-up shows that the benefit can persist [2]. There is no guaranteed improvement and no single “right” time to act; earlier, sustained changes are simply easier to build on than waiting for a crisis.
             </p>
           </section>
 
@@ -337,7 +337,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
                   num: '1', icon: Apple, color: 'emerald', wide: false,
                   title: 'A sustainable, minimally processed eating pattern',
                   content: 'Build meals around non-starchy vegetables, legumes, whole grains, nuts, olive oil, fish, and other minimally processed foods. Protein and fiber at meals can slow digestion, and cutting sugary drinks is one of the simplest ways to reduce large glucose swings. The best pattern is the one you can keep.',
-                  evidence: 'A 2025 systematic review found that lifestyle interventions, including dietary change, can support reversion to normoglycemia; the optimal pattern varies by person. [3]',
+                  evidence: 'A 2025 systematic review found that lifestyle interventions, including dietary change, can support improvement to normoglycemia; the optimal pattern varies by person. [3]',
                 },
                 {
                   num: '2', icon: Activity, color: 'blue', wide: false,

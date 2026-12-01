@@ -79,9 +79,9 @@ export const bestSupplementsFAQs = [
       "GMP stands for Good Manufacturing Practice — a set of quality standards enforced by the FDA for supplement manufacturers. A GMP-certified facility means the product was made under strict controls for ingredient purity, potency, and contamination. Without GMP certification, a supplement's label may not accurately reflect what's inside the bottle. Always prioritize GMP-certified products.",
   },
   {
-    question: 'Can supplements reverse prediabetes completely?',
+    question: 'Can supplements improve prediabetes completely?',
     answer:
-      "Supplements alone cannot reverse prediabetes. However, combined with dietary changes, regular physical activity, and better sleep, natural supplements like berberine have been shown in clinical trials to meaningfully lower fasting glucose and HbA1c — bringing some people back into the normal range. Think of supplements as one tool in a larger toolkit.",
+      "Supplements alone cannot improve prediabetes. However, combined with dietary changes, regular physical activity, and better sleep, natural supplements like berberine have been shown in clinical trials to meaningfully lower fasting glucose and HbA1c — bringing some people back into the normal range. Think of supplements as one tool in a larger toolkit.",
   },
   {
     question: 'How do I know if a supplement is actually working?',

@@ -257,7 +257,7 @@ const articleContent: ArticleContent = {
       a: "It can be, but medication doses — especially insulin and sulfonylureas — often need adjustment as blood sugar improves, to avoid hypoglycemia. Anyone on glucose-lowering medication should talk to their prescribing doctor before starting a low-carb diet and monitor blood sugar closely during the transition.",
     },
     {
-      q: "Can a low-carb diet reverse type 2 diabetes?",
+      q: "Can a low-carb diet improve type 2 diabetes?",
       a: "For some people, especially early in the disease, sustained low-carb eating combined with weight loss can bring blood sugar into a non-diabetic range without medication — sometimes described as remission. It is not guaranteed for everyone, and long-term success typically requires ongoing lifestyle adherence, regular monitoring, and medical supervision rather than a one-time fix.",
     },
     {
@@ -983,19 +983,19 @@ const LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle: React.FC = () =
                 Main Pillar Guide
               </p>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Low-Carb Is One Pillar. See the Complete 5-Pillar Reversal Protocol.
+                Low-Carb Is One Pillar. See the Complete 5-Pillar Improvement Protocol.
               </h3>
               <p className="text-gray-700 mb-4">
                 Carbohydrate restriction works best as part of a complete strategy — combined with
                 intermittent fasting, exercise, targeted supplements, and sleep optimization. Our
-                2026 reversal guide covers the full protocol backed by the DPP Outcomes Study and
+                2026 improvement guide covers the full protocol backed by the DPP Outcomes Study and
                 ADA 2026 Standards of Care.
               </p>
               <Link
                 to="/blog/reverse-prediabetes-2026"
                 className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
               >
-                Read: How to Reverse Prediabetes in 2026 — The Complete Protocol
+                Read: How to Improve Prediabetes in 2026 — The Complete Protocol
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

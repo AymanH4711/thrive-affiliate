@@ -163,7 +163,7 @@ const faqs = [
     a: 'An A1C between 5.7% and 6.4% is classified as prediabetes by the ADA. WHO’s 2006 criteria do not define prediabetes by A1C, and NICE/NHS uses 6.0–6.4% (42–47 mmol/mol).',
   },
   {
-    q: 'Can prediabetes be reversed?',
+    q: 'Can prediabetes be improved?',
     a: 'Often. The Diabetes Prevention Program found that diet, activity, and modest weight loss reduced progression to type 2 diabetes by 58% over about 2.8 years — and by 71% in adults over 60 (CDC).',
   },
   {
@@ -402,7 +402,7 @@ export default function PrediabetesSignsPage() {
                 Prediabetes is a metabolic condition where blood glucose levels are higher than normal — but not yet high enough to be classified as type 2 diabetes. It reflects underlying <strong>insulin resistance</strong>: your cells have become less responsive to insulin, so glucose builds up in the bloodstream.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Prediabetes is <strong>often reversible</strong>. In the Diabetes Prevention Program (DPP), diet, activity, and modest weight loss reduced progression to type 2 diabetes by 58% over about 2.8 years — and by 71% in adults over 60 (CDC). Because most people have no symptoms, a blood test is the only reliable way to find it early.
+                Prediabetes can <strong>often be improved</strong>. In the Diabetes Prevention Program (DPP), diet, activity, and modest weight loss reduced progression to type 2 diabetes by 58% over about 2.8 years — and by 71% in adults over 60 (CDC). Because most people have no symptoms, a blood test is the only reliable way to find it early.
               </p>
             </div>
           </div>
@@ -550,7 +550,7 @@ export default function PrediabetesSignsPage() {
             <p className="text-sm font-bold tracking-widest text-emerald-700 uppercase mb-2">Take Action</p>
             <h2 className="text-3xl font-bold text-gray-900 mb-3">What to Do If You Recognize These Signs</h2>
             <p className="text-gray-600 mb-10">
-              Prediabetes is often reversible. These are your next steps.
+              Prediabetes can often be improved. These are your next steps.
             </p>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               {nextSteps.map((card) => (

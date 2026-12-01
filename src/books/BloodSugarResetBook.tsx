@@ -14,7 +14,7 @@ const BloodSugarResetBook: React.FC = () => {
       <div className="book-container">
       <div className="book-header">
         <h1>The Blood Sugar Reset Book</h1>
-        <p className="subtitle">A Complete 7-Day Guide to Stabilizing Blood Sugar and Reversing Prediabetes</p>
+        <p className="subtitle">A Complete 7-Day Guide to Stabilizing Blood Sugar and Improving Prediabetes</p>
       </div>
 
       <div className="book-content">
@@ -36,7 +36,7 @@ const BloodSugarResetBook: React.FC = () => {
           <p>
             Welcome to the Blood Sugar Reset Book. This comprehensive guide will walk you through 
             a 7-day protocol designed to reset your blood sugar levels and start your journey 
-            towards reversing prediabetes.
+            towards improving prediabetes.
           </p>
         </section>
 

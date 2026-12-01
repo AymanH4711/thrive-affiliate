@@ -113,7 +113,7 @@ export const basicsAndTestingFAQs: FaqItem[] = [
   {
     question: 'What causes insulin resistance?',
     answer:
-      'Genetics, excess visceral fat, low muscle mass, inactivity, poor sleep, stress, and diets heavy in refined carbohydrates can all contribute. The mechanisms overlap: adipose tissue releases inflammatory signals, inactive muscle expresses less GLUT4, and cortisol can work against insulin. No single food or supplement causes insulin resistance, and no single fix reverses it. Small, sustained changes in movement, sleep, food quality, and weight—when needed—are more useful than chasing one culprit. Some medical conditions and medications also affect glucose metabolism, which is why persistent abnormalities deserve clinical evaluation.',
+      'Genetics, excess visceral fat, low muscle mass, inactivity, poor sleep, stress, and diets heavy in refined carbohydrates can all contribute. The mechanisms overlap: adipose tissue releases inflammatory signals, inactive muscle expresses less GLUT4, and cortisol can work against insulin. No single food or supplement causes insulin resistance, and no single fix improves it. Small, sustained changes in movement, sleep, food quality, and weight—when needed—are more useful than chasing one culprit. Some medical conditions and medications also affect glucose metabolism, which is why persistent abnormalities deserve clinical evaluation.',
   },
 ];
 
@@ -165,7 +165,7 @@ export const supplementsFAQs: FaqItem[] = [
 
 export const trackingFAQs: FaqItem[] = [
   {
-    question: 'Can insulin resistance be reversed permanently?',
+    question: 'Can insulin resistance be improved permanently?',
     answer:
       'Insulin resistance can improve substantially, but “permanent” is the wrong frame. Genetics and age cannot be changed, and the metabolic environment that produced resistance can return if habits change. The Diabetes Prevention Program and its long-term follow-up show that sustained lifestyle change can delay or prevent progression to type 2 diabetes. [2][8] Think of it as remission that needs maintenance, not a one-time cure. Regular follow-up, periodic labs, and a plan for setbacks matter more than a perfect streak.',
   },

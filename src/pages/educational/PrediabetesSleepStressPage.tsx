@@ -27,7 +27,7 @@ export default function PrediabetesSleepStressPage() {
     <>
       <SEO
         title="Sleep & Stress Management for Prediabetes | Thrive"
-        description="Complete guide to sleep optimization and stress reduction for prediabetes reversal. Learn how poor sleep raises blood sugar and simple fixes to improve both."
+        description="Complete guide to sleep optimization and stress reduction for prediabetes improvement. Learn how poor sleep raises blood sugar and simple fixes to improve both."
         keywords="prediabetes sleep, stress and blood sugar, cortisol and insulin, sleep optimization"
         image="/images/og-default.png"
         url="/prediabetes-sleep-stress"
@@ -48,7 +48,7 @@ export default function PrediabetesSleepStressPage() {
               <span className="text-indigo-400">The Recovery Foundation</span>
             </h1>
             <p className="text-xl text-indigo-100 leading-relaxed max-w-2xl">
-              Poor sleep and chronic stress raise cortisol, which directly increases blood glucose. This guide shows you how to use sleep and stress management to complete your reversal plan.
+              Poor sleep and chronic stress raise cortisol, which directly increases blood glucose. This guide shows you how to use sleep and stress management to complete your improvement plan.
             </p>
           </div>
         </header>
@@ -73,7 +73,7 @@ export default function PrediabetesSleepStressPage() {
         {/* 2. PROGRESS INDICATOR - 5 STEPS INLINE */}
         <section className="bg-indigo-50 border-b border-indigo-100 py-6">
           <div className="container mx-auto px-4 max-w-4xl">
-            <p className="text-sm font-semibold text-indigo-800 mb-4">Your Progress Through Reversal:</p>
+            <p className="text-sm font-semibold text-indigo-800 mb-4">Your Progress Through Improvement:</p>
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <Link to="/prediabetes-diet" className="flex items-center gap-4 hover:opacity-80 transition">
@@ -379,7 +379,7 @@ export default function PrediabetesSleepStressPage() {
 
             <div className="mt-8 bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg">
               <p className="text-green-900 font-semibold">
-                <strong>✅ The Solution:</strong> By managing stress and optimizing sleep, you reduce baseline cortisol, improve insulin sensitivity, and accelerate prediabetes reversal.
+                <strong>✅ The Solution:</strong> By managing stress and optimizing sleep, you reduce baseline cortisol, improve insulin sensitivity, and accelerate prediabetes improvement.
               </p>
             </div>
           </div>
@@ -390,12 +390,12 @@ export default function PrediabetesSleepStressPage() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Measuring Your Progress</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Track these markers to see how sleep and stress management lower cortisol, improve insulin sensitivity, and accelerate prediabetes reversal.
+              Track these markers to see how sleep and stress management lower cortisol, improve insulin sensitivity, and accelerate prediabetes improvement.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               {[
                 { label: 'Fasting Blood Glucose', detail: 'Check first thing in the morning. Aim for steady week-over-week improvement toward under 100 mg/dL.' },
-                { label: 'HbA1c (every 3 months)', detail: 'Your best measure of long-term glucose control. Target: below 5.7% for reversal. Ask your doctor to test at each visit.' },
+                { label: 'HbA1c (every 3 months)', detail: 'Your best measure of long-term glucose control. Target: below 5.7% for improvement. Ask your doctor to test at each visit.' },
                 { label: 'Sleep Duration & Quality', detail: 'Track nightly hours with a journal or wearable. Aim for 7–9 hours consistently. Note how you feel each morning (rested vs. groggy).' },
                 { label: 'Perceived Stress (weekly)', detail: 'Rate your weekly stress 1–10. Scores above 6 correlate with higher cortisol. Use the rating to trigger proactive stress relief.' },
                 { label: 'Resting Heart Rate', detail: 'A gradually decreasing resting heart rate indicates improving cardiovascular fitness and stress resilience.' },
@@ -444,7 +444,7 @@ export default function PrediabetesSleepStressPage() {
               <div className="space-y-3 text-gray-700 text-sm">
                 <p><strong>"I can't sleep early because of work:"</strong> Start with a 15-minute wind-down routine instead of a full lifestyle change. Small steps compound.</p>
                 <p><strong>"Meditation doesn't work for me:"</strong> Try walking meditation, yoga, or simply sitting quietly. The key is calming your nervous system, not the specific technique.</p>
-                <p><strong>"I'm too busy for stress management:"</strong> Remember: stress management IS health management. Skipping it delays your reversal. Make it non-negotiable.</p>
+                <p><strong>"I'm too busy for stress management:"</strong> Remember: stress management IS health management. Skipping it delays your improvement. Make it non-negotiable.</p>
               </div>
             </div>
           </div>
@@ -456,7 +456,7 @@ export default function PrediabetesSleepStressPage() {
             <div className="text-5xl mb-6">🎉</div>
             <h2 className="text-3xl font-bold mb-4">Congratulations! You've Completed All 5 Steps!</h2>
             <p className="text-indigo-100 mb-8 text-lg">
-              You now have a complete, evidence-based plan to reverse your prediabetes. You've mastered nutrition, movement, monitoring, supplements, and recovery. Your journey to better health starts now.
+              You now have a complete, evidence-based plan to improve your prediabetes. You've mastered nutrition, movement, monitoring, supplements, and recovery. Your journey to better health starts now.
             </p>
             <Link 
               to="/prediabetes-support" 

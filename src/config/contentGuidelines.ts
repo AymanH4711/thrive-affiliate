@@ -18,7 +18,7 @@ export const TIMELINES = {
   resultsWeeks: "6–8 weeks",
   resultsWeeksDetailed: "6 to 8 weeks",
   
-  // Full reversal
+  // Significant improvement
   fullReversal: "6–12 months",
   fullReversalDetailed: "6 to 12 months",
   
@@ -27,7 +27,7 @@ export const TIMELINES = {
   
   mainMessage: "Complete all 5 steps within 4–6 weeks. Measurable blood sugar improvements typically appear within 6–8 weeks.",
   
-  fullJourneyMessage: "2–4 weeks: Feel improvements | 6–8 weeks: See measurable results | 6–12 months: Full reversal",
+  fullJourneyMessage: "2–4 weeks: Feel improvements | 6–8 weeks: See measurable results | 6–12 months: Significant improvement",
 };
 
 // =====================================================
@@ -47,9 +47,9 @@ export const DISCLAIMERS = {
 // KEY MESSAGES & VALUE PROPOSITIONS
 // =====================================================
 export const KEY_MESSAGES = {
-  mainValue: "Reverse prediabetes naturally with a science-backed 5-step plan.",
+  mainValue: "Improve prediabetes naturally with a science-backed 5-step plan.",
   
-  supplementValue: "Force multipliers, not replacements—accelerate your reversal with evidence-based supplements.",
+  supplementValue: "Force multipliers, not replacements—accelerate your improvement with evidence-based supplements.",
   
   noCureLanguage: "Designed to support your journey, not to cure or treat any condition.",
   
@@ -61,7 +61,7 @@ export const KEY_MESSAGES = {
 // =====================================================
 export const DPP_STUDY = {
   name: "Diabetes Prevention Program Study",
-  effectiveness: "80% of people reverse prediabetes within 6–12 months",
+  effectiveness: "80% of people improve prediabetes within 6–12 months",
   effectiveness_vs_metformin: "Twice as effective as Metformin for preventing Type 2 Diabetes",
   citation: "https://www.diabetes.org/resources/prevention-programs/diabetes-prevention-program",
 };
@@ -72,7 +72,7 @@ export const DPP_STUDY = {
 export const SUPPLEMENT_CLAIMS = {
   role: "Supplements are force multipliers, not replacements for diet, exercise, and monitoring.",
   
-  acceleration: "Accelerate your reversal by 10–20% when combined with Steps 1–3.",
+  acceleration: "Accelerate your improvement by 10–20% when combined with Steps 1–3.",
   
   when_to_take: "Introduce supplements after mastering diet, exercise, and basic monitoring.",
   

@@ -70,9 +70,9 @@ const IntermittentFastingBloodSugar: React.FC = () => {
   const schemaMarkup = {
     '@context': 'https://schema.org',
     '@type': 'MedicalWebPage',
-    name: 'Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Reversal',
+    name: 'Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement',
     description:
-      'Can intermittent fasting lower blood sugar and reverse prediabetes? Complete 2026 evidence-based guide covering the best IF protocols, safety, timing, and how to combine IF with supplements.',
+      'Can intermittent fasting lower blood sugar and improve prediabetes? Complete 2026 evidence-based guide covering the best IF protocols, safety, timing, and how to combine IF with supplements.',
     datePublished: '2026-04-08',
     dateModified: DATE_MODIFIED,
     author: {
@@ -292,9 +292,9 @@ const IntermittentFastingBloodSugar: React.FC = () => {
         'The 16:8 method (eating within an 8-hour window, fasting for 16 hours) has the strongest and most consistent evidence for prediabetes. It\'s easy to sustain, socially flexible, and produces meaningful improvements in fasting glucose, insulin resistance, and HbA1c. Early time-restricted eating (eTRE — finishing all meals by 3–4pm) shows the greatest insulin sensitivity improvements, but is harder to maintain socially. For beginners, 14:10 is an excellent starting point.',
     },
     {
-      question: 'Can intermittent fasting reverse prediabetes completely?',
+      question: 'Can intermittent fasting improve prediabetes completely?',
       answer:
-        'No — and be skeptical of any protocol that promises otherwise. Prediabetes can be put into remission through sustained lifestyle change, which is why the CDC uses the term "reversal," but remission is not a cure or a guarantee, and levels typically rise again if the underlying habits slip. Intermittent fasting is one well-studied tool for improving insulin sensitivity and fasting glucose — most effective when combined with diet quality, exercise, sleep, and weight management. A 2024 randomized trial found a 5:2 meal-replacement protocol achieved greater HbA1c reduction (–1.9%) than metformin (–1.6%) over 16 weeks — but that trial was conducted in adults already diagnosed with early type 2 diabetes using a structured meal-replacement plan, not in prediabetes using ad-libitum fasting, so it should be read as a promising signal rather than a direct guide for prediabetes.',
+        'No — and be skeptical of any protocol that promises otherwise. Prediabetes can be put into remission through sustained lifestyle change, which is why the CDC uses the term "remission," but remission is not a cure or a guarantee, and levels typically rise again if the underlying habits slip. Intermittent fasting is one well-studied tool for improving insulin sensitivity and fasting glucose — most effective when combined with diet quality, exercise, sleep, and weight management. A 2024 randomized trial found a 5:2 meal-replacement protocol achieved greater HbA1c reduction (–1.9%) than metformin (–1.6%) over 16 weeks — but that trial was conducted in adults already diagnosed with early type 2 diabetes using a structured meal-replacement plan, not in prediabetes using ad-libitum fasting, so it should be read as a promising signal rather than a direct guide for prediabetes.',
     },
     {
       question: 'What should I eat during my eating window to maximize blood sugar benefits?',
@@ -321,8 +321,8 @@ const IntermittentFastingBloodSugar: React.FC = () => {
   return (
     <>
       <SEO
-        title="Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Reversal"
-        description="Can intermittent fasting lower blood sugar and reverse prediabetes? Yes — backed by 2024–2025 RCTs. Complete guide: best IF protocols, safety, timing, and how to combine with supplements."
+        title="Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement"
+        description="Can intermittent fasting lower blood sugar and improve prediabetes? Yes — backed by 2024–2025 RCTs. Complete guide: best IF protocols, safety, timing, and how to combine with supplements."
         keywords="intermittent fasting guide for diabetics, can intermittent fasting lower blood sugar, intermittent fasting prediabetes, IF blood sugar 2026, 16:8 fasting diabetes, time restricted eating prediabetes"
         image={heroImage}
         url="/blog/intermittent-fasting-blood-sugar"
@@ -347,7 +347,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
             </span>
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
               Intermittent Fasting &amp; Blood Sugar:
-              <span className="text-emerald-600"> The 2026 Guide for Prediabetes Reversal</span>
+              <span className="text-emerald-600"> The 2026 Guide for Prediabetes Improvement</span>
             </h1>
             <div className="flex items-center gap-4 text-sm text-gray-600 mb-6">
               <span>ThriveHealth360 Team</span>
@@ -822,16 +822,16 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                     Main Pillar Guide
                   </p>
                   <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                    IF Is Just One Pillar. See the Complete 5-Pillar Reversal Protocol.
+                    IF Is Just One Pillar. See the Complete 5-Pillar Improvement Protocol.
                   </h3>
                   <p className="text-gray-700 mb-4">
-                    Intermittent fasting is most powerful as part of a complete strategy — combined with a low-glycemic diet, exercise, targeted supplements, and sleep optimization. Our 2026 reversal guide covers the full protocol backed by the DPP Outcomes Study and ADA 2026 Standards of Care.
+                    Intermittent fasting is most powerful as part of a complete strategy — combined with a low-glycemic diet, exercise, targeted supplements, and sleep optimization. Our 2026 improvement guide covers the full protocol backed by the DPP Outcomes Study and ADA 2026 Standards of Care.
                   </p>
                   <Link
                     to="/blog/reverse-prediabetes-2026"
                     className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
                   >
-                    Read: How to Reverse Prediabetes in 2026 — The Complete Protocol
+                    Read: How to Improve Prediabetes in 2026 — The Complete Protocol
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
@@ -883,7 +883,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
 export default IntermittentFastingBloodSugar;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Reversal",
+  title: "Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement",
   excerpt: "What the 2024-2026 research actually shows about intermittent fasting for blood sugar control, plus medication safety guidance for those on Metformin, sulfonylureas, or insulin.",
   readTime: "14 min read",
   image: "/images/blog/intermittent-fasting-blood-sugar-hero.webp",
