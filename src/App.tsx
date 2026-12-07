@@ -31,6 +31,7 @@ import HomePage from "./pages/HomePage";
 import PrediabetesVsType2Diabetes from "./pages/blog/Prediabetes-Support/PrediabetesVsType2Diabetes";
 import InsulinSensitivityFAQ2026 from "./pages/blog/Prediabetes-Support/InsulinSensitivityFAQ2026";
 import ReversePrediabetes2026 from "./pages/blog/Prediabetes-Support/ReversePrediabetes2026";
+import PrediabetesWorkplaceHealthProgramScienceBackedGuidArticle from "./pages/blog/Prediabetes-Support/prediabetes_workplace_health_program-article";
 import IntermittentFastingBloodSugar from "./pages/blog/Diet&BloodSugar-Control/IntermittentFastingBloodSugar";
 import BestFoodsBloodSugar from "./pages/blog/Diet&BloodSugar-Control/BestFoodsBloodSugar";
 import LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-diet-for-diabetes-blood-sugar-c-article";
@@ -128,6 +129,7 @@ function App() {
               <Route path="/blog/prediabetes-vs-type2-diabetes" element={<PrediabetesVsType2Diabetes />} />
               <Route path="/blog/insulin-sensitivity-faq-2026" element={<InsulinSensitivityFAQ2026 />} />
               <Route path="/blog/reverse-prediabetes-2026"     element={<ReversePrediabetes2026 />} />
+              <Route path="/blog/prediabetes-workplace-health-program-science-backed-guide" element={<PrediabetesWorkplaceHealthProgramScienceBackedGuidArticle />} />
 
               {/* ── Blog: Diet & Blood Sugar Control ───────────────────────── */}
               <Route path="/blog/intermittent-fasting-blood-sugar" element={<IntermittentFastingBloodSugar />} />

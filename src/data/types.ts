@@ -69,6 +69,9 @@ export interface BlogArticleMeta {
   excerpt: string;
   readTime: string;
   image: string;
+  /** Optional smaller listing-page image. BlogPage.tsx renders
+      `thumbnail ?? image`, so omitting this safely falls back to `image`. */
+  thumbnail?: string;
   /** Route path, e.g. '/blog/best-foods-blood-sugar' — must match the route
       registered for this article in App.tsx. */
   path: string;

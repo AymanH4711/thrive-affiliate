@@ -130,14 +130,39 @@ function buildUrl(citation: Citation): string | null {
 function buildIdentifierLabel(citation: Citation): string {
   if (citation.doi) return `DOI: ${citation.doi}`;
   if (citation.pmid) return `PMID: ${citation.pmid}`;
+  // Organisational sources (e.g. CDC, WHO) have no DOI/PMID but do have a URL.
+  // Showing "No DOI/PMID" on a working link reads like a citation failure, so
+  // label it with the source host instead.
+  if (citation.url) {
+    try {
+      return new URL(citation.url).hostname.replace(/^www\./, '');
+    } catch {
+      return 'Source';
+    }
+  }
   return 'No DOI/PMID';
+}
+
+// Dev-only status badge. Defined as its own component so that, with
+// `import.meta.env.DEV` replaced by `false` at build time, the badge (and the
+// QA labels in statusConfig that only it reads) is tree-shaken out of the
+// production bundle entirely instead of shipping as dead strings.
+function CitationStatusBadge({ status }: { status: CitationStatus }) {
+  const cfg = statusConfig[status];
+  const StatusIcon = cfg.icon;
+  return (
+    <span
+      className={`inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full ${cfg.badgeBg} ${cfg.badgeText}`}
+    >
+      <StatusIcon className={`w-3 h-3 ${cfg.iconColor}`} aria-hidden="true" />
+      {cfg.label}
+    </span>
+  );
 }
 
 // ─── Single citation row ──────────────────────────────────────────────────────
 
 function CitationRow({ citation, index }: { citation: Citation; index: number }) {
-  const cfg = statusConfig[citation.status];
-  const StatusIcon = cfg.icon;
   const href = buildUrl(citation);
   const identifierLabel = buildIdentifierLabel(citation);
   const isUnverified = citation.status === 'unverified' || citation.status === 'orphan' || citation.status === 'pending';
@@ -170,14 +195,7 @@ function CitationRow({ citation, index }: { citation: Citation; index: number })
             <span className="text-xs text-gray-500">{identifierLabel}</span>
           )}
 
-          {import.meta.env.DEV && (
-            <span
-              className={`inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full ${cfg.badgeBg} ${cfg.badgeText}`}
-            >
-              <StatusIcon className={`w-3 h-3 ${cfg.iconColor}`} aria-hidden="true" />
-              {cfg.label}
-            </span>
-          )}
+          {import.meta.env.DEV && <CitationStatusBadge status={citation.status} />}
         </div>
 
         {citation.note && (
@@ -241,9 +259,9 @@ function CitationSummaryBanner({ citations }: { citations: Citation[] }) {
 
 interface CitationListProps {
   citations: Citation[];
-  /** Show the cite-audit status summary banner. Default: import.meta.env.DEV
-      (visible while running `npm run dev`, hidden in any production build).
-      Pass explicitly to override either way. */
+  /** Show the cite-audit status summary banner. Dev-only: it renders ONLY when
+      `import.meta.env.DEV` is true, regardless of what a caller passes. The
+      prop can no longer opt a production build into showing QA text. */
   showStatusBanner?: boolean;
   /** Section heading text. Default: "References" */
   heading?: string;
@@ -255,6 +273,11 @@ export function CitationList({
   heading = 'References',
 }: CitationListProps) {
   if (citations.length === 0) return null;
+
+  // Hard dev gate. Previously this was `showStatusBanner` alone, so a caller
+  // passing `showStatusBanner` would have leaked "READY TO PUBLISH" and the
+  // audit banner into a production build.
+  const devBanner = import.meta.env.DEV && showStatusBanner;
 
   return (
     <section
@@ -269,10 +292,10 @@ export function CitationList({
       </h2>
 
       <p className="ref-intro">
-        {showStatusBanner ? 'READY TO PUBLISH' : 'REFERENCES'}
+        {devBanner ? 'READY TO PUBLISH' : 'REFERENCES'}
       </p>
 
-      {showStatusBanner && <CitationSummaryBanner citations={citations} />}
+      {devBanner && <CitationSummaryBanner citations={citations} />}
 
       <div className="ref-list">
         {citations.map((citation, i) => (
