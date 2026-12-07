@@ -82,8 +82,8 @@ export default function PrediabetesPlanPage() {
       link: '/glucose-monitoring-tools',
       description: 'Data can be motivating. Tracking your numbers helps you see what works for your body and gives you something concrete to review with your doctor.',
       points: [
-        'Fasting glucose: test first thing in the morning (normal range: below 100 mg/dL or 5.6 mmol/L)',
-        'A1C test: ask your doctor how often to repeat it (normal range: below 5.7%)',
+        'Fasting glucose: test first thing in the morning (normal range: below 100 mg/dL or 5.6 mmol/L) [4]',
+        'A1C test: ask your doctor how often to repeat it (normal range: below 5.7%) [4]',
         'CGM (optional): a continuous glucose monitor shows real-time patterns — ask your doctor whether it makes sense for you'
       ]
     },
@@ -381,6 +381,7 @@ export default function PrediabetesPlanPage() {
                 <li>Knowler WC, et al. Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. N Engl J Med 2002;346:393-403.</li>
                 <li>Tuomilehto J, et al. Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance. N Engl J Med 2001;344:1343-1350.</li>
                 <li>Perreault L, et al. Effect of regression from prediabetes to normal glucose regulation on long-term reduction in diabetes risk: results from the Diabetes Prevention Program Outcomes Study. Lancet 2012;379:2243-2251.</li>
+                <li>American Diabetes Association Professional Practice Committee. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2025. Diabetes Care 2025;48(Suppl 1):S27-S49. doi:10.2337/dc25-S002</li>
               </ol>
             </section>
 
