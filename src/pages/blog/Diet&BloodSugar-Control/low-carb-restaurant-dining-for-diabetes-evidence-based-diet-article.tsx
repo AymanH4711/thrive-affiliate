@@ -153,7 +153,7 @@ const articleContent: ArticleContent = {
 <p class="tbl-source">Editorial guidance - not derived from a single source study.</p>
 <p>Each week introduces a new adjustment, allowing you to monitor how your blood sugar responds. Starting with small, concrete changes helps avoid the "all-or-nothing" trap that can lead to frustration or relapse.</p>
 <p>For instance, swapping a fried chicken sandwich for a grilled version reduces the glycemic load by eliminating added fats and refined starches that can drive insulin secretion. This shift also tends to decrease post-meal triglycerides, which are linked to cardiovascular risk in people with diabetes.</p>
-<p>Replacing sugary drinks with sparkling water cuts out excess free sugars that contribute to insulin resistance. Even a single 12-oz soda can add 35-40 g of carbohydrates - enough to raise post-meal glucose by 30-50 mg/dL in many patients. Substituting water maintains hydration without the glucose surge.</p>
+<p>Replacing sugary drinks with sparkling water cuts out excess free sugars that contribute to insulin resistance. A single 12-oz soda can add a large amount of carbohydrate - enough to raise post-meal glucose in many patients. Substituting water maintains hydration without the glucose surge.</p>
 <p>Adding a side of beans or lentils increases protein and soluble fiber, which slows gastric emptying and blunts the glucose peak. The protein also promotes satiety, reducing the likelihood of overeating. Lentils contain resistant starch, which feeds gut microbiota and may support insulin sensitivity.</p>
 <p>Optimizing portion sizes with a smaller plate leverages the "portion distortion" phenomenon: people tend to eat more when presented with larger dishes. Using a smaller plate signals a smaller serving, helping you stop when full and preventing excess caloric intake that can lead to weight gain and hyperglycemia.</p>
 <p>Start with small changes, keep a log of your readings, and adjust as needed. If you notice significant changes in your glucose levels, discuss them with your clinician.</p>`,
@@ -171,7 +171,7 @@ const articleContent: ArticleContent = {
 <p>The snack options - celery with hummus and cottage cheese with cucumber - are low in glycemic load yet rich in fiber and protein, which help maintain satiety and prevent late-day glucose excursions.</p>
 <p>When dining out, requesting sauces on the side is critical because many condiments (ketchup, barbecue sauce, creamy dressings) contain hidden sugars that can add 10-15 g of carbohydrate per serving. Opting for vinaigrettes or mustard reduces this load while still delivering flavor.</p>
 <p>Whole-grain breads, when consumed, should be limited to one slice and paired with a protein source to mitigate the glycemic impact. A single slice of whole-grain bread can add 15-20 g of carbohydrate, which may overwhelm the insulin response if not balanced with adequate protein or fat.</p>
-<p>Exercise timing is also a key factor. A brisk walk after lunch leverages the post-meal window when insulin sensitivity is highest, allowing muscles to take up glucose more efficiently. Studies have shown that even light activity can reduce post-meal glucose by 10-15 mg/dL.</p>
+<p>Exercise timing is also a key factor. A brisk walk after lunch leverages the post-meal window when insulin sensitivity is highest, allowing muscles to take up glucose more efficiently. Studies have shown that even light activity can lower post-meal glucose.</p>
 <p>Finally, preparing batch-cooked staples such as lentils, roasted vegetables, and small portions of brown rice provides a convenient, low-carb foundation for quick meals or snacks. These foods are high in fiber, which slows carbohydrate absorption, and they can be portioned to maintain consistent carbohydrate intake throughout the day.</p>`,
       actionTip: "Batch-cook staples like lentils, roasted vegetables, and grilled proteins.",
       image: null,
@@ -180,7 +180,7 @@ const articleContent: ArticleContent = {
       heading: "Side Effects, Precautions, and Warnings",
       body: `<p>Transitioning to a low-carb restaurant dining approach can trigger a range of physiological responses as the body shifts from a carbohydrate-heavy to a protein- and fat-centric metabolism. In the first two weeks, many people report fatigue, hunger, or mood changes - symptoms that reflect the brain's adaptation to reduced glucose availability and increased reliance on ketone bodies and fatty acids for energy.</p>
 <p>These effects are usually transient. However, they can be amplified if you are on glucose-lowering medications, particularly insulin or sulfonylureas, which increase the risk of hypoglycemia when carbohydrate intake drops unexpectedly.</p>
-<p>Because most restaurants offer dishes that contain hidden sugars, starches, or high-glycemic side dishes (e.g., mashed potatoes, rice, or sugary sauces), it is essential to monitor your blood glucose more frequently during the first few weeks of dietary change. If you notice readings that fall below 70 mg/dL (3.9 mmol/L) or rise above 180 mg/dL (10 mmol/L), contact your clinician about adjusting your medication or meal plan accordingly. Do not adjust medication yourself.</p>
+<p>Because most restaurants offer dishes that contain hidden sugars, starches, or high-glycemic side dishes (e.g., mashed potatoes, rice, or sugary sauces), it is essential to monitor your blood glucose more frequently during the first few weeks of dietary change. If you notice readings that fall below 70 mg/dL (3.9 mmol/L) or rise above 180 mg/dL (10 mmol/L) - the thresholds flagged by the American Diabetes Association (ADA, 2025) - contact your clinician about adjusting your medication or meal plan accordingly. Do not adjust medication yourself.</p>
 <p>The table below summarizes medication classes that may require close monitoring or dose adjustment when adopting a low-carb menu strategy.</p>
 <h3>Medications That May Need Monitoring</h3>
 <div class="tbl-wrap"><table class="md-table"><thead><tr><th class="tbl-th">Medication Class</th><th class="tbl-th">Guidance</th></tr></thead><tbody><tr class="tbl-row-even"><td class="tbl-td">Insulin</td><td class="tbl-td">Consult your prescribing doctor before making any changes - do not adjust this medication yourself</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Sulfonylureas</td><td class="tbl-td">Consult your prescribing doctor before making any changes - do not adjust this medication yourself</td></tr><tr class="tbl-row-even"><td class="tbl-td">ACE inhibitors</td><td class="tbl-td">Consult your prescribing doctor before making any changes - do not adjust this medication yourself</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Metformin</td><td class="tbl-td">Consult your prescribing doctor before making any changes - do not adjust this medication yourself</td></tr></tbody></table></div>
@@ -308,6 +308,18 @@ const citations: ReferenceItem[] = [
     url: "https://diabetesatlas.org",
     status: "verified",
     studyType: "Report",
+  },
+  {
+    id: "ADA2025",
+    authors: "American Diabetes Association Professional Practice Committee",
+    year: 2025,
+    title: "6. Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes—2025",
+    journal: "Diabetes Care",
+    doi: "10.2337/dc25-S006",
+    pmid: "39651981",
+    url: "https://doi.org/10.2337/dc25-S006",
+    status: "verified",
+    studyType: "Guideline",
   },
 ];
 

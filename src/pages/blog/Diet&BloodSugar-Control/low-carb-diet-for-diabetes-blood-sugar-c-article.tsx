@@ -66,13 +66,13 @@ const articleContent: ArticleContent = {
   intro: `<p>A low-carb diet for diabetes blood sugar control is a structured eating plan that limits carbohydrate intake to improve blood glucose regulation. By reducing the amount of glucose entering the bloodstream, it helps lower post-meal spikes and supports long-term metabolic health.</p>
 <p>This approach is especially useful for people managing type 2 diabetes or prediabetes, as it can improve insulin sensitivity and reduce the need for medication.</p>`,
 
-  directAnswer: `Yes — clinical evidence supports low-carb eating for blood sugar control. Meta-analyses of randomized controlled trials report that low-carbohydrate diets produce modest but meaningful HbA1c reductions (roughly 0.3–0.7 percentage points) and lower fasting glucose (roughly 7–14 mg/dL) compared with higher-carbohydrate comparators in adults with type 2 diabetes. The effect is strongest when adherence is consistent, when the diet is tailored to the individual, and when it is combined with weight management and physical activity. It is not a cure, and it does not replace medical supervision — especially for anyone on insulin or sulfonylureas.`,
+  directAnswer: `Yes - clinical evidence supports low-carb eating for blood sugar control. A meta-analysis of randomized controlled trials in adults with type 2 diabetes found that low-carbohydrate diets lowered HbA1c by a mean of 0.34 percentage points (95% CI 0.06-0.63) compared with higher-carbohydrate diets, alongside improvements in fasting glucose (Snorgaard et al., 2017). A separate systematic review found a similar HbA1c advantage of 0.36 percentage points versus low-fat diets (van Zuuren et al., 2018). The effect is strongest when adherence is consistent, when the diet is tailored to the individual, and when it is combined with weight management and physical activity. It is not a cure, and it does not replace medical supervision - especially for anyone on insulin or sulfonylureas.`,
 
   keyTakeaways: [
     "A low-carb diet reduces post-meal glucose spikes by limiting refined carbs.",
     "It improves insulin sensitivity, aiding glucose uptake by cells.",
-    "HbA1c can drop modestly with consistent adherence (roughly 0.3–0.7 percentage points across meta-analyses).",
-    "Fasting glucose levels often decline within weeks of starting the diet (roughly 7–14 mg/dL).",
+    "HbA1c can drop modestly with consistent adherence (about 0.34 percentage points in a pooled meta-analysis).",
+    "Fasting glucose levels often decline within weeks of starting the diet.",
     "Energy levels may rise as the body adapts to fat as a fuel source.",
     "Mental focus can improve when blood sugar is stable.",
     "The diet can support cardiovascular health by improving lipid profiles.",
@@ -81,16 +81,16 @@ const articleContent: ArticleContent = {
 
   stats: [
     {
-      num: "0.3–0.7",
-      unit: "HbA1c Reduction (percentage points)",
-      label: "Range reported across low-carb diet meta-analyses in T2D",
-      source: "Snorgaard et al. 2017; van Zuuren et al. 2018",
+      num: "0.34",
+      unit: "Percentage-Point HbA1c Reduction",
+      label: "Mean reduction vs higher-carbohydrate diets in T2D (95% CI 0.06-0.63)",
+      source: "Snorgaard et al. 2017",
     },
     {
-      num: "7–14",
-      unit: "mg/dL",
-      label: "Typical fasting glucose reduction reported across meta-analyses",
-      source: "Snorgaard et al. 2017; van Zuuren et al. 2018",
+      num: "0.36",
+      unit: "Percentage-Point HbA1c Reduction",
+      label: "Mean reduction vs low-fat diets in T2D (95% CI 0.14-0.58)",
+      source: "van Zuuren et al. 2018",
     },
     {
       num: "589M",
@@ -120,7 +120,7 @@ const articleContent: ArticleContent = {
       heading: "Clinical Evidence: What Does Research Say About Low-Carb Diets for Diabetes?",
       body: `<p>Clinical research on carbohydrate-restricted diets has focused mainly on their impact on blood sugar control and cardiometabolic health in people with type 2 diabetes and insulin resistance.</p>
 <p>A randomized controlled feeding trial by Ebbeling and colleagues (2022) compared diets varying in carbohydrate content and found favorable changes in insulin-resistant dyslipidemia markers among participants on the lower-carbohydrate diet. This supports a mechanistic link between carbohydrate restriction and improved insulin sensitivity.</p>
-<p>Meta-analyses pooling multiple randomized trials have reported average HbA1c reductions in the range of roughly 0.3-0.7 percentage points and fasting glucose reductions on the order of 7-14 mg/dL with low-carbohydrate diets versus higher-carbohydrate comparators. The exact magnitude varies by study population, diet adherence, and trial duration.</p>
+<p>Meta-analyses pooling multiple randomized trials have reported an average HbA1c reduction of 0.34 percentage points (95% CI 0.06-0.63) with low-carbohydrate diets versus higher-carbohydrate comparators, together with lower fasting glucose (Snorgaard et al., 2017). A separate systematic review comparing low-carbohydrate with low-fat diets found a similar HbA1c advantage of 0.36 percentage points (van Zuuren et al., 2018). The exact magnitude varies by study population, diet adherence, and trial duration.</p>
 <p>It is worth noting that most of these trials run 12-24 weeks, involve modest sample sizes, and vary in how strictly participants followed the prescribed carbohydrate target. Longer-term studies are still needed to confirm sustained benefits and safety. Overall, the evidence base supports a low-carb diet as an effective tool for improving blood sugar control, particularly when adherence is consistent and the diet is tailored to the individual.</p>`,
       actionTip: "Track morning fasting glucose and post-meal readings for 2 weeks.",
       image: {
