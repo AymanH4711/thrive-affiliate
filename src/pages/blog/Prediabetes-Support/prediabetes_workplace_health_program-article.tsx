@@ -444,7 +444,7 @@ const PrediabetesWorkplaceHealthProgramScienceBackedGuidArticle: React.FC = () =
           summary="Structured, coached workplace programs can help employees with prediabetes lose weight and improve glucose control, but they work best alongside regular medical care. People taking insulin or a sulfonylurea should review medication needs with their clinician before increasing activity."
           caveats={[
             "Program quality varies; look for CDC recognition and trained coaches.",
-            "A workplace program does not replace prescribed treatment or clinical follow-up.",
+            "A workplace program can reduce reliance on medication over time, but changes to prescribed treatment should be made by your doctor based on follow-up testing — not decided independently.",
           ]}
         />
       </div>
