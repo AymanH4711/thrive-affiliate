@@ -828,7 +828,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                     Intermittent fasting is most powerful as part of a complete strategy — combined with a low-glycemic diet, exercise, targeted supplements, and sleep optimization. Our 2026 improvement guide covers the full protocol backed by the DPP Outcomes Study and ADA 2026 Standards of Care.
                   </p>
                   <Link
-                    to="/blog/reverse-prediabetes-2026"
+                    to="/blog/improve-prediabetes-2026"
                     className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
                   >
                     Read: How to Improve Prediabetes in 2026 — The Complete Protocol
@@ -847,7 +847,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               16:8 intermittent fasting targets AMPK activation, post-meal spikes, and insulin sensitivity on its own — a solid foundation for prediabetes management, with or without an added supplement.
             </p>
             <Link
-              to="/blog/reverse-prediabetes-2026"
+              to="/blog/improve-prediabetes-2026"
               className="inline-flex items-center gap-2 bg-white text-emerald-700 hover:bg-emerald-50 font-bold px-8 py-4 rounded-xl transition shadow-md"
             >
               See the Full 5-Pillar Protocol <ArrowRight className="w-5 h-5" />

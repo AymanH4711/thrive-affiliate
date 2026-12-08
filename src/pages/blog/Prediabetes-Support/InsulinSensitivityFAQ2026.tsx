@@ -658,7 +658,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
                     Insulin sensitivity is one part of a larger clinical picture. Our prediabetes guide walks through the broader evidence—including what the DPP Outcomes Study and the ADA 2026 Standards of Care do and do not support.
                   </p>
                   <Link
-                    to="/blog/reverse-prediabetes-2026"
+                    to="/blog/improve-prediabetes-2026"
                     className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
                   >
                     Read the prediabetes guide

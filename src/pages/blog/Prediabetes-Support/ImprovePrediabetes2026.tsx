@@ -1,4 +1,4 @@
-// src/pages/blog/ReversePrediabetes2026.tsx
+// src/pages/blog/ImprovePrediabetes2026.tsx
 // ThriveHealth — Master Prompt v2.2
 // Pillar Silo: Prediabetes | Natural Blood Sugar
 // Target: American seniors 40–75+ with prediabetes
@@ -96,14 +96,14 @@ const FAQItem: React.FC<{ question: string; answer: string; index: number }> = (
 };
 
 // ─── Component ───────────────────────────────────────────────────────────────
-const ReversePrediabetes2026: React.FC = () => {
+const ImprovePrediabetes2026: React.FC = () => {
 
   // ── Lead Magnet State ──────────────────────────────────────────────────────
   const [isLoading, setIsLoading] = useState(false);
   const [message, setMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
 
   // ── Silo Linking ───────────────────────────────────────────────────────────
-  const siloLinks = useSiloLinks('reverse-prediabetes-2026');
+  const siloLinks = useSiloLinks('improve-prediabetes-2026');
 
   // ── JSON-LD Schema ─────────────────────────────────────────────────────────
   const schemaMarkup = {
@@ -164,7 +164,7 @@ const ReversePrediabetes2026: React.FC = () => {
         email,
         name,
         resourceName: '7-Day Blood Sugar Reset Guide',
-        source: 'blog-reverse-prediabetes-2026',
+        source: 'blog-improve-prediabetes-2026',
       });
 
       if (subscribed || emailed) {
@@ -329,7 +329,7 @@ const ReversePrediabetes2026: React.FC = () => {
         description="The complete 2026 evidence-based protocol to improve prediabetes naturally. 5 pillars: diet, exercise, supplements, sleep, and stress. Backed by 2024–2026 clinical research."
         keywords="how to improve prediabetes, prediabetes improvement 2026, lower blood sugar naturally, berberine prediabetes, lifestyle intervention diabetes prevention"
         image={heroImage}
-        url="/blog/reverse-prediabetes-2026"
+        url="/blog/improve-prediabetes-2026"
         schema={schemaMarkup}
       />
 
@@ -352,7 +352,7 @@ const ReversePrediabetes2026: React.FC = () => {
             </span>
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
               How to Improve Prediabetes in 2026:
-              <span className="text-emerald-600"> The Complete 5-Pillar Protocol</span>
+              <span className="text-emerald-600"> The Complete 5-Pillar Evidence-Based Protocol</span>
             </h1>
             <div className="flex items-center gap-4 text-sm text-gray-600 mb-6">
               <span>ThriveHealth Team</span>
@@ -969,13 +969,13 @@ const ReversePrediabetes2026: React.FC = () => {
   );
 };
 
-export default ReversePrediabetes2026;
+export default ImprovePrediabetes2026;
 
 export const blogMeta: BlogArticleMeta = {
   title: "How to Improve Prediabetes in 2026: The Complete 5-Pillar Evidence-Based Protocol",
   excerpt: "The complete 2026 evidence-based protocol to improve prediabetes naturally. 5 pillars: diet, exercise, supplements, sleep, and stress. Backed by 2024-2026 clinical research.",
   readTime: "15 min read",
   image: "/images/blog/reverse-prediabetes-2026-hero.webp",
-  path: "/blog/reverse-prediabetes-2026",
+  path: "/blog/improve-prediabetes-2026",
   category: "prediabetes",
 };

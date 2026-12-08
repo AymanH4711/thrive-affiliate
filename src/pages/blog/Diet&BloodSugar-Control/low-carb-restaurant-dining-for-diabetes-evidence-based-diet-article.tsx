@@ -855,7 +855,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
                 Outcomes Study and ADA 2026 Standards of Care.
               </p>
               <Link
-                to="/blog/reverse-prediabetes-2026"
+                to="/blog/improve-prediabetes-2026"
                 className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl transition shadow-md"
               >
                 Read: How to Improve Prediabetes in 2026 — The Complete Protocol

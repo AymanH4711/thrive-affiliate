@@ -468,7 +468,7 @@ const PrediabetesWorkplaceHealthProgramScienceBackedGuidArticle: React.FC = () =
       <section className="mb-12 rounded-2xl border border-emerald-200 bg-emerald-50 p-6">
         <h2 className="text-xl font-bold text-emerald-900 mb-3">Related Guides</h2>
         <ul className="space-y-2 text-emerald-800">
-          <li><Link to="/prediabetes-plan" className="underline hover:text-emerald-950">Prediabetes reversal plan</Link> — the full step-by-step roadmap.</li>
+          <li><Link to="/prediabetes-plan" className="underline hover:text-emerald-950">The 5-Step Prediabetes Plan</Link> — the full step-by-step roadmap.</li>
           <li><Link to="/prediabetes-diet" className="underline hover:text-emerald-950">Prediabetes diet and nutrition guide</Link> — what to eat for steadier blood sugar.</li>
           <li><Link to="/prediabetes-exercise" className="underline hover:text-emerald-950">Prediabetes exercise guide</Link> — how to build an activity routine safely.</li>
           <li><Link to="/prediabetes-sleep-stress" className="underline hover:text-emerald-950">Sleep and stress guide</Link> — why rest and stress management matter for glucose.</li>

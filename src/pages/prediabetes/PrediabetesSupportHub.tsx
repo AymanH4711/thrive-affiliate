@@ -1,6 +1,6 @@
 // src/pages/prediabetes/PrediabetesSupportHub.tsx
 // Route: /prediabetes-support
-// Entry hub page — distinct from ReversePrediabetesPage (/prediabetes-plan)
+// Entry hub page — distinct from PrediabetesPlanPage (/prediabetes-plan)
 // Purpose: explain what prediabetes is, who is at risk, and link to all sub-resources
 
 import { Link } from 'react-router-dom';
