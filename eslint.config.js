@@ -21,7 +21,11 @@ export default tseslint.config(
       ...reactHooks.configs.recommended.rules,
       'react-refresh/only-export-components': [
         'warn',
-        { allowConstantExport: true },
+        // BlogPage.tsx discovers articles with import.meta.glob and reads
+        // mod.blogMeta from the same module, so every article file must export
+        // blogMeta next to its component. Splitting it out would silently drop
+        // the article from /blog.
+        { allowConstantExport: true, allowExportNames: ['blogMeta'] },
       ],
       '@typescript-eslint/no-unused-vars': 'off',
       '@typescript-eslint/no-explicit-any': 'off',
