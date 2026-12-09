@@ -37,6 +37,7 @@ import BestFoodsBloodSugar from "./pages/blog/Diet&BloodSugar-Control/BestFoodsB
 import LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-diet-for-diabetes-blood-sugar-c-article";
 import LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-restaurant-dining-for-diabetes-evidence-based-diet-article";
 import PostMealWalks from "./pages/blog/Exercise&Movement/PostMealWalks";
+import ExerciseForBloodSugarControlInType2DiabetesScienceArticle from "./pages/blog/Exercise&Movement/ExerciseForBloodSugarControlInType2DiabetesScienceArticle";
 import CGMvsBloodGlucoseMeter from "./pages/blog/Glucose-Monitoring/CGMvsBloodGlucoseMeter";
 import BerberineVsMetformin from "./pages/blog/Supplements&Natural-Health/BerberineVsMetformin";
 import GlucoTrustDiabetesScienceBackedBenefitArticle from "./pages/blog/Supplements&Natural-Health/glucotrust-diabetes-science-backed-benef-article";
@@ -142,6 +143,7 @@ function App() {
 
               {/* ── Blog: Exercise & Movement ───────────────────────────────── */}
               <Route path="/blog/post-meal-walks"                  element={<PostMealWalks />} />
+              <Route path="/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science" element={<ExerciseForBloodSugarControlInType2DiabetesScienceArticle />} />
 
               {/* ── Blog: Glucose Monitoring ─────────────────────────────────── */}
               <Route path="/blog/cgm-vs-bgm"                   element={<CGMvsBloodGlucoseMeter />} />
