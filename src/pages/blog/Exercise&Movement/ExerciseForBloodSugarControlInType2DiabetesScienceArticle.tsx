@@ -71,17 +71,17 @@ interface ArticleContent {
 }
 
 const articleContent: ArticleContent = {
-  intro: `<p>Exercise for blood sugar is a structured physical activity plan designed to lower blood glucose levels and improve insulin sensitivity in people with type 2 diabetes. By engaging muscle tissue and enhancing glucose uptake, regular movement helps keep daily glucose readings within target ranges and reduces the risk of complications.</p>`,
+  intro: `<p>Exercise for blood sugar means regular movement that supports glucose uptake by working muscles and may improve insulin sensitivity. Its effects vary from person to person, and an activity plan should fit your health, treatment, and abilities.</p>`,
 
   keyTakeaways: [
-    "Regular physical activity improves insulin sensitivity and lowers post-meal blood glucose.",
+    "Regular physical activity can support insulin sensitivity and post-meal glucose management.",
     "In short-term trials, light walking after a meal produced a smaller post-meal glucose rise than staying seated.",
     "Breaking up prolonged sitting improved glucose regulation more than one continuous walk in a trial in adults with overweight or obesity.",
     "In shift workers, physical activity was associated with better insulin sensitivity — an association, not proof of cause.",
     "Start low and progress gradually, and get clearance first if you have complications.",
     "A habit log makes short-term behaviours easier to repeat; the trials tested the activity, not the tracker.",
     "Dietary change is widely recommended alongside activity but is not examined by the studies cited here.",
-    "Logging a few habits each day makes it easier to notice which changes line up with better post-meal readings."
+    "A simple habit log can help you notice which routines coincide with your own post-meal readings."
   ],
 
   stats: [
@@ -95,7 +95,7 @@ const articleContent: ArticleContent = {
   sections: [
     {
       heading: "What Is Exercise for Blood Sugar and How Does It Affect the Body?",
-      body: `<p>Exercise for blood sugar is any planned, structured, repeated movement that raises heart rate and energy expenditure and helps your muscles take up glucose. It includes walking, cycling, resistance training, and short activity breaks.</p>
+      body: `<p>Exercise for blood sugar includes planned, repeated movement that engages muscles and increases energy use. Examples include walking, cycling, resistance training, and short activity breaks.</p>
 <h3>Mechanism</h3>
 <p>Exercise lowers blood glucose partly through a protein called GLUT4, which acts as a doorway letting glucose into muscle cells. Normally insulin signals GLUT4 to move to the cell surface — a move researchers call translocation. Muscle contraction can trigger that same move without insulin, which is why activity can lower glucose even when insulin is working poorly. This is the main reason a walk after a meal can blunt the glucose rise that follows eating.</p>
 <p>Regular training also increases the number of mitochondria, the cell's energy-producing units, improving how muscle handles fuel over time.</p>
@@ -174,7 +174,7 @@ const articleContent: ArticleContent = {
 <h3>Common Adjustment Effects</h3>
 <ul><li>Muscle soreness after resistance training</li><li>Fatigue if intensity is too high</li><li>Sleep changes after late-day activity</li></ul>
 <p>Gradual progression, adequate hydration and eating enough overall help. There is no need to hit a narrow post-workout feeding "window" — total daily protein and carbohydrate matter more than exact timing.</p>
-<h3>Specific Warnings for Diabetes Patients</h3>
+<h3>Specific Considerations for People With Diabetes</h3>
 <p>Muscle keeps taking up glucose for hours after activity, so glucose can fall later in the day or overnight. If you use insulin or a sulfonylurea, agree a monitoring and adjustment plan with your prescriber before changing your activity, and never adjust a dose on your own. Very intense sessions can briefly raise glucose through a stress-hormone response; that rise is usually temporary.</p>
 <h3>Precautions Table</h3>
 <div class="tbl-wrap"><table class="md-table"><thead><tr><th class="tbl-th">Condition</th><th class="tbl-th">Modification</th><th class="tbl-th">Reason</th></tr></thead><tbody><tr class="tbl-row-even"><td class="tbl-td">Heart disease</td><td class="tbl-td">Low-impact walking</td><td class="tbl-td">Limit cardiac strain</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Peripheral neuropathy</td><td class="tbl-td">Well-fitting, supportive shoes</td><td class="tbl-td">Reduce fall and foot-injury risk</td></tr><tr class="tbl-row-even"><td class="tbl-td">Renal impairment</td><td class="tbl-td">Moderate intensity, steady fluids</td><td class="tbl-td">Avoid dehydration</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Pregnancy</td><td class="tbl-td">Follow your maternity team's advice</td><td class="tbl-td">Individual assessment</td></tr><tr class="tbl-row-even"><td class="tbl-td">Osteoarthritis</td><td class="tbl-td">Low-impact resistance</td><td class="tbl-td">Protect joints</td></tr></tbody></table></div>
@@ -234,7 +234,7 @@ const articleContent: ArticleContent = {
 
   faq: [
     {
-      q: "How quickly does exercise for blood sugar improve blood sugar?",
+      q: "How soon can activity affect blood glucose?",
       a: "The cited trials measure acute effects: a short walk or an activity break can lower the glucose rise after that same meal. These studies did not measure longer-term HbA1c change, so no timeframe for HbA1c improvement can be quoted from them. Ask your care team when to recheck your own numbers."
     },
     {
@@ -350,7 +350,7 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
     <ArticleLayout
       seo={{
         title: "Exercise for Blood Sugar Control in Type 2 Diabetes: Science-Backed Guide",
-        description: "Exercise for blood sugar improves insulin sensitivity and post-meal glucose control in type 2 diabetes. Learn how to start safely and track progress.",
+        description: "Exercise for blood sugar: how regular movement may support post-meal glucose management, how to begin safely, and how to track habits.",
         keywords: "exercise for blood sugar, insulin sensitivity, glucose metabolism, prediabetes, type 2 diabetes, HbA1c, blood glucose, metabolic health",
         image: "/images/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science-/hero.webp",
         url: "/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science",
@@ -374,7 +374,7 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
           style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }}
         />
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>
-          Exercise for blood sugar improves insulin sensitivity and post-meal glucose control in type 2 diabetes. Learn how to start safely and track progress.
+          Exercise for blood sugar: how regular movement may support post-meal glucose management, how to begin safely, and how to track habits.
         </figcaption>
       </figure>
 
@@ -501,7 +501,7 @@ export default ExerciseForBloodSugarControlInType2DiabetesScienceArticle;
 
 export const blogMeta: BlogArticleMeta = {
   title: "Exercise for Blood Sugar Control in Type 2 Diabetes: Science-Backed Guide",
-  excerpt: "Exercise for blood sugar improves insulin sensitivity and post-meal glucose control in type 2 diabetes. Learn how to start safely and track progress.",
+  excerpt: "Exercise for blood sugar: how regular movement may support post-meal glucose management, how to begin safely, and how to track habits.",
   readTime: "10 min read",
   image: "/images/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science-/hero.webp",
   thumbnail: "/images/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science-/thumbnail.webp",
