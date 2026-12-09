@@ -93,7 +93,6 @@ const CATEGORY_CONFIG: Record<BlogCategoryKey, CategoryConfig> = {
 // separated from real articles instead of mixed into the same array.
 const COMING_SOON: Record<BlogCategoryKey, Article[]> = {
   prediabetes: [
-    { title: 'Coming Soon: Managing Prediabetes at Work', excerpt: 'Strategies for maintaining healthy habits in a busy work environment.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
     { title: 'Coming Soon: Family Support & Accountability', excerpt: 'How to involve your loved ones in your improvement journey.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
   ],
   diet: [
