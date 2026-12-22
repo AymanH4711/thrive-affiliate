@@ -206,7 +206,7 @@ const articles: Record<string, any> = {
     category: 'Supplements & Natural Health',
     pillarId: 'insulin-resistance',
     readTime: '8 min read',
-    hasAffiliateLinks: true,
+    hasAffiliateLinks: false,
     image: '/images/blog/berberine-vs-metformin-comparison.webp',
     url: '/blog/berberine-vs-metformin',
     keywords: 'berberine, blood sugar supplement, berberine research, natural blood sugar support',
@@ -245,10 +245,6 @@ const articles: Record<string, any> = {
       }
     ],
     resources: [
-      // Real affiliate destination, mirrored from the same offer already linked in
-      // BerberineVsMetformin.tsx:369. Do not replace with /buy/berberine: no such
-      // route exists.
-      { text: 'Buy quality berberine (500mg capsules)', action: 'affiliate', url: 'https://www.digistore24.com/redir/352613/Ayman_Hathoot/' },
       { text: 'Learn about berberine + metformin combo', action: 'link' },
       { text: 'Find research papers on berberine', action: 'link' }
     ],

@@ -47,7 +47,6 @@ import FiveWarningSignsPrediabetes from "./pages/blog/Featured-Article/5WarningS
 
 // ── NEW articles ──────────────────────────────────────────────────────────────
 import BestSupplementStackingForType2DiabetesScienceBackeArticle from "./pages/blog/Supplements&Natural-Health/best-supplement-stacking-for-type-2-diab-article";
-import GlucoShieldProDietPlanEvidenceBasedGuideForBloodSuArticle from "./pages/blog/Diet&BloodSugar-Control/gluco-shield-pro-diet-plan-evidence-base-article";
 
 // BlogArticlePage is the fallback for any article not given its own route
 import BlogArticlePage from "./pages/BlogArticlePage";
@@ -138,8 +137,6 @@ function App() {
               <Route path="/blog/best-foods-blood-sugar"  element={<BestFoodsBloodSugar />} />
               <Route path="/blog/low-carb-diet-for-diabetes-blood-sugar-control-evidence-base" element={<LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle />} />
               <Route path="/blog/low-carb-restaurant-dining-for-diabetes-evidence-based-dieta" element={<LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle />} />
-              {/* ── NEW: Gluco Shield Pro Diet Plan ── */}
-              <Route path="/blog/gluco-shield-pro-diet-plan-evidence-based-guide-for-blood-su" element={<GlucoShieldProDietPlanEvidenceBasedGuideForBloodSuArticle />} />
 
               {/* ── Blog: Exercise & Movement ───────────────────────────────── */}
               <Route path="/blog/post-meal-walks"                  element={<PostMealWalks />} />

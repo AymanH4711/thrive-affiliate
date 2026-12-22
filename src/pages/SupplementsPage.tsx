@@ -27,8 +27,8 @@ export default function SupplementsPage() {
       description: 'Everyday herbal and mineral options studied for their role in glucose control and post-meal stability',
       icon: Heart,
       color: 'emerald',
-      productCount: 2,
-      products: ['Berberine', 'Diabetes Solution Kit E-books'],
+      productCount: 1,
+      products: ['Diabetes Solution Kit E-books'],
       pillarLink: '/prediabetes-support',
       pillarName: 'Prediabetes Support',
       bestFor: 'Prediabetes, high A1C (5.7%+), blood sugar spikes'

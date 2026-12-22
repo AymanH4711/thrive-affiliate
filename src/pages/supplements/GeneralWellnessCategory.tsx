@@ -30,6 +30,14 @@ export default function GeneralWellnessCategory() {
     colorClass: 'teal',
     icon: ShieldCheck,
     pillarLink: '/natural-blood-sugar',
+    // STANDING PROCESS: When a new blog article promotes a supplement with a
+    // real affiliate link, check whether that product has been through the
+    // vetting pipeline (see product-vetting records) before adding a matching
+    // CTA card to its category page. Do not add a card automatically just
+    // because a blog article mentions a product — verify brand name, affiliate
+    // link, and vetting status (PASS/REVIEW/AVOID) match between the article
+    // and the card first, since a mismatch or an AVOID-flagged product has
+    // reached the shop page before without this check.
     products: [
       {
         id: "diabetes-self-tracking-pos",

@@ -353,33 +353,6 @@ const BerberineVsMetformin: React.FC = () => {
             </div>
           </section>
 
-          {/* CTA #1 — Mid-Article */}
-          <section className="mb-12">
-            <div className="bg-gradient-to-br from-emerald-700 to-teal-600 text-white rounded-2xl p-8 text-center shadow-lg">
-              <Zap className="w-12 h-12 text-emerald-200 mx-auto mb-4" />
-              <h3 className="text-2xl font-bold mb-3">
-                Considering Berberine? See Current Pricing
-              </h3>
-              <p className="text-emerald-100 mb-6 max-w-xl mx-auto leading-relaxed">
-                This listing on Digistore24 offers a berberine supplement aimed at blood sugar
-                support. Check the product page directly for its exact formula, dosing, and
-                any third-party testing before you buy.
-              </p>
-              <a
-                href="https://www.digistore24.com/redir/352613/Ayman_Hathoot/"
-                target="_blank"
-                rel="noopener noreferrer sponsored"
-                className="inline-flex items-center gap-2 bg-white text-emerald-700 hover:bg-emerald-50 font-bold px-8 py-4 rounded-xl transition shadow-md"
-              >
-                Check Berberine Supplement Price on Digistore24
-                <ArrowRight className="w-5 h-5" />
-              </a>
-              <p className="text-xs text-emerald-300 mt-4">
-                Affiliate disclosure: We earn a commission at no extra cost to you.
-              </p>
-            </div>
-          </section>
-
           {/* Section 3: Side Effects & Safety */}
           <section id="side-effects" className="mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Side Effects & Safety Profile</h2>
@@ -658,22 +631,13 @@ const BerberineVsMetformin: React.FC = () => {
 
           {/* Footer Disclaimers */}
           <footer className="border-t-2 border-gray-200 pt-8">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
-                <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
-                <p className="text-xs text-amber-800 leading-relaxed">
-                  This article is for educational purposes only. It is not medical advice. 
-                  Always consult a qualified healthcare provider before starting supplements or changing medications. 
-                  ThriveHealth does not diagnose, treat, cure, or prevent disease. Individual results may vary.
-                </p>
-              </div>
-              <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
-                <h4 className="font-bold text-blue-900 mb-3">💰 Affiliate Disclosure</h4>
-                <p className="text-xs text-blue-800 leading-relaxed">
-                  ThriveHealth may earn a commission from affiliate partnerships and product links. 
-                  This does not affect product pricing. We only recommend products we believe in based on research and quality standards.
-                </p>
-              </div>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
+              <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
+              <p className="text-xs text-amber-800 leading-relaxed">
+                This article is for educational purposes only. It is not medical advice. 
+                Always consult a qualified healthcare provider before starting supplements or changing medications. 
+                ThriveHealth does not diagnose, treat, cure, or prevent disease. Individual results may vary.
+              </p>
             </div>
           </footer>
         </article>

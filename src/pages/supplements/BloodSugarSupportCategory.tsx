@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, AlertCircle, Pill, Heart, Zap, ShieldCheck, Activity } from 'lucide-react';
+import { ArrowRight, CheckCircle, AlertCircle, Heart, Zap, ShieldCheck, Activity } from 'lucide-react';
 import { SEO } from "@/components/seo/SEO";
 
 export default function BloodSugarSupportCategory() {
@@ -18,20 +18,15 @@ export default function BloodSugarSupportCategory() {
     colorClass: 'emerald',
     icon: Heart,
     pillarLink: '/natural-blood-sugar',
+    // STANDING PROCESS: When a new blog article promotes a supplement with a
+    // real affiliate link, check whether that product has been through the
+    // vetting pipeline (see product-vetting records) before adding a matching
+    // CTA card to its category page. Do not add a card automatically just
+    // because a blog article mentions a product — verify brand name, affiliate
+    // link, and vetting status (PASS/REVIEW/AVOID) match between the article
+    // and the card first, since a mismatch or an AVOID-flagged product has
+    // reached the shop page before without this check.
     products: [
-      {
-        id: "berberine",
-        name: "Berberine",
-        type: "supplement" as const,
-        tagline: "The Metabolic Master Switch",
-        description: "Often called 'nature's Metformin', Berberine activates AMPK, the enzyme that regulates metabolism.",
-        benefits: ["Lowers fasting blood sugar", "Reduces A1C levels", "Improves cholesterol profile"],
-        // TODO: still a placeholder — replace with the real Digistore24
-        // product link once provided.
-        recommendedBrand: "Thorne Berberine-500",
-        affiliateLink: "https://discover.insulinherb.com/berberine-v2/?aff=Ayman_Hathoot",
-        icon: Pill
-      },
       {
         id: "diabetes-solution-kit",
         name: "Diabetes Solution Kit E-books",
@@ -86,9 +81,9 @@ export default function BloodSugarSupportCategory() {
   return (
     <>
       <SEO
-        title="Blood Sugar Support Supplements | Berberine & More"
-        description="Top blood sugar support supplements: Berberine (nature's metformin), Cinnamon Extract, Chromium. Clinical evidence, dosing, ratings, and buying guide included."
-        keywords="berberine supplement, cinnamon supplement, chromium picolinate, blood sugar support, diabetes supplement"
+        title="Blood Sugar Support Guides & Resources"
+        description="Explore blood sugar support resources, including the Diabetes Solution Kit digital guide with a cookbook, carb-counting cheatsheet and grocery list."
+        keywords="blood sugar support, diabetes guide, prediabetes resources, carb counting, diabetes solution kit"
         image="/images/og-default.png"
         url="/supplements/blood-sugar-support"
         schema={schema}
@@ -180,15 +175,9 @@ export default function BloodSugarSupportCategory() {
                      <div className={`p-2 ${colors.iconBg} rounded-lg shadow-sm border ${colors.lightBorder}`}>
                        <product.icon className="w-6 h-6" />
                      </div>
-                     {product.type === 'guide' || !product.rating ? (
-                       <div className="flex items-center gap-1 bg-gray-50 px-2 py-1 rounded text-xs font-bold text-gray-600 border border-gray-200">
-                         {product.type === 'guide' ? 'Digital Guide' : 'Supplement'}
-                       </div>
-                     ) : (
-                       <div className="flex items-center gap-1 bg-yellow-50 px-2 py-1 rounded text-xs font-bold text-yellow-700 border border-yellow-100">
-                         ★ {product.rating}
-                       </div>
-                     )}
+                     <div className="flex items-center gap-1 bg-gray-50 px-2 py-1 rounded text-xs font-bold text-gray-600 border border-gray-200">
+                       Digital Guide
+                     </div>
                    </div>
                    <h3 className="text-xl font-bold text-gray-900 mb-1">{product.name}</h3>
                    <p className={`text-sm font-medium ${colors.linkColor}`}>{product.tagline}</p>
@@ -216,30 +205,18 @@ export default function BloodSugarSupportCategory() {
 
                    {/* CTA */}
                    <div className="mt-auto pt-6 border-t border-gray-100">
-                     <div className="text-xs text-gray-500 mb-1">{product.type === 'guide' ? 'Created By:' : 'Recommended Brand:'}</div>
+                     <div className="text-xs text-gray-500 mb-1">Created By:</div>
                      <div className="font-semibold text-gray-900 mb-4 flex items-center gap-1">
                        <ShieldCheck className={`w-4 h-4 ${colors.icon}`} />
-                       {product.type === 'guide' ? product.creator : product.recommendedBrand}
+                       {product.creator}
                      </div>
-                     {product.type === 'guide' ? (
-                       <Link
-                         to={product.internalLink}
-                         className={`flex items-center justify-center gap-2 w-full bg-gray-900 text-white font-bold py-3 rounded-xl transition-colors shadow-lg shadow-gray-200 ${colors.button}`}
-                       >
-                         See What's Inside
-                         <ArrowRight className="w-4 h-4" />
-                       </Link>
-                     ) : (
-                       <a
-                         href={product.affiliateLink}
-                         target="_blank"
-                         rel="noopener noreferrer sponsored"
-                         className={`flex items-center justify-center gap-2 w-full bg-gray-900 text-white font-bold py-3 rounded-xl transition-colors shadow-lg shadow-gray-200 ${colors.button}`}
-                       >
-                         Check Price
-                         <ArrowRight className="w-4 h-4" />
-                       </a>
-                     )}
+                     <Link
+                       to={product.internalLink}
+                       className={`flex items-center justify-center gap-2 w-full bg-gray-900 text-white font-bold py-3 rounded-xl transition-colors shadow-lg shadow-gray-200 ${colors.button}`}
+                     >
+                       See What's Inside
+                       <ArrowRight className="w-4 h-4" />
+                     </Link>
                    </div>
                  </div>
                </div>
@@ -286,7 +263,7 @@ export default function BloodSugarSupportCategory() {
                 <div>
                   <h3 className="font-bold text-sm text-blue-900 mb-1">💰 Affiliate Disclosure</h3>
                   <p className="text-xs text-blue-800 leading-relaxed font-semibold">
-                    <strong>Transparency notice:</strong> This page contains affiliate links to supplement products, including the brands listed above. ThriveHealth360 may earn a commission if you purchase through these links, at <strong>no additional cost to you</strong>. Commission doesn't determine which products we list or how we describe them; our product descriptions, benefit claims, and the scientific information here are based on evidence quality, third-party testing, and ingredient transparency. We only recommend products that meet our research and quality standards. This disclosure is provided in accordance with the FTC&apos;s guidelines on endorsements and testimonials.
+                    <strong>Transparency notice:</strong> This page features affiliate products, including the digital guide listed above. ThriveHealth360 may earn a commission if you purchase through these links, at <strong>no additional cost to you</strong>. Commission doesn't determine which products we list or how we describe them; our product descriptions, benefit claims, and the scientific information here are based on evidence quality, third-party testing, and ingredient transparency. We only recommend products that meet our research and quality standards. This disclosure is provided in accordance with the FTC&apos;s guidelines on endorsements and testimonials.
                   </p>
                 </div>
               </div>
