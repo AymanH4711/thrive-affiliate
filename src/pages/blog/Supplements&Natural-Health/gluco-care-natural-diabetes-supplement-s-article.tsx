@@ -72,7 +72,7 @@ const articleContent: ArticleContent = {
       "actionTip": "Consult your healthcare provider before making changes to your routine.",
       "image": {
         "path": "/images/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi/benefits.webp",
-        "alt": "Clinical research and evidence on gluco, care, glucose",
+        "alt": "Hand pointing to a line chart on a tablet beside a blood glucose meter",
         "caption": ""
       }
     },
@@ -94,7 +94,7 @@ const articleContent: ArticleContent = {
       "actionTip": "Consult your healthcare provider before making changes to your routine.",
       "image": {
         "path": "/images/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi/precautions.webp",
-        "alt": "Doctor consultation and safety precautions for gluco, care, glucose",
+        "alt": "Hands resting on an open paper folder on a desk",
         "caption": ""
       }
     },
@@ -197,8 +197,8 @@ const GlucoCareNaturalDiabetesSupplementScienceBackedBenArticle: React.FC = () =
       title="Gluco Care Natural Diabetes Supplement: Science-Backed Benefits & How to Use"
     >
       <figure style={{ marginBottom: "2rem", borderRadius: "0.75rem", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,.08)" }}>
-        <img src={"/images/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi/hero.webp"} alt={"Illustration related to gluco, care, glucose for blood sugar and metabolic health"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
-        <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>Gluco Care natural diabetes supplement helps support blood sugar control with evidence-based ingredients. Learn how it works, clinical evidence, and safe use.</figcaption>
+        <img src={"/images/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi/hero.webp"} alt={"Cinnamon sticks, star anise, chamomile and dried herbs on a kitchen counter"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
+        <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>What research says about the types of ingredients in Gluco Care, and the safety questions to raise with your healthcare provider.</figcaption>
       </figure>
 
       {/* Buy button and affiliate link removed 2026-12-22: product has not been

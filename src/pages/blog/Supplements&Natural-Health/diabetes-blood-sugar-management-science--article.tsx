@@ -74,7 +74,7 @@ const articleContent: ArticleContent = {
       "actionTip": "Ask your healthcare provider which lab tests (e.g., HbA1c, fasting glucose) and monitoring schedule are right for you.",
       "image": {
         "path": "/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/benefits.webp",
-        "alt": "Clinical research and evidence on glucose, insulin, berberine",
+        "alt": "Hands holding a tablet that shows a simple line chart",
         "caption": ""
       }
     },
@@ -96,7 +96,7 @@ const articleContent: ArticleContent = {
       "actionTip": "Show the full ingredient label to your pharmacist before starting.",
       "image": {
         "path": "/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/precautions.webp",
-        "alt": "Doctor consultation and safety precautions for glucose, insulin, berberine",
+        "alt": "Healthcare professional in a white coat reviewing a form on a clipboard",
         "caption": ""
       }
     },
@@ -245,7 +245,7 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
       title="Diabetes Blood Sugar Management: Science-Backed Benefits & How to Use"
     >
       <figure style={{ marginBottom: "2rem", borderRadius: "0.75rem", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,.08)" }}>
-        <img src={"/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/hero.webp"} alt={"Illustration related to glucose, insulin, berberine for blood sugar and metabolic health"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
+        <img src={"/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/hero.webp"} alt={"Kitchen counter with leafy salad, avocados, peppers, whole grains and olive oil"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>What berberine research shows about blood sugar, what the SLIN label actually contains, and the dosing and drug-interaction cautions to know first.</figcaption>
       </figure>
 
