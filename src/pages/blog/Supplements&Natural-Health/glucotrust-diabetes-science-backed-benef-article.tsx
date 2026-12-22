@@ -224,15 +224,18 @@ const GlucotrustDiabetesScienceBackedBenefitsHowToUseArticle: React.FC = () => {
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>Glucotrust diabetes: eight ingredients, what each is studied for, how it is dosed, and who should be cautious.</figcaption>
       </figure>
 
-      {/* Buy button and affiliate link removed 2026-12-22. Decision: HOLD. The label
-          dose and the refund term are unconfirmed. Restore only after both are
-          confirmed and a new decision is recorded. */}
+      {/* Buy button and affiliate link removed 2026-12-22. Decision: HOLD. No
+          per-ingredient amounts are published. The refund term is 60 days per the
+          vendor's terms and refund pages. Restore only after the Supplement Facts
+          panel is confirmed and a new decision is recorded. */}
       <div className="bg-amber-50 border border-amber-300 rounded-xl p-5 my-8 text-amber-900">
         <p className="leading-relaxed">
-          <strong>⚠️ Check before buying:</strong> when we reviewed GlucoTrust's sales page in December
-          2026, it promised a 60-day refund in some places and 180 days in another, and it did not state
-          a dose. More than one website also presents itself as the official seller. Confirm the label
-          and the refund terms in writing first. We do not currently link to this product.
+          <strong>⚠️ Check before buying:</strong> when we reviewed GlucoTrust's website in December
+          2026, we could not find the amount of each ingredient, including licorice, which can raise
+          blood pressure. Ask the vendor for the full Supplement Facts panel first. Its terms and
+          refund pages give a 60-day refund period, although a sales page pop-up mentions 180 days,
+          so plan on 60. More than one website also presents itself as the official seller. We do not
+          currently link to this product.
         </p>
       </div>
 
