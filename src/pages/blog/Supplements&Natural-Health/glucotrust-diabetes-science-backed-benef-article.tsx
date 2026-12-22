@@ -75,13 +75,13 @@ const articleContent: ArticleContent = {
       "actionTip": "Ask your healthcare provider which lab tests (e.g. HbA1c, fasting glucose) and monitoring schedule are right for you.",
       "image": {
         "path": "/images/blog/glucotrust-diabetes-science-backed-benefits-how-to-use/benefits.webp",
-        "alt": "Clinical research and evidence on glucotrust, glucose, insulin",
+        "alt": "Hand pointing to an overnight glucose chart on a tablet",
         "caption": ""
       }
     },
     {
       "heading": "Dosage and How to Use Glucotrust Diabetes for Blood Sugar",
-      "body": `<p>GlucoTrust's vendor site at getglucotrust.com says to take one capsule with a glass of water before bed. The Digistore24 sales page we link to does not state a dose. Follow the directions printed on your bottle, and do not take more than they say.</p>
+      "body": `<p>GlucoTrust's vendor site at getglucotrust.com says to take one capsule with a glass of water before bed. The Digistore24 sales page does not state a dose. Follow the directions printed on your bottle, and do not take more than they say.</p>
 <p>We found no vendor guidance for a week-by-week increase or for taking a capsule with each meal.</p>
 <h3>Before You Take the First Capsule</h3>
 <ul><li><strong>Check with your prescriber if you use insulin or a sulfonylurea.</strong> Gymnema may lower glucose, and a bedtime dose means low blood sugar could happen while you are asleep.</li><li><strong>Agree a monitoring plan.</strong> Ask when to check your glucose, including whether to check overnight.</li><li><strong>Do not adjust prescribed medication yourself.</strong> Any dose change is a decision for your prescriber.</li><li><strong>Tell your lab and doctor about the biotin.</strong> High biotin intake can interfere with some blood tests, including certain thyroid and heart tests.</li></ul>
@@ -114,7 +114,7 @@ const articleContent: ArticleContent = {
       "actionTip": "Review all current medications with your doctor before starting.",
       "image": {
         "path": "/images/blog/glucotrust-diabetes-science-backed-benefits-how-to-use/precautions.webp",
-        "alt": "Doctor consultation and safety precautions for glucotrust, glucose, insulin",
+        "alt": "Healthcare professional in a white coat reviewing printed notes",
         "caption": ""
       }
     },
@@ -163,7 +163,7 @@ const articleContent: ArticleContent = {
     },
     {
       "q": "What dose of glucotrust diabetes is recommended?",
-      "a": "The vendor site at getglucotrust.com says one capsule with water before bed. The sales page we link to does not state a dose, so follow the label on your bottle and do not exceed it. Speak to your prescriber first if you take insulin or a sulfonylurea."
+      "a": "The vendor site at getglucotrust.com says one capsule with water before bed. The Digistore24 sales page does not state a dose, so follow the label on your bottle and do not exceed it. Speak to your prescriber first if you take insulin or a sulfonylurea."
     },
     {
       "q": "Does GlucoTrust interact with medications?",
@@ -218,28 +218,22 @@ const GlucotrustDiabetesScienceBackedBenefitsHowToUseArticle: React.FC = () => {
       }}
       category="supplement"
       title="Glucotrust Diabetes: Science-Backed Benefits & How to Use"
-      affiliateCTA={{
-        productName: "GlucoTrust",
-        href: "https://getglucotrust.co/#aff=Ayman_Hathoot",
-      }}
-      hideStickyCTA={true}
     >
       <figure style={{ marginBottom: "2rem", borderRadius: "0.75rem", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,.08)" }}>
-        <img src={"/images/blog/glucotrust-diabetes-science-backed-benefits-how-to-use/hero.webp"} alt={"Illustration related to glucotrust, glucose, insulin for blood sugar and metabolic health"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
+        <img src={"/images/blog/glucotrust-diabetes-science-backed-benefits-how-to-use/hero.webp"} alt={"Bedroom at night with a blood glucose meter on the bedside table"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>Glucotrust diabetes: eight ingredients, what each is studied for, how it is dosed, and who should be cautious.</figcaption>
       </figure>
 
-      <div style={{ margin: "2rem 0" }}>
-        <div style={{ background: "linear-gradient(135deg, #064e3b 0%, #0f7a4e 100%)", color: "#fff", borderRadius: "1rem", padding: "2.5rem 2rem", textAlign: "center", boxShadow: "0 8px 32px rgba(6,78,59,.25)" }}>
-          <span style={{ display: "inline-block", background: "rgba(255,255,255,.15)", fontSize: ".75rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: ".08em", padding: ".3rem .9rem", borderRadius: "20px", marginBottom: "1rem" }}>
-            🌿 Natural Blood Sugar Support
-          </span>
-          <h2 style={{ fontFamily: "'Lora', Georgia, serif", fontSize: "clamp(1.25rem, 3vw, 1.75rem)", fontWeight: 700, color: "#fff", marginBottom: ".75rem", lineHeight: 1.3 }}>Considering GlucoTrust?</h2>
-          <p style={{ fontSize: "1rem", color: "rgba(255,255,255,.88)", marginBottom: "1.75rem", maxWidth: "520px", marginLeft: "auto", marginRight: "auto", lineHeight: 1.6 }}>Review the vendor's ingredients, price and refund terms, and read the cautions below, before you decide.</p>
-          <a href={"https://getglucotrust.co/#aff=Ayman_Hathoot"} target="_blank" rel="nofollow sponsored noopener noreferrer" style={{ background: "#fbbf24", color: "#1c1917", fontWeight: 700, fontSize: "1rem", padding: ".9rem 2.25rem", borderRadius: "40px", textDecoration: "none", display: "inline-block", boxShadow: "0 4px 16px rgba(251,191,36,.45)" }}>
-            Check Price & Availability
-          </a>
-        </div>
+      {/* Buy button and affiliate link removed 2026-12-22. Decision: HOLD. The label
+          dose and the refund term are unconfirmed. Restore only after both are
+          confirmed and a new decision is recorded. */}
+      <div className="bg-amber-50 border border-amber-300 rounded-xl p-5 my-8 text-amber-900">
+        <p className="leading-relaxed">
+          <strong>⚠️ Check before buying:</strong> when we reviewed GlucoTrust's sales page in December
+          2026, it promised a 60-day refund in some places and 180 days in another, and it did not state
+          a dose. More than one website also presents itself as the official seller. Confirm the label
+          and the refund terms in writing first. We do not currently link to this product.
+        </p>
       </div>
 
       <nav style={{ background: "#fafafa", border: "1px solid #e5e7eb", borderRadius: ".875rem", padding: "1.25rem 1.5rem", margin: "2rem 0" }}>

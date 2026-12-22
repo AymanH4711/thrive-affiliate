@@ -249,8 +249,8 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>What berberine research shows about blood sugar, what the SLIN label actually contains, and the dosing and drug-interaction cautions to know first.</figcaption>
       </figure>
 
-      {/* Buy button and affiliate link removed 2026-12-22: product has not been
-          through the vetting pipeline. Restore only after a recorded PASS. */}
+      {/* Buy button and affiliate link removed 2026-12-22: vetted the same
+          day. Decision: AVOID. Do not restore without a new recorded decision. */}
       <nav style={{ background: "#fafafa", border: "1px solid #e5e7eb", borderRadius: ".875rem", padding: "1.25rem 1.5rem", margin: "2rem 0" }}>
         <div style={{ fontWeight: 700, color: "#064e3b", fontSize: ".9rem", textTransform: "uppercase", letterSpacing: ".05em", marginBottom: ".75rem" }}>
           📋 In This Article

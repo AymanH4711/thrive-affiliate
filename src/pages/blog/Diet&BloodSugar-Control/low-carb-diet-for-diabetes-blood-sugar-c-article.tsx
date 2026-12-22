@@ -842,16 +842,15 @@ const LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle: React.FC = () =
         </React.Fragment>
       ))}
 
-      {/* ---- CTA: The Herbal Remedy Companion (2026-08) ----
-          Verified before adding: real self-published guide (470+ pages,
-          thehomeprepper.com/book, Digistore24 product 466293), author
-          discloses not being a doctor, consistent 60-day guarantee (not
-          contradictory terms), and its core blood-sugar claim is backed by
-          a real, correctly-cited RCT (Khan et al. 2024, Food Science &
-          Nutrition, DOI 10.1002/fsn3.3965 — independently verified, exact
-          match on authors/journal/volume/pages). This is a broad herbalism
-          reference covering many topics beyond diabetes — framed here
-          accordingly, not as a blood-sugar-specific product. */}
+      {/* ---- CTA: The Herbal Remedy Companion ----
+          Digistore24 product 466293, thehomeprepper.com/book. Re-vetted
+          2026-12-22. Decision: approved with conditions:
+          - describe it only as a general herbalism reference
+          - state that the author name is a pen name and not a doctor
+          - do not repeat the author's story, the reader testimonials, or any
+            blood sugar claim
+          The earlier "470+ pages" and turmeric/post-meal blood sugar wording
+          was removed: neither is on the current sales page. */}
       <section className="mb-12">
         <div
           style={{
@@ -901,11 +900,11 @@ const LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle: React.FC = () =
               lineHeight: 1.6,
             }}
           >
-            <em>The Herbal Remedy Companion</em> is a 470+ page self-published guide to preparing
-            herbs and spices at home — teas, tinctures, and kitchen combinations, including a
-            turmeric-and-black-pepper pairing studied for reducing post-meal blood sugar. It's a
-            general herbalism reference covering many topics beyond diabetes, not a
-            blood-sugar-specific product, and it's a book, not a substitute for medical treatment.
+            <em>The Herbal Remedy Companion</em> is a self-published digital guide to preparing herbs and
+            spices at home, including teas and herb pairings, with notes on who should avoid each herb.
+            It covers many topics beyond diabetes and is not a blood sugar treatment. The author name
+            is a pen name, and the author is not a doctor. Check with your pharmacist before using any
+            herb alongside medication.
           </p>
           <a
             href="https://www.digistore24.com/redir/466293/Ayman_Hathoot/"

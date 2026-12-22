@@ -201,8 +201,8 @@ const GlucoCareNaturalDiabetesSupplementScienceBackedBenArticle: React.FC = () =
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>What research says about the types of ingredients in Gluco Care, and the safety questions to raise with your healthcare provider.</figcaption>
       </figure>
 
-      {/* Buy button and affiliate link removed 2026-12-22: product has not been
-          through the vetting pipeline. Restore only after a recorded PASS. */}
+      {/* Buy button and affiliate link removed 2026-12-22: vetted the same
+          day. Decision: AVOID. Do not restore without a new recorded decision. */}
       <div className="bg-amber-50 border border-amber-300 rounded-xl p-5 my-8 text-amber-900">
         <p className="leading-relaxed">
           <strong>⚠️ Check the label first:</strong> this product's label lists chromium at 67&nbsp;mg,
