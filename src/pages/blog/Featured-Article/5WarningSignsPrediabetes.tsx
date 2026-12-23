@@ -271,7 +271,7 @@ const FiveWarningSignsPrediabetes = () => {
         schema={schemaMarkup}
       />
       
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         {/* Navigation Bar */}
         <nav aria-label="Article navigation" className="bg-gray-50 border-b">
           <div className="max-w-4xl mx-auto px-6 py-4">
@@ -335,7 +335,7 @@ const FiveWarningSignsPrediabetes = () => {
                   <p className="font-bold text-amber-900 mb-2">Medical Disclaimer</p>
                   <p className="text-sm text-amber-800">
                     This article is for educational purposes only and is not intended to diagnose, treat, cure, or prevent any disease.
-                    <strong> Do not stop or change any medications without consulting your healthcare provider.</strong>
+                    <strong> Do not stop or change any medications without consulting your healthcare provider.</strong>{' '}
                     If you are experiencing these symptoms, consult with a healthcare provider for proper diagnosis and personalized treatment recommendations.
                   </p>
                 </div>
@@ -857,7 +857,7 @@ const FiveWarningSignsPrediabetes = () => {
 
           {/* 🟢 CTA #1 – MID-ARTICLE (50% Mark) */}
           <section className="mb-12">
-            <div className="bg-gradient-to-r from-emerald-500 to-teal-500 text-white p-8 rounded-2xl text-center shadow-lg">
+            <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white p-8 rounded-2xl text-center shadow-lg">
               <h2 className="text-3xl font-bold mb-4">Ready to Take Action? Here's Your Next Step</h2>
               <p className="text-lg mb-6 opacity-90">
                 If you recognize ANY of these signs—or if you have a family history of diabetes—don't wait for a diagnosis to act.
@@ -867,9 +867,9 @@ const FiveWarningSignsPrediabetes = () => {
                 <h3 className="text-xl font-bold mb-4">THE 7-DAY BLOOD SUGAR RESET GUIDE includes:</h3>
                 <div className="grid md:grid-cols-2 gap-3 text-left">
                   <p className="flex items-center gap-2">✓ Exact meal plan (no guessing, no restriction)</p>
-                  <p className="flex items-center gap-2">✓ Supplement timing protocol</p>
-                  <p className="flex items-center gap-2">✓ Daily glucose tracking sheets</p>
-                  <p className="flex items-center gap-2">✓ Simple 10-minute movement routine</p>
+                  <p className="flex items-center gap-2">✓ Supplement facts and safety notes</p>
+                  <p className="flex items-center gap-2">✓ Daily tracking prompts</p>
+                  <p className="flex items-center gap-2">✓ Simple daily walks</p>
                   <p className="flex items-center gap-2">✓ Sleep & stress protocol</p>
                 </div>
               </div>
@@ -1181,7 +1181,7 @@ const FiveWarningSignsPrediabetes = () => {
             </div>
           </div>
         </article>
-      </main>
+      </div>
       
       <DownloadModal 
         isOpen={isDownloadModalOpen} 

@@ -46,13 +46,13 @@ export default function InsulinResistanceManagement() {
     <>
       <SEO
         title="Insulin Resistance Management Guide | Thrive Health"
-        description="Complete guide to understanding insulin resistance. Learn the 'Lock & Key' mechanism, 6 warning signs, and a science-backed 3-pillar approach to improvement. Start healing."
+        description="Complete guide to understanding insulin resistance. Learn the 'Lock & Key' mechanism, 6 warning signs, and a science-backed 3-pillar approach to improvement."
         keywords="insulin resistance, insulin sensitivity, metabolic syndrome, how to improve insulin resistance, PCOS"
         image="/images/insulin-resistance-hero-thumb-og.webp"
         url="/insulin-resistance-management"
         schema={schema}
       />
-      <main className="min-h-screen bg-white font-sans text-gray-800">
+      <div className="min-h-screen bg-white font-sans text-gray-800">
         
         {/* HERO SECTION */}
         <section className="bg-gradient-to-br from-emerald-50 to-teal-50 py-16">
@@ -71,7 +71,7 @@ export default function InsulinResistanceManagement() {
                   The Silent Driver of Weight Gain & High Blood Sugar
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                  Insulin resistance is one of the most common metabolic conditions today — yet most people don't realize it can often be improved. Learn the root cause and how to fix it naturally.
+                  Insulin resistance is one of the most common metabolic conditions today — yet most people don't realize it can often be improved. Learn the root cause and what you can do about it.
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-4">
@@ -257,7 +257,7 @@ export default function InsulinResistanceManagement() {
 
             <div className="mt-8 bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
               <p className="text-blue-900 font-semibold">
-                💡 Pro Tip: Get a fasting insulin test (not just glucose). Most lab reference ranges list 2–25 mIU/L as "normal," but metabolically optimal fasting insulin is typically under 10 mIU/L. Discuss your result with your doctor in full clinical context.
+                💡 Pro Tip: Get a fasting insulin test (not just glucose). Most lab reference ranges list 2–25 mIU/L as "normal," and labs differ, so there is no single agreed target. Discuss your result with your doctor in full clinical context.
               </p>
             </div>
           </div>
@@ -388,7 +388,7 @@ export default function InsulinResistanceManagement() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Track Your Progress</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Measure these markers every 4-6 weeks to track your improvement. Most see improvements in 1-3 months.
+              Ask your doctor which of these to check and how often. A1C is usually repeated after about 3 months.
             </p>
             
             <div className="grid md:grid-cols-3 gap-6">
@@ -488,7 +488,7 @@ export default function InsulinResistanceManagement() {
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

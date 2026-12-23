@@ -234,7 +234,7 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
   return (
     <ArticleLayout
       seo={{
-        title: "Diabetes Blood Sugar Management: Science-Backed Benefits & How to Use",
+        title: "SLIN for Blood Sugar: Label, Evidence and Safety",
         description: "What berberine research shows about blood sugar, what the SLIN label actually contains, and the dosing and drug-interaction cautions to know first.",
         keywords: "diabetes blood sugar management, insulin sensitivity, glucose metabolism, prediabetes, type 2 diabetes, HbA1c, blood glucose, metabolic health",
         image: "/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/hero.webp",
@@ -242,7 +242,7 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
         articleType: "product-review",
       }}
       category="supplement"
-      title="Diabetes Blood Sugar Management: Science-Backed Benefits & How to Use"
+      title="SLIN for Blood Sugar: Label, Evidence and Safety"
     >
       <figure style={{ marginBottom: "2rem", borderRadius: "0.75rem", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,.08)" }}>
         <img src={"/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/hero.webp"} alt={"Kitchen counter with leafy salad, avocados, peppers, whole grains and olive oil"} width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
@@ -348,7 +348,7 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
 export default DiabetesBloodSugarManagementScienceBackedBenefitsHArticle;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Diabetes Blood Sugar Management: Science-Backed Benefits & How to Use",
+  title: "SLIN for Blood Sugar: Label, Evidence and Safety",
   excerpt: "What berberine research shows about blood sugar, what the SLIN label actually contains, and the dosing and drug-interaction cautions to know first.",
   readTime: "13 min read",
   image: "/images/blog/diabetes-blood-sugar-management-science-backed-benefits-how-/hero.webp",

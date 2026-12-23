@@ -30,7 +30,7 @@ export default function WeightWellness() {
         url="/weight-wellness"
         schema={schema}
       />
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-emerald-50 to-teal-50 py-16">
           <div className="container mx-auto px-4">
@@ -488,10 +488,10 @@ export default function WeightWellness() {
               </div>
             </section>
 
-            {/* Final CTA - Your Metabolism Can Heal */}
+            {/* Final CTA */}
             <section className="mb-16" id="getting-started">
               <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-2xl p-8 md:p-12 text-center">
-                <h2 className="text-3xl md:text-4xl font-bold mb-6">Your Metabolism Can Heal</h2>
+                <h2 className="text-3xl md:text-4xl font-bold mb-6">Small Steps Add Up</h2>
                 <p className="text-xl mb-8 leading-relaxed">
                   Focus on health markers, not just the scale. When metabolism improves, sustainable weight loss follows naturally.
                 </p>
@@ -566,7 +566,7 @@ export default function WeightWellness() {
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

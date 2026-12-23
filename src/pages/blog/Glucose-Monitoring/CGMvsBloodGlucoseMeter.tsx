@@ -1,11 +1,18 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
+import { SEO } from '@/components/seo/SEO';
 import type { BlogArticleMeta } from '@/data/types';
 
 const CGMvsBloodGlucoseMeter: React.FC = () => {
   return (
-    <main className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white">
+      <SEO
+        title="CGM vs Blood Glucose Meter (Coming Soon) | ThriveHealth360"
+        description="We are still writing this article. Please check back soon."
+        schemaType="WebPage"
+        noindex
+      />
       {/* Navigation */}
       <div className="bg-gray-50 border-b">
         <div className="max-w-4xl mx-auto px-6 py-4">
@@ -60,7 +67,7 @@ const CGMvsBloodGlucoseMeter: React.FC = () => {
           </Link>
         </div>
       </article>
-    </main>
+    </div>
   );
 };
 

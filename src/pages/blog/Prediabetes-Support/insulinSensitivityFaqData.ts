@@ -81,7 +81,7 @@ export const citations: CitationProps[] = [
     year: 2002,
     title: 'Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin',
     journal: 'New England Journal of Medicine',
-    pmid: '12214307',
+    pmid: '11832527',
     doi: '10.1056/NEJMoa012512',
     url: 'https://doi.org/10.1056/NEJMoa012512',
   },

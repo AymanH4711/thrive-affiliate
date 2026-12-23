@@ -32,7 +32,7 @@ export default function PrediabetesExercisePage() {
     <>
       <SEO
         title="Best Exercises for Prediabetes | Thrive Health Guide"
-        description="Complete guide to exercise for prediabetes: strength training, walking routines, HIIT workouts. See how regular movement improves insulin sensitivity and supports blood sugar control."
+        description="Walking, strength training and short intervals for prediabetes: how to start safely, a weekly plan, and what to expect."
         keywords="prediabetes exercise, best exercises for blood sugar, strength training, walking for blood sugar control"
         image="/images/og-default.png"
         url="/prediabetes-exercise"
@@ -93,7 +93,7 @@ export default function PrediabetesExercisePage() {
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <Link to="/prediabetes-diet" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-blue-600 text-sm">Diet</span>
@@ -113,7 +113,7 @@ export default function PrediabetesExercisePage() {
               
               {/* Monitor */}
               <Link to="/glucose-monitoring-tools" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
                 <span className="font-semibold text-gray-600 hover:text-blue-600 text-sm">Monitor</span>
               </Link>
               
@@ -121,7 +121,7 @@ export default function PrediabetesExercisePage() {
               
               {/* Supplements */}
               <Link to="/natural-blood-sugar" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
                 <span className="font-semibold text-gray-600 hover:text-blue-600 text-sm">Supplements</span>
               </Link>
 
@@ -129,7 +129,7 @@ export default function PrediabetesExercisePage() {
 
               {/* Sleep & Stress */}
               <Link to="/prediabetes-sleep-stress" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
                 <span className="font-semibold text-gray-600 hover:text-blue-600 text-sm">Sleep & Stress</span>
               </Link>
             </div>
@@ -141,13 +141,13 @@ export default function PrediabetesExercisePage() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Exercise Matters for Prediabetes</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              Physical activity helps your muscles absorb glucose directly — without needing extra insulin. This makes exercise one of the most effective and immediate tools for improving blood sugar control. It's not just about weight loss; it's about how your body handles glucose at a cellular level.
+              Physical activity helps your muscles absorb glucose directly — without needing extra insulin. This makes exercise one of the most useful everyday tools for improving blood sugar control. It's not just about weight loss; it's about how your body handles glucose at a cellular level.
             </p>
             
             <div className="grid md:grid-cols-3 gap-6">
               {[
-                { stat: '~22%', desc: 'Average post-meal glucose reduction from a short walk (results vary by individual)' },
-                { stat: '4–8 Weeks', desc: 'Typical timeframe to notice meaningful insulin sensitivity improvements' },
+                { stat: '~22%', desc: 'Lower glucose after the evening meal when adults with type 2 diabetes walked 10 minutes after meals, compared with one daily walk at any time (Reynolds et al. 2016)' },
+                { stat: '4–8 Weeks', desc: 'A realistic time to build a steady exercise habit; results vary' },
                 { stat: '~58%', desc: 'Reduction in diabetes progression risk with lifestyle exercise (DPP study, combined with diet)' },
               ].map((item, i) => (
                 <div key={i} className="bg-blue-50 border border-blue-200 rounded-xl p-6 text-center">

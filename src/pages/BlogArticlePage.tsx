@@ -1,10 +1,10 @@
+import NotFoundPage from './NotFoundPage';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import Card from '../components/common/Card';
 import Button from '../components/common/Button';
 import { SEO } from '../components/seo/SEO';
 import { useAuthorityPack } from '../hooks/useAuthorityPack';
 import { useProducts } from '../hooks/useProducts';
-import { formatDate } from '../lib/utils';
 import { 
   ArrowLeft, 
   Clock, 
@@ -409,7 +409,7 @@ const BlogArticlePage = () => {
 
   // 🛡 Defensive check prevents the crash when the slug is invalid
   if (!article) {
-    return <Navigate to="/blog" replace />;
+    return <NotFoundPage />;
   }
 
   // Redirect legacy slugs to their canonical URL
@@ -491,7 +491,7 @@ const BlogArticlePage = () => {
             </div>
 
             {/* Reviewer / credentials note */}
-            <p className="text-xs text-gray-400 mb-10 leading-relaxed">
+            <p className="text-xs text-gray-500 mb-10 leading-relaxed">
               Content produced by the Thrive Health research team. Our writers and editors are not licensed medical professionals. This article has not been reviewed by a physician. It is for informational purposes only — see the disclaimer below.
             </p>
 

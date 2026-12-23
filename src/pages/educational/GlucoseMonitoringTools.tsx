@@ -24,7 +24,7 @@ export default function GlucoseMonitoringTools() {
   };
 
   return (
-    <main className="min-h-screen bg-white font-sans text-gray-800">
+    <div className="min-h-screen bg-white font-sans text-gray-800">
       <SEO
         title="Glucose Monitoring Tools & Technology | Step 3 of 5"
         description="Compare blood glucose meters (BGM) and continuous glucose monitors (CGM): accuracy, cost, top picks for 2026, and a buying guide for readers worldwide."
@@ -147,14 +147,14 @@ export default function GlucoseMonitoringTools() {
           <p className="text-sm font-semibold text-purple-800 mb-4">Your Progress Through Improvement:</p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/prediabetes-diet" className="flex items-center gap-3 hover:opacity-80 transition">
-              <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center">
                 <CheckCircle className="w-5 h-5" aria-hidden="true" />
               </div>
               <span className="font-semibold text-gray-600 hover:text-purple-600 text-sm">Diet</span>
             </Link>
             <div className="w-8 h-1 bg-purple-300" aria-hidden="true"></div>
             <Link to="/prediabetes-exercise" className="flex items-center gap-3 hover:opacity-80 transition">
-              <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center">
                 <CheckCircle className="w-5 h-5" aria-hidden="true" />
               </div>
               <span className="font-semibold text-gray-600 hover:text-purple-600 text-sm">Exercise</span>
@@ -167,12 +167,12 @@ export default function GlucoseMonitoringTools() {
             </div>
             <div className="w-8 h-1 bg-gray-300" aria-hidden="true"></div>
             <Link to="/natural-blood-sugar" className="flex items-center gap-3 hover:opacity-80 transition">
-              <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+              <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
               <span className="font-semibold text-gray-600 hover:text-purple-600 text-sm">Supplements</span>
             </Link>
             <div className="w-8 h-1 bg-gray-300" aria-hidden="true"></div>
             <Link to="/prediabetes-sleep-stress" className="flex items-center gap-3 hover:opacity-80 transition">
-              <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
+              <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
               <span className="font-semibold text-gray-600 hover:text-purple-600 text-sm">Sleep & Stress</span>
             </Link>
           </div>
@@ -675,7 +675,7 @@ export default function GlucoseMonitoringTools() {
         </section>
 
       </article>
-    </main>
+    </div>
   );
 }
 

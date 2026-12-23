@@ -85,11 +85,11 @@ const articleContent: ArticleContent = {
   intro: `<p>Low-carb restaurant dining for diabetes is a practical way to help control blood sugar by limiting carbohydrate intake while still enjoying meals outside the home. By choosing dishes that are lower in refined carbs and higher in protein and healthy fats, you may support more stable glucose levels and better insulin sensitivity.</p>
 <p>This approach is especially useful for people who want to manage blood sugar without eliminating entire food groups, making it easier to maintain long-term adherence and overall metabolic health. The sections below cover the mechanism, the clinical evidence, and a step-by-step plan you can start this week.</p>`,
 
-  directAnswer: `Yes — choosing lower-carb options when dining out is associated with measurable improvements in blood-sugar markers in short-term studies. A 2021 meta-analysis of randomized controlled trials found that participants following a low-carbohydrate diet experienced an average HbA1c reduction of roughly 0.3 percentage points compared with control groups, and a 2025 review reported fasting glucose reductions on the order of 10 mg/dL in studies where participants consistently selected lower-carb restaurant options. These findings suggest that even modest reductions in carbohydrate intake at meals may translate into meaningful improvements in glycemic control — but the evidence base is strongest for short-term outcomes (up to 12 weeks), and low-carb dining is a complement to medical care, not a replacement for it.`,
+  directAnswer: `Yes — choosing lower-carb options when dining out can help limit the rise in blood sugar after a meal. These studies looked at low-carb diets in general, not restaurant meals. A 2017 meta-analysis of 10 randomized trials in type 2 diabetes found HbA1c was 0.34 percentage points lower on low-carb diets in the first year, but similar to higher-carb diets after that. Low-carb dining can support medical care, not replace it.`,
 
   keyTakeaways: [
-    "Low-carb restaurant dining has been associated with an average HbA1c reduction of roughly 0.3 percentage points in short-term studies.",
-    "Fasting glucose has dropped by roughly 10 mg/dL in trials of consistent low-carb choices.",
+    "In trials, low-carb diets lowered HbA1c by about 0.34 percentage points in the first year; the advantage faded after that.",
+    "No trial we found tested low-carb restaurant meals on their own.",
     "Choosing protein-rich, fiber-dense meals is associated with reduced post-meal glucose peaks.",
     "A gradual 4-week carb reduction tends to improve adherence and safety versus abrupt restriction.",
     "Monitoring blood sugar during the first two weeks helps detect adjustment effects.",
@@ -100,16 +100,16 @@ const articleContent: ArticleContent = {
 
   stats: [
     {
-      num: "~0.3",
+      num: "0.34",
       unit: "HbA1c Reduction (percentage points)",
-      label: "Mean reduction vs. control in a 2021 meta-analysis of RCTs",
-      source: "Barber et al. 2021",
+      label: "Mean reduction vs. higher-carb diets in the first year, type 2 diabetes",
+      source: "Snorgaard et al. 2017",
     },
     {
-      num: "~10",
-      unit: "mg/dL",
-      label: "Mean fasting-glucose reduction reported in low-carb trials",
-      source: "HAN & YIN 2025 (review)",
+      num: "0.36",
+      unit: "HbA1c Reduction (percentage points)",
+      label: "Mean reduction vs. low-fat diets in type 2 diabetes",
+      source: "van Zuuren et al. 2018",
     },
     {
       num: "589M",
@@ -129,14 +129,14 @@ const articleContent: ArticleContent = {
 <h3>Secondary Effects</h3>
 <p>Beyond blood sugar control, low-carb dining may positively influence satiety hormones such as glucagon-like peptide-1 (GLP-1) and peptide YY, which help you feel fuller for longer. This can reduce overall calorie intake and support weight management, a key factor in improving metabolic health.</p>
 <h3>Research Note</h3>
-<p>Recent studies have shown that a low-carb approach is associated with modest reductions in glycated hemoglobin (HbA1c) and fasting glucose in people with type 2 diabetes, especially when combined with regular physical activity. These are short-term findings - the evidence base is strongest over 4-12 weeks - and should not be read as a promise of long-term outcomes.</p>`,
+<p>Recent studies have shown that a low-carb approach is associated with modest reductions in glycated hemoglobin (HbA1c) and fasting glucose in people with type 2 diabetes, mostly in the first year. They should not be read as a promise of long-term results.</p>`,
       actionTip: "Swap one high-GI food for a low-GI alternative this week.",
       image: null,
     },
     {
       heading: "Clinical Evidence: What the Research Says About Low-Carb Dining",
-      body: `<p>Clinical trials and meta-analyses provide evidence that low-carb restaurant dining is associated with improvements in key blood-sugar markers. A 2021 meta-analysis of randomized controlled trials found that participants following a low-carbohydrate diet experienced an average HbA1c reduction of about 0.3 percentage points compared with control groups (Barber et al., 2021). A 2025 review reported that fasting glucose levels dropped by an average of roughly 10 mg/dL in studies where participants consistently chose lower-carb options (HAN & YIN, 2025).</p>
-<p>These findings suggest that even modest reductions in carbohydrate intake at meals may translate into measurable improvements in glycemic control. Two important caveats: the evidence base is strongest for short-term outcomes (up to 12 weeks), and the same 2021 Barber review that reports the benefit also documents longer-term limitations - including adherence drop-off and the difficulty of maintaining very low carbohydrate intake outside controlled study conditions.</p>
+      body: `<p>We found no trials of restaurant meals specifically, so this evidence comes from low-carb diets in general. A meta-analysis of 10 randomized trials in type 2 diabetes found HbA1c was 0.34 percentage points lower on low-carb diets than on higher-carb diets in the first year (Snorgaard et al., 2017). A second review found a 0.36-point advantage over low-fat diets (van Zuuren et al., 2018).</p>
+<p>These findings suggest that even modest reductions in carbohydrate intake at meals may translate into measurable improvements in glycemic control. The benefit does not seem to last on its own: after a year, HbA1c was similar in both groups (Snorgaard et al., 2017). A 2021 review also describes longer-term limits, including food choices that are hard to keep up and lower fiber intake (Barber et al., 2021).</p>
 <p>Longer-term studies are limited, but the available data suggest that sustained low-carb choices may maintain benefits without significant adverse effects, provided the diet is nutritionally complete and medically supervised where medications are involved.</p>`,
       actionTip: "Track morning fasting glucose and post-meal readings for 2 weeks.",
       image: {
@@ -213,14 +213,14 @@ const articleContent: ArticleContent = {
       heading: "Comparing Low-Carb Dining with Other Dietary Approaches",
       body: `<p>Below is a comparison of low-carb restaurant dining with other common dietary approaches for blood sugar management.</p>
 <h3>Dietary Comparison Table</h3>
-<div class="tbl-wrap"><table class="md-table"><thead><tr><th class="tbl-th">Diet</th><th class="tbl-th">Mechanism</th><th class="tbl-th">Efficacy</th><th class="tbl-th">Safety/Sustainability</th><th class="tbl-th">Cost</th><th class="tbl-th">Evidence Quality</th></tr></thead><tbody><tr class="tbl-row-even"><td class="tbl-td">Low-carb restaurant dining</td><td class="tbl-td">Reduced carb intake, high protein</td><td class="tbl-td">Modest HbA1c reduction (~0.3 pp)</td><td class="tbl-td">Generally safe, requires monitoring</td><td class="tbl-td">Moderate</td><td class="tbl-td">Moderate</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Mediterranean diet</td><td class="tbl-td">Emphasis on olive oil, fish</td><td class="tbl-td">Similar HbA1c improvement</td><td class="tbl-td">High safety, sustainable</td><td class="tbl-td">Moderate</td><td class="tbl-td">High</td></tr><tr class="tbl-row-even"><td class="tbl-td">Low-fat diet</td><td class="tbl-td">Reduced fat, higher carbs</td><td class="tbl-td">Variable HbA1c effect</td><td class="tbl-td">May increase carb load</td><td class="tbl-td">Low</td><td class="tbl-td">Low</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Plate method</td><td class="tbl-td">Balanced plate, portion control</td><td class="tbl-td">Moderate HbA1c improvement</td><td class="tbl-td">Easy to follow</td><td class="tbl-td">Low</td><td class="tbl-td">Moderate</td></tr><tr class="tbl-row-even"><td class="tbl-td">Intermittent fasting</td><td class="tbl-td">Time-restricted eating</td><td class="tbl-td">Variable HbA1c effect</td><td class="tbl-td">Requires adherence</td><td class="tbl-td">Low</td><td class="tbl-td">Moderate</td></tr></tbody></table></div>
+<div class="tbl-wrap"><table class="md-table"><thead><tr><th class="tbl-th">Diet</th><th class="tbl-th">Mechanism</th><th class="tbl-th">Efficacy</th><th class="tbl-th">Safety/Sustainability</th><th class="tbl-th">Cost</th><th class="tbl-th">Evidence Quality</th></tr></thead><tbody><tr class="tbl-row-even"><td class="tbl-td">Low-carb restaurant dining</td><td class="tbl-td">Reduced carb intake, high protein</td><td class="tbl-td">Modest HbA1c reduction in the first year (low-carb diets)</td><td class="tbl-td">Generally safe, requires monitoring</td><td class="tbl-td">Moderate</td><td class="tbl-td">Moderate</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Mediterranean diet</td><td class="tbl-td">Emphasis on olive oil, fish</td><td class="tbl-td">Similar HbA1c improvement</td><td class="tbl-td">High safety, sustainable</td><td class="tbl-td">Moderate</td><td class="tbl-td">High</td></tr><tr class="tbl-row-even"><td class="tbl-td">Low-fat diet</td><td class="tbl-td">Reduced fat, higher carbs</td><td class="tbl-td">Variable HbA1c effect</td><td class="tbl-td">May increase carb load</td><td class="tbl-td">Low</td><td class="tbl-td">Low</td></tr><tr class="tbl-row-odd"><td class="tbl-td">Plate method</td><td class="tbl-td">Balanced plate, portion control</td><td class="tbl-td">Moderate HbA1c improvement</td><td class="tbl-td">Easy to follow</td><td class="tbl-td">Low</td><td class="tbl-td">Moderate</td></tr><tr class="tbl-row-even"><td class="tbl-td">Intermittent fasting</td><td class="tbl-td">Time-restricted eating</td><td class="tbl-td">Variable HbA1c effect</td><td class="tbl-td">Requires adherence</td><td class="tbl-td">Low</td><td class="tbl-td">Moderate</td></tr></tbody></table></div>
 <p class="tbl-source">Comparative ratings are editorial summaries based on the cited meta-analyses and clinical guidelines; they are not extracted from a single source study.</p>`,
       actionTip: "Discuss the comparison table with your dietitian.",
       image: null,
     },
     {
       heading: "What the Critics Say — Limitations of the Research",
-      body: `<p>While low-carb restaurant dining shows promise, the research has limitations. Most studies are short-term (≤12 weeks) and involve small sample sizes, which limits the ability to detect long-term safety outcomes. Additionally, there is variability in how "low-carb" is defined across studies, leading to inconsistent results.</p>
+      body: `<p>While low-carb restaurant dining shows promise, the research has limitations. No trials tested restaurant meals directly, and few low-carb diet trials follow people for more than a year. Additionally, there is variability in how "low-carb" is defined across studies, leading to inconsistent results.</p>
 <p>Some participants do not respond to carbohydrate restriction, possibly due to genetic or lifestyle factors. Finally, many trials exclude individuals on complex medication regimens, so the findings may not fully apply to those with advanced diabetes.</p>
 <blockquote>
 <p><strong>Bottom Line for Skeptics:</strong> The evidence supports modest improvements in blood sugar control, but more extensive, long-term research is needed to confirm sustained benefits and safety for all patients. Low-carb dining is best understood as one tool among several, not a single solution.</p>
@@ -233,7 +233,7 @@ const articleContent: ArticleContent = {
   faq: [
     {
       q: "How quickly does low-carb restaurant dining lower blood sugar?",
-      a: "Clinical trials show that modest reductions in carbohydrate intake at meals are associated with lower fasting glucose within a few weeks. In a 2021 meta-analysis of randomized controlled trials, participants experienced an average HbA1c drop of about 0.3 percentage points after roughly 12 weeks of consistent low-carb choices. Individual responses vary, but many people notice improved post-meal glucose control within the first month. These are associations from group averages, not guarantees for any individual.",
+      a: "A lower-carb meal usually means a smaller rise in blood sugar after that meal. HbA1c reflects about 3 months, so it takes that long to show a change. Results differ from person to person.",
     },
     {
       q: "Is this approach safe for people on diabetes medication?",
@@ -245,7 +245,7 @@ const articleContent: ArticleContent = {
     },
     {
       q: "How strictly do I need to follow a low-carb approach when dining out?",
-      a: "Adherence data show that even moderate reductions in carbs — about 20–30% less than your usual intake — are associated with improved blood sugar control. Flexibility is key; you can adjust portion sizes and swap foods as long as the overall carbohydrate load stays lower than your baseline.",
+      a: "Yes. You do not need to be perfect. You can adjust portion sizes and swap foods as long as the overall carbohydrate load stays lower than your baseline.",
     },
     {
       q: "What foods are restricted on a low-carb restaurant menu?",
@@ -253,7 +253,7 @@ const articleContent: ArticleContent = {
     },
     {
       q: "What does the research say about low-carb dining for diabetes?",
-      a: "The strongest evidence comes from a 2021 meta-analysis of randomized trials, which reported a modest HbA1c reduction of about 0.3 percentage points and a roughly 10 mg/dL drop in fasting glucose with consistent low-carb choices. A 2025 review supports these findings, emphasizing the role of reduced carbohydrate intake in improving glycemic control. Both sources caution that the evidence is strongest over the short term (up to 12 weeks).",
+      a: "There are no trials of restaurant meals alone. For low-carb diets in general, a 2017 meta-analysis found HbA1c 0.34 percentage points lower in the first year, with no difference after a year or more. A 2018 review found a similar early advantage over low-fat diets.",
     },
   ],
 };
@@ -272,18 +272,31 @@ const citations: ReferenceItem[] = [
     pmid: "33916669",
     url: "https://doi.org/10.3390/nu13041187",
     status: "verified",
+    studyType: "Review",
+  },
+  {
+    id: "Snorgaard2017",
+    authors: "Snorgaard O, Poulsen GM, Andersen HK, Astrup A",
+    year: 2017,
+    title: "Systematic review and meta-analysis of dietary carbohydrate restriction in patients with type 2 diabetes",
+    journal: "BMJ Open Diabetes Research & Care",
+    doi: "10.1136/bmjdrc-2016-000354",
+    pmid: "28316796",
+    url: "https://doi.org/10.1136/bmjdrc-2016-000354",
+    status: "verified",
     studyType: "Meta-Analysis",
   },
   {
-    id: "HAN2025",
-    authors: "HAN Y, YIN J",
-    year: 2025,
-    title: "The application of low-carb diet in diabetes treatment",
-    journal: "SCIENTIA SINICA Vitae",
-    doi: "10.1360/ssv-2025-0020",
-    url: "https://doi.org/10.1360/ssv-2025-0020",
+    id: "vanZuuren2018",
+    authors: "van Zuuren EJ, Fedorowicz Z, Kuijpers T, Pijl H",
+    year: 2018,
+    title: "Effects of low-carbohydrate- compared with low-fat-diet interventions on metabolic control in people with type 2 diabetes: a systematic review including GRADE assessments",
+    journal: "American Journal of Clinical Nutrition",
+    doi: "10.1093/ajcn/nqy096",
+    pmid: "30007275",
+    url: "https://doi.org/10.1093/ajcn/nqy096",
     status: "verified",
-    studyType: "Review",
+    studyType: "Systematic Review",
   },
   {
     id: "Cucuzzella2021",
@@ -451,9 +464,9 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
-    name: "Restaurant Dining for Diabetes: Evidence-Based Low-Carb Dietary Guide",
+    name: "Eating Out With Diabetes: Low-Carb Restaurant Guide",
     description:
-      "Low-carb restaurant dining for diabetes helps manage blood sugar, improve HbA1c, and support metabolic health with evidence-based strategies.",
+      "How to order lower-carb meals when eating out with diabetes, what the research does and does not show, and safety tips.",
     datePublished: "2026-08-30",
     dateModified: DATE_MODIFIED,
     author: {
@@ -480,9 +493,9 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
   return (
     <ArticleLayout
       seo={{
-        title: "Restaurant Dining for Diabetes: Evidence-Based Low-Carb Dietary Guide",
+        title: "Eating Out With Diabetes: Low-Carb Restaurant Guide",
         description:
-          "Low-carb restaurant dining for diabetes helps manage blood sugar, improve HbA1c, and support metabolic health with evidence-based strategies.",
+          "How to order lower-carb meals when eating out with diabetes, what the research does and does not show, and safety tips.",
         keywords:
           "low-carb restaurant dining for diabetes, insulin sensitivity, glucose metabolism, prediabetes, type 2 diabetes, HbA1c, blood glucose, metabolic health",
         image:
@@ -493,7 +506,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
       }}
       category="diet"
       hideTopDisclaimer
-      title="Restaurant Dining for Diabetes: Evidence-Based Low-Carb Dietary Guide"
+      title="Eating Out With Diabetes: Low-Carb Restaurant Guide"
       readTime={readTime}
       publishedDate={publishedDate}
       referencesCount={verifiedCount}
@@ -595,7 +608,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
             <span className="text-xs font-bold text-emerald-600 block">{s.unit}</span>
             <p className="text-xs text-gray-600 mt-1.5">{s.label}</p>
             {s.source && (
-              <p className="text-[10px] text-gray-400 mt-1">Source: {s.source}</p>
+              <p className="text-xs text-gray-500 mt-1">Source: {s.source}</p>
             )}
           </div>
         ))}
@@ -755,7 +768,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
                   <input
                     type="text"
                     name="name"
-                    placeholder="First name"
+                    aria-label="First name" autoComplete="given-name" placeholder="First name"
                     required
                     disabled={isLoading}
                     className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
@@ -763,7 +776,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
                   <input
                     type="email"
                     name="email"
-                    placeholder="Your email address"
+                    aria-label="Email address" autoComplete="email" placeholder="Your email address"
                     required
                     disabled={isLoading}
                     className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
@@ -814,7 +827,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
           <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-2">📚 Related Reading</h2>
             <p className="text-gray-600 mb-6 text-sm">
-              Based on topical authority in the prediabetes and blood sugar management niche:
+              More guides on prediabetes and blood sugar:
             </p>
             <ul className="space-y-4">
               {siloLinks.slice(0, 4).map((link) => (
@@ -846,7 +859,7 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
                 Main Pillar Guide
               </p>
               <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Dining Out Is One Pillar. See the Complete 5-Pillar Improvement Protocol.
+                Dining Out Is One Pillar. See All 5 Key Steps.
               </h3>
               <p className="text-gray-700 mb-4">
                 Smart restaurant choices work best as part of a complete strategy — combined with
@@ -888,9 +901,9 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
 export default LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Restaurant Dining for Diabetes: Evidence-Based Low-Carb Dietary Guide",
+  title: "Eating Out With Diabetes: Low-Carb Restaurant Guide",
   excerpt:
-    "Low-carb restaurant dining for diabetes helps manage blood sugar, improve HbA1c, and support metabolic health with evidence-based strategies.",
+    "How to order lower-carb meals when eating out with diabetes, what the research does and does not show, and safety tips.",
   readTime: "12 min read",
   image:
     "/images/blog/low-carb-restaurant-dining-for-diabetes-evidence-based-dieta/hero.webp",

@@ -88,7 +88,7 @@ export default function BloodSugarSupportCategory() {
         url="/supplements/blood-sugar-support"
         schema={schema}
       />
-      <main className="min-h-screen bg-gray-50 font-sans text-gray-800">
+      <div className="min-h-screen bg-gray-50 font-sans text-gray-800">
         
         {/* 1. HERO SECTION */}
         <section className={`bg-gradient-to-br ${colors.bgGradient} text-white pt-24 pb-16`}>
@@ -118,7 +118,7 @@ export default function BloodSugarSupportCategory() {
               <div className="flex items-start gap-3">
                 <AlertCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h2>
                   <p className="text-xs text-amber-800 leading-relaxed font-semibold">
                     The information on this page is for <strong>educational purposes only</strong> and does not constitute medical advice. These statements have not been evaluated by the U.S. Food and Drug Administration (FDA). No supplement listed here is intended to diagnose, treat, cure, or prevent any disease. These products are not a substitute for prescribed diabetes medications or a balanced diet and lifestyle. <strong>Always consult a qualified healthcare provider before starting any supplement</strong>, especially if you have diabetes, prediabetes, or any other health condition, or are taking medications such as metformin, insulin, or other glucose-lowering drugs — some supplements in this category can interact with these medications and may cause blood sugar to drop too low. Individual results vary and are not guaranteed.
                   </p>
@@ -270,7 +270,7 @@ export default function BloodSugarSupportCategory() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

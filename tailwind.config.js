@@ -50,6 +50,13 @@ module.exports = {
 					800: '#1F2937',
 					900: '#111827',
 				},
+				// Slightly deeper than Tailwind's defaults so white-on-colour buttons
+				// and coloured text on white meet the WCAG AA 4.5:1 contrast ratio.
+				emerald: { 600: '#047A58', 700: '#056649' },
+				teal: { 600: '#0F766E', 700: '#115E59' },
+				amber: { 600: '#B45309', 700: '#92400E' },
+				green: { 600: '#15803D', 700: '#166534' },
+				orange: { 600: '#C2410C' },
 				success: '#10B981',
 				warning: '#F59E0B',
 				error: '#EF4444',

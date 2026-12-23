@@ -1,6 +1,7 @@
 // src/data/authorityPacks.ts
 // Authority packs containing clinical citations and semantic entities
-// Used by all articles in the insulin-resistance silo
+// Every link below was checked against PubMed (December 2026). Only add a
+// citation after opening its PubMed page and confirming title and authors.
 
 export interface Citation {
   authors: string;
@@ -31,46 +32,11 @@ export const authorityPacks: Record<string, AuthorityPack> = {
     ],
     citations: [
       {
-        authors: 'Natali et al.',
-        year: 1997,
-        title: 'Effects of metformin on clinical and metabolic parameters in Type 2 diabetes',
-        journal: 'Diabetes Care',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/9277040/'
-      },
-      {
-        authors: 'Zhang et al.',
-        year: 2012,
-        title: 'Berberine for the treatment of type 2 diabetes mellitus: A systematic review and meta-analysis',
-        journal: 'Evidence-Based Complementary and Alternative Medicine',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/22956979/'
-      },
-      {
         authors: 'Yin et al.',
         year: 2008,
         title: 'Efficacy of berberine in patients with type 2 diabetes mellitus',
         journal: 'Metabolism',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/18191058/'
-      },
-      {
-        authors: 'Pérez-Rubio et al.',
-        year: 2019,
-        title: 'Association of berberine supplementation with metabolic parameters in prediabetes',
-        journal: 'Nutrients',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/31108786/'
-      },
-      {
-        authors: 'Stangl et al.',
-        year: 2006,
-        title: 'Metformin-induced vitamin B12 deficiency',
-        journal: 'The American Journal of Medicine',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/16828635/'
-      },
-      {
-        authors: 'Kong et al.',
-        year: 2019,
-        title: 'Berberine and AMPK activation: molecular mechanisms and therapeutic implications',
-        journal: 'Nature Reviews Drug Discovery',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/31010897/'
+        url: 'https://pubmed.ncbi.nlm.nih.gov/18442638/'
       }
     ]
   },
@@ -92,7 +58,7 @@ export const authorityPacks: Record<string, AuthorityPack> = {
         year: 2002,
         title: 'Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin',
         journal: 'The New England Journal of Medicine',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/12214307/'
+        url: 'https://pubmed.ncbi.nlm.nih.gov/11832527/'
       },
       {
         authors: 'American Diabetes Association',
@@ -120,8 +86,8 @@ export const authorityPacks: Record<string, AuthorityPack> = {
         authors: 'Johnston et al.',
         year: 2004,
         title: 'Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes',
-        journal: 'Journal of the American College of Nutrition',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/15797652/'
+        journal: 'Diabetes Care',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/14694010/'
       }
     ]
   },
@@ -143,7 +109,7 @@ export const authorityPacks: Record<string, AuthorityPack> = {
         year: 2017,
         title: 'Continuous Glucose Monitoring Versus Usual Care in Patients With Type 2 Diabetes Receiving Multiple Daily Insulin Injections: A Randomized Trial',
         journal: 'Annals of Internal Medicine',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/28785755/'
+        url: 'https://pubmed.ncbi.nlm.nih.gov/28828487/'
       }
     ]
   },
@@ -159,15 +125,7 @@ export const authorityPacks: Record<string, AuthorityPack> = {
       "Caloric deficit",
       "Metabolic health"
     ],
-    citations: [
-      {
-        authors: 'Magkos et al.',
-        year: 2016,
-        title: 'The role of exercise and nutrition in type 2 diabetes remission',
-        journal: 'Obesity Reviews',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/26990928/'
-      }
-    ]
+    citations: []
   },
 
   "seniors": {
@@ -183,11 +141,11 @@ export const authorityPacks: Record<string, AuthorityPack> = {
     ],
     citations: [
       {
-        authors: 'American Geriatrics Society',
-        year: 2019,
-        title: 'Diabetes in Older Adults: A Consensus Report',
+        authors: 'Kirkman et al.',
+        year: 2012,
+        title: 'Diabetes in older adults: a consensus report',
         journal: 'Journal of the American Geriatrics Society',
-        url: 'https://pubmed.ncbi.nlm.nih.gov/31002424/'
+        url: 'https://pubmed.ncbi.nlm.nih.gov/23106132/'
       }
     ]
   }

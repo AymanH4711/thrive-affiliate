@@ -159,7 +159,7 @@ function ArticleBodyStyles() {
         border: 3px solid #059669;
         box-shadow: 0 4px 16px rgba(5,150,105,.12);
       }
-      .tbl-source { font-size: .8rem; color: #9ca3af; font-style: italic; margin: -1.25rem 0 1.5rem; padding-left: .2rem; }
+      .tbl-source { font-size: .8rem; color: #6b7280; font-style: italic; margin: -1.25rem 0 1.5rem; padding-left: .2rem; }
       .tbl-title {
         font-size: 1.1rem;
         font-weight: 700;
@@ -188,7 +188,7 @@ function ArticleBodyStyles() {
         background: #ffffff !important;   /* force white background for the entire section */
       }
       .references-section > h2 { margin-bottom: .5rem; }
-      .ref-intro { color: #9ca3af; font-size: .875rem; margin-bottom: 1.5rem; font-style: italic; }
+      .ref-intro { color: #6b7280; font-size: .875rem; margin-bottom: 1.5rem; font-style: italic; }
       .ref-list {
         display: flex;
         flex-direction: column;
@@ -211,10 +211,10 @@ function ArticleBodyStyles() {
         border-left-color: #f59e0b;
         background: #fffbeb !important;
       }
-      .ref-num { font-size: .75rem; font-weight: 700; color: #9ca3af; flex-shrink: 0; min-width: 2rem; }
+      .ref-num { font-size: .75rem; font-weight: 700; color: #4b5563; flex-shrink: 0; min-width: 2rem; }
       .ref-content { font-size: .875rem; color: #374151; line-height: 1.65; }
       .ref-authors { font-weight: 600; color: #111827; }
-      .ref-title-link { color: #16a34a; text-decoration: underline; font-weight: 500; }
+      .ref-title-link { color: #047857; text-decoration: underline; font-weight: 500; }
       .ref-title-link:hover { color: #064e3b; }
       .ref-journal { color: #4b5563; }
       .ref-badge { display: inline-block; font-size: .7rem; font-weight: 600; padding: .1rem .4rem; border-radius: .25rem; margin-left: .375rem; vertical-align: middle; }
@@ -259,7 +259,7 @@ export function ArticleLayout({
         // once a real reviewer (RD/CDCES) is in place.
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         <div className="bg-gray-50 border-b">
           <div className="max-w-4xl mx-auto px-6 py-4">
             <Link
@@ -350,14 +350,14 @@ export function ArticleLayout({
             )}
           </div>
         </article>
-      </main>
+      </div>
 
       {affiliateCTA && !hideStickyCTA && (
         <StickyAffiliateCTA
           productName={affiliateCTA.productName}
-          href={affiliateCTA.href}
+          affiliateUrl={affiliateCTA.href}
           ctaLabel={affiliateCTA.ctaLabel}
-          tagline={affiliateCTA.tagline}
+          tagline={affiliateCTA.tagline ?? ''}
         />
       )}
     </>

@@ -63,8 +63,8 @@ export default function SupplementsPage() {
       description: 'Structured, self-directed guides and tools to support your blood sugar management alongside your care team',
       icon: ShieldCheck,
       color: 'teal',
-      productCount: 1,
-      products: ['Diabetes Self-Tracking Personal Operating System'],
+      productCount: 2,
+      products: ['Diabetes Self-Tracking Personal Operating System', 'Metabolic Health Habit Dashboard'],
       pillarLink: '/natural-blood-sugar',
       pillarName: 'Natural Blood Sugar Control',
       bestFor: 'A structured starting point to bring to your own care team'
@@ -88,7 +88,7 @@ export default function SupplementsPage() {
         url="/supplements"
         schema={schema}
       />
-      <main>
+      <div>
       {/* 1. HERO SECTION */}
       <section className="bg-gradient-to-br from-emerald-50 to-teal-50 py-20">
         <div className="container mx-auto px-4 text-center">
@@ -151,7 +151,7 @@ export default function SupplementsPage() {
                   <p><span className="font-semibold text-emerald-600">Blood Sugar Support</span> – If you have prediabetes, high A1C (5.7%+), or blood sugar spikes</p>
                   <p><span className="font-semibold text-blue-600">Metabolic & Weight</span> – If seeking fat loss support, metabolism boost, or better energy (category coming soon)</p>
                   <p><span className="font-semibold text-purple-600">Insulin Sensitivity</span> – If you have insulin resistance confirmed by labs (category coming soon)</p>
-                  <p><span className="font-semibold text-teal-600">General Wellness</span> – If focused on prevention, anti-aging, and overall health</p>
+                  <p><span className="font-semibold text-teal-600">General Wellness</span> – If focused on healthy habits and overall health</p>
                 </div>
                 <p className="text-sm text-gray-600 mt-4 italic">💡 Not sure? Start with Blood Sugar Support or consult your healthcare provider.</p>
               </div>
@@ -309,7 +309,7 @@ export default function SupplementsPage() {
           </Link>
         </div>
       </section>
-      </main>
+      </div>
     </>
   );
 }

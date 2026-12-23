@@ -2,16 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { AlertCircle, ArrowRight, Phone, FileText, Heart, Users } from 'lucide-react';
 
-/**
- * Internal SEO component
- * Ensures the page is SEO-ready without requiring external file resolution.
- */
-const SEO: React.FC<{
-  title?: string;
-  description?: string;
-  keywords?: string;
-  url?: string;
-}> = () => null;
+import { SEO } from '@/components/seo/SEO';
 
 // ─────────────────────────────────────────────
 //  Page: /medical-disclaimer
@@ -212,8 +203,9 @@ const MedicalDisclaimerPage: React.FC = () => {
     <>
       <SEO
         title="Medical Disclaimer | ThriveHealth360"
-        description="Read the full Medical Disclaimer for ThriveHealth360. All content is for general educational and informational purposes only, is not evaluated by the FDA, MHRA, TGA, or Health Canada, and does not constitute medical advice."
+        description="Content on ThriveHealth360 is general education, not medical advice. Read the full disclaimer before acting on anything here."
         url="/medical-disclaimer"
+        schemaType="WebPage"
       />
 
       <div className="bg-white min-h-screen">

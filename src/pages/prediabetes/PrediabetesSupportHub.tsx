@@ -72,7 +72,7 @@ export default function PrediabetesSupportHub() {
     },
     {
       q: 'How quickly can blood sugar improve?',
-      a: 'Post-meal glucose can improve within days of adding regular walks. Fasting glucose typically improves within 2–4 weeks of dietary change. A1C — which reflects a 3-month average — takes at least 3 months to show meaningful change.',
+      a: 'Post-meal glucose can improve within days of adding regular walks. Changes in fasting glucose vary from person to person. A1C — which reflects a 3-month average — takes at least 3 months to show meaningful change.',
     },
     {
       q: 'Do I need medication for prediabetes?',
@@ -92,7 +92,7 @@ export default function PrediabetesSupportHub() {
     <>
       <SEO
         title="Prediabetes Support Hub | ThriveHealth360"
-        description="Your complete prediabetes support centre. Understand what prediabetes is, check your risk, and access evidence-based guides for diet, exercise, monitoring, and more."
+        description="Understand prediabetes, check your risk, and find clear guides on food, exercise, sleep and monitoring."
         keywords="prediabetes support, what is prediabetes, prediabetes hub, improve prediabetes, insulin resistance guide"
         image="/images/prediabetes-support-hero.webp"
         url="/prediabetes-support"
@@ -126,7 +126,7 @@ export default function PrediabetesSupportHub() {
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <Link to="/prediabetes-plan"
-                    className="bg-emerald-500 hover:bg-emerald-400 text-white font-bold py-3 px-8 rounded-xl transition shadow-xl flex items-center gap-2">
+                    className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-xl transition shadow-xl flex items-center gap-2">
                     Start the 5-Step Prediabetes Plan <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link to="/prediabetes-signs"
@@ -222,14 +222,14 @@ export default function PrediabetesSupportHub() {
                   Unlike type 2 diabetes, prediabetes hasn't crossed the line into a formal diagnosis — and the underlying metabolic changes can often be <strong>improved</strong> through evidence-based lifestyle interventions. But "can be improved" doesn't mean "harmless": research links prediabetes to early changes in the kidneys, nerves, and blood vessels, which is exactly why catching it early matters. The challenge is that most people have no obvious symptoms and are never told they have it.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The Diabetes Prevention Program — the largest lifestyle intervention trial ever conducted — demonstrated that diet and exercise reduced progression to diabetes by <strong>58%</strong>, outperforming even medication for most participants.
+                  In the Diabetes Prevention Program, a trial of more than 3,000 adults, a diet and exercise program reduced progression to diabetes by <strong>58%</strong>, compared with 31% for metformin.
                 </p>
               </div>
               <div className="space-y-4">
                 {[
                   { icon: Heart,       title: 'It Is Common',    desc: 'Nearly 1 in 2.3 US adults has prediabetes. Globally, an estimated 635 million adults have impaired glucose tolerance (IDF Diabetes Atlas, 2024 data).' },
-                  { icon: TrendingDown,title: 'It Can Be Improved', desc: 'Diet, exercise, sleep, and stress management can normalise blood sugar and restore insulin sensitivity — even without medication.' },
-                  { icon: Shield,      title: 'It Is Time-Sensitive', desc: 'Without action, 15–30% of people with prediabetes develop type 2 diabetes within 5 years. Early action dramatically reduces that risk.' },
+                  { icon: TrendingDown,title: 'It Can Be Improved', desc: 'Diet, exercise, sleep, and stress management can lower blood sugar, and some people return to the normal range.' },
+                  { icon: Shield,      title: 'It Is Time-Sensitive', desc: 'Each year, about 5–10% of people with prediabetes develop type 2 diabetes. Early action lowers that risk.' },
                   { icon: Users,       title: 'It Is Often Silent', desc: 'Most people have no obvious symptoms. A simple blood test — fasting glucose or A1C — is the only way to know for certain.' },
                 ].map((card, i) => (
                   <div key={i} className="flex gap-4 bg-white border border-gray-200 rounded-xl p-4">
@@ -405,12 +405,12 @@ export default function PrediabetesSupportHub() {
             <TrendingDown className="w-12 h-12 text-emerald-400 mx-auto mb-6" />
             <h2 className="text-3xl font-bold mb-4">Ready to Act?</h2>
             <p className="text-emerald-100 mb-8 text-lg leading-relaxed">
-              The evidence is clear — early lifestyle action is the most effective tool for preventing type 2 diabetes.
+              Early lifestyle changes are among the best-studied ways to lower the risk of type 2 diabetes.
               Start with the 5-step plan, one day at a time.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/prediabetes-plan"
-                className="bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-8 py-4 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
+                className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
                 Start the Prediabetes Plan <ArrowRight className="w-5 h-5" />
               </Link>
               <Link to="/prediabetes-signs"

@@ -213,13 +213,6 @@ export default function PrivacyPolicy() {
 
         </div>
 
-        {/* Legal note */}
-        <div className="mt-12 p-4 bg-gray-50 rounded-lg border border-gray-200 text-xs text-gray-500">
-          <strong>Note:</strong> This privacy policy is provided as a starting template. Before publishing,
-          have it reviewed by a qualified legal professional to ensure compliance with applicable laws in your
-          jurisdiction (GDPR, CCPA, etc.).
-        </div>
-
         {/* Related links */}
         <div className="mt-8 flex flex-wrap gap-4 text-sm">
           <Link to="/terms-of-service"     className="text-emerald-600 hover:underline">Terms of Service</Link>

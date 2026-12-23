@@ -8,9 +8,8 @@ import { authorityPacks, type AuthorityPack } from '../data/authorityPacks';
  * @param pillarId - The pillar ID (e.g., 'insulin-resistance')
  * @returns AuthorityPack or null if not found
  */
-export const useAuthorityPack = (pillarId: string): AuthorityPack | null => {
+export const useAuthorityPack = (pillarId?: string): AuthorityPack | null => {
   if (!pillarId) {
-    console.warn('useAuthorityPack: pillarId is required');
     return null;
   }
   

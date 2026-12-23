@@ -33,7 +33,7 @@ export function MedicalDisclaimer({ variant, productName }: MedicalDisclaimerPro
     const subject = productName ? productName : "This product";
     return (
       <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
-        <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
+        <h2 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h2>
         <p className="text-xs text-amber-800 leading-relaxed">
           {subject} has not been evaluated by the FDA or equivalent regulators in your country
           and is not intended to diagnose, treat, cure, or prevent any disease. Consult a
@@ -46,7 +46,7 @@ export function MedicalDisclaimer({ variant, productName }: MedicalDisclaimerPro
 
   return (
     <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
-      <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
+      <h2 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h2>
       <p className="text-xs text-amber-800 leading-relaxed">
         ThriveHealth360 publishes educational health content. It is not a medical provider and
         does not offer personalized medical advice. Always consult a qualified healthcare

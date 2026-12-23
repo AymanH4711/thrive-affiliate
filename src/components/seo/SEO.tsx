@@ -51,6 +51,29 @@ interface SEOProps {
       claiming MedicalWebPage on a page with no medical content is itself a
       small accuracy problem, separate from the reviewedBy issue. */
   schemaType?: string;
+  /** Keep placeholder and error pages out of search results. */
+  noindex?: boolean;
+}
+
+const INDEX_ROBOTS = 'index, follow, max-image-preview:large';
+
+/** What the build step needs to write a page's own tags into its HTML file. */
+export interface CollectedSEO {
+  title: string;
+  description: string;
+  canonical: string | null;
+  robots: string;
+  type: string;
+  image: string;
+  imageWidth: number;
+  imageHeight: number;
+  author: string;
+  schema: object;
+}
+
+declare global {
+  // Set only by scripts/inject-route-meta.mjs while it renders pages in Node.
+  var __collectSEO: ((seo: CollectedSEO) => void) | undefined;
 }
 
 /**
@@ -87,7 +110,7 @@ export function SEO({
   imageWidth = 1200,
   imageHeight = 630,
   url,
-  type = 'website',
+  type,
   author = 'ThriveHealth360',
   schema,
   // NEW parameters
@@ -100,7 +123,8 @@ export function SEO({
   factCheckedBy,
   factCheckedDate,
   sourcesVerified,
-  schemaType = 'MedicalWebPage'
+  schemaType = 'MedicalWebPage',
+  noindex = false
 }: SEOProps) {
 
   // Always call the hook (Rules of Hooks) — useAuthorityPack must handle an
@@ -114,16 +138,19 @@ export function SEO({
 
   // Build full URLs
   const siteBaseUrl = siteUrl.endsWith('/') ? siteUrl : `${siteUrl}/`;
-  const fullUrl = new URL(url ?? window.location.pathname, siteBaseUrl).toString();
+  const currentPath = typeof window === 'undefined' ? '/' : window.location.pathname;
+  const fullUrl = new URL(url ?? currentPath, siteBaseUrl).toString();
+  const ogType = type ?? (new URL(fullUrl).pathname.startsWith('/blog/') ? 'article' : 'website');
+  const robots = noindex ? 'noindex, follow' : INDEX_ROBOTS;
   const imageUrl = new URL(image ?? defaultOgImage, siteBaseUrl).toString();
 
   // Validate meta description length
-  if (description.length > 160) {
+  if (import.meta.env.DEV && description.length > 160) {
     console.warn(`⚠️ SEO: Meta description is ${description.length} chars. Keep it under 160 chars.`);
   }
 
   // Validate title length
-  if (title.length > 60) {
+  if (import.meta.env.DEV && title.length > 60) {
     console.warn(`⚠️ SEO: Title is ${title.length} chars. Keep it under 60 chars.`);
   }
 
@@ -218,8 +245,7 @@ export function SEO({
           "@type": "ScholarlyArticle",
           headline: citation.title,
           url: citation.url,
-          description: citation.title,
-          datePublished: new Date().toISOString().split('T')[0]
+          datePublished: String(citation.year)
         }))
       });
     }
@@ -243,6 +269,21 @@ export function SEO({
     authorityPack
   ]);
 
+  if (import.meta.env.SSR) {
+    globalThis.__collectSEO?.({
+      title,
+      description,
+      canonical: noindex ? null : fullUrl,
+      robots,
+      type: ogType,
+      image: imageUrl,
+      imageWidth,
+      imageHeight,
+      author,
+      schema: schema || generateMedicalSchema()
+    });
+  }
+
   React.useEffect(() => {
     // Set page title
     document.title = title;
@@ -255,6 +296,14 @@ export function SEO({
       document.head.appendChild(descriptionMeta);
     }
     descriptionMeta.setAttribute('content', description);
+
+    let robotsMeta = document.querySelector('meta[name="robots"]');
+    if (!robotsMeta) {
+      robotsMeta = document.createElement('meta');
+      robotsMeta.setAttribute('name', 'robots');
+      document.head.appendChild(robotsMeta);
+    }
+    robotsMeta.setAttribute('content', robots);
 
     // Set keywords meta tag (if provided)
     if (keywords) {
@@ -269,7 +318,7 @@ export function SEO({
 
     // Set Open Graph tags
     const ogTags = [
-      { property: 'og:type', content: type },
+      { property: 'og:type', content: ogType },
       { property: 'og:title', content: title },
       { property: 'og:description', content: description },
       { property: 'og:image', content: imageUrl },
@@ -319,12 +368,16 @@ export function SEO({
 
     // Set canonical URL
     let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
+    if (noindex) {
+      canonical?.remove();
+    } else {
+      if (!canonical) {
+        canonical = document.createElement('link');
+        canonical.setAttribute('rel', 'canonical');
+        document.head.appendChild(canonical);
+      }
+      canonical.setAttribute('href', fullUrl);
     }
-    canonical.setAttribute('href', fullUrl);
 
     // Set page-level schema in its own script. Using the first
     // application/ld+json element would overwrite the global Organization
@@ -341,7 +394,7 @@ export function SEO({
     }
     schemaScript.textContent = JSON.stringify(finalSchema);
 
-  }, [title, description, keywords, imageUrl, imageWidth, imageHeight, fullUrl, type, author, pillarId, authorityPack, schema, medicallyReviewed, reviewedByName, lastUpdated, factChecked, factCheckedBy, factCheckedDate, sourcesVerified, schemaType, generateMedicalSchema]);
+  }, [title, description, keywords, imageUrl, imageWidth, imageHeight, fullUrl, ogType, robots, noindex, author, pillarId, authorityPack, schema, medicallyReviewed, reviewedByName, lastUpdated, factChecked, factCheckedBy, factCheckedDate, sourcesVerified, schemaType, generateMedicalSchema]);
 
   return <></>;
 }

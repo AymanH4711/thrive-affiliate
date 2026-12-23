@@ -70,7 +70,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
   const schemaMarkup = {
     '@context': 'https://schema.org',
     '@type': 'MedicalWebPage',
-    name: 'Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement',
+    name: 'Intermittent Fasting and Blood Sugar: A 2026 Guide',
     description:
       'Can intermittent fasting lower blood sugar and improve prediabetes? Complete 2026 evidence-based guide covering the best IF protocols, safety, timing, and how to combine IF with supplements.',
     datePublished: '2026-04-08',
@@ -171,15 +171,15 @@ const IntermittentFastingBloodSugar: React.FC = () => {
       url: 'https://pubmed.ncbi.nlm.nih.gov/38956175/',
     },
     {
-      authors: 'Song Y, Almutairi B, Almutairi S, et al.',
+      authors: 'Song Q, Almutairi ASH, Almutairi MFA, et al.',
       year: 2025,
       title: 'Intermittent fasting improves metabolic outcomes in metabolic syndrome: a systematic review and meta-analysis with GRADE evaluation',
       journal: 'Frontiers in Nutrition',
-      doi: '10.3389/fnut.2025.1631477',
+      doi: '10.3389/fnut.2025.1664811',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12738305/',
     },
     {
-      authors: 'Wang Z, Zhu Y, Li Q, et al.',
+      authors: 'Lu L, Chen X, Liou S, Weng X.',
       year: 2025,
       title: 'The effect of intermittent fasting on insulin resistance, lipid profile, and inflammation on metabolic syndrome: a GRADE assessed systematic review and meta-analysis',
       journal: 'Journal of Health, Population and Nutrition',
@@ -213,7 +213,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
     {
       authors: 'Liu D, Huang Y, Huang C, et al.',
       year: 2022,
-      title: 'Calorie restriction with or without time-restricted eating in weight loss (CALERIE) trial',
+      title: 'Calorie Restriction with or without Time-Restricted Eating in Weight Loss',
       journal: 'New England Journal of Medicine',
       doi: '10.1056/NEJMoa2114833',
       url: 'https://pubmed.ncbi.nlm.nih.gov/35443107/',
@@ -263,7 +263,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
       window: 'Eat 7am–3pm or 8am–4pm only',
       example: 'All meals completed by early afternoon',
       difficulty: '⭐⭐⭐⭐ Hard (socially)',
-      bestFor: 'Maximum insulin sensitivity benefit; circadian-aligned',
+      bestFor: 'People who can eat early in the day',
       bloodSugarEffect: 'Improves insulin sensitivity even without weight loss [6]',
       color: 'amber',
     },
@@ -274,7 +274,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
     {
       question: 'Can intermittent fasting lower blood sugar?',
       answer:
-        'Yes — with strong clinical evidence. A 2024 meta-analysis of 14 RCTs involving 1,101 adults with prediabetes or type 2 diabetes found that intermittent fasting significantly decreased HbA1c by 0.81% and fasting glucose compared to controls. A 2025 meta-analysis of 10 RCTs also confirmed meaningful reductions in fasting blood glucose, HOMA-IR (insulin resistance score), and HbA1c in adults with metabolic syndrome. The effect is real and measurable within 4–12 weeks.',
+        'It can help. A 2024 meta-analysis of 14 RCTs involving 1,101 adults with prediabetes or type 2 diabetes found that intermittent fasting significantly decreased HbA1c by 0.81% and fasting glucose compared to controls. A 2025 meta-analysis of 10 RCTs also confirmed meaningful reductions in fasting blood glucose, HOMA-IR (insulin resistance score), and HbA1c in adults with metabolic syndrome. Against ordinary calorie cutting, though, it did not lower HbA1c more, so choose the approach you can keep up.',
     },
     {
       question: 'Is intermittent fasting safe for people with prediabetes?',
@@ -284,7 +284,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
     {
       question: 'How often should I do intermittent fasting for blood sugar control?',
       answer:
-        'Daily time-restricted eating (such as 16:8 or 14:10) is the most evidence-supported approach for consistent blood sugar improvement. Daily practice — even 5 days a week — produces significantly better glycemic results than 3 days per week. A landmark 2024 RCT found that daily 14:10 fasting produced better HbA1c improvements than the same protocol done only 3 days weekly. Start with 5 days per week and work toward daily consistency.',
+        'There is no proven best number of days. In one 2024 trial of adults with obesity and type 2 diabetes, 16:8 or 14:10 fasting on just 3 days a week for 3 months improved fasting glucose and HbA1c compared with a control group. Pick a schedule you can keep up, and agree it with your doctor if you take diabetes medicine.',
     },
     {
       question: 'Which intermittent fasting method is best for prediabetes?',
@@ -294,7 +294,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
     {
       question: 'Can intermittent fasting improve prediabetes completely?',
       answer:
-        'No — and be skeptical of any protocol that promises otherwise. Prediabetes can be put into remission through sustained lifestyle change, which is why the CDC uses the term "remission," but remission is not a cure or a guarantee, and levels typically rise again if the underlying habits slip. Intermittent fasting is one well-studied tool for improving insulin sensitivity and fasting glucose — most effective when combined with diet quality, exercise, sleep, and weight management. A 2024 randomized trial found a 5:2 meal-replacement protocol achieved greater HbA1c reduction (–1.9%) than metformin (–1.6%) over 16 weeks — but that trial was conducted in adults already diagnosed with early type 2 diabetes using a structured meal-replacement plan, not in prediabetes using ad-libitum fasting, so it should be read as a promising signal rather than a direct guide for prediabetes.',
+        'No — and be skeptical of any protocol that promises otherwise. Many people bring prediabetes back to the normal range with steady lifestyle changes, but that is not a cure or a guarantee, and levels can rise again. Intermittent fasting is one well-studied tool for improving insulin sensitivity and fasting glucose — most effective when combined with diet quality, exercise, sleep, and weight management. A 2024 randomized trial found a 5:2 meal-replacement protocol achieved greater HbA1c reduction (–1.9%) than metformin (–1.6%) over 16 weeks — but that trial was conducted in adults already diagnosed with early type 2 diabetes using a structured meal-replacement plan, not in prediabetes using ad-libitum fasting, so it should be read as a promising signal rather than a direct guide for prediabetes.',
     },
     {
       question: 'What should I eat during my eating window to maximize blood sugar benefits?',
@@ -304,32 +304,32 @@ const IntermittentFastingBloodSugar: React.FC = () => {
     {
       question: 'Can I take supplements like berberine while intermittent fasting?',
       answer:
-        'Yes — combining IF with berberine supplementation may amplify results. Take berberine-containing supplements with the first and last meal of your eating window (with food, not during the fasting period). Berberine activates AMPK — the same cellular pathway that fasting naturally activates — so the combination may produce a synergistic effect. As with any supplement, check the specific product\'s label for dosing, verify third-party testing, and discuss it with your doctor before starting, especially if you take blood sugar medications.',
+        'Ask your doctor first. We found no good trials of fasting and berberine together, and both can lower blood sugar. Berberine can also interact with medicines and should not be used in pregnancy or while breastfeeding. If your doctor agrees, take it with food, not during the fasting period.',
     },
     {
       question: 'Will intermittent fasting cause muscle loss in older adults?',
       answer:
-        'This is a valid concern for seniors. The evidence is reassuring: a 2024 RCT found that 16:8 IF maintained muscle mass in resistance-trained adults when protein intake was adequate. The key is: (1) ensure adequate protein intake during your eating window (aim for 1.2–1.6g/kg of body weight), (2) continue resistance training 2–3x per week, and (3) don\'t restrict calories excessively alongside IF. TRE without caloric restriction preserves lean mass better than calorie-cutting approaches.',
+        'It can, as with any weight loss, and this matters more as you get older. To protect muscle, include protein at each meal, do resistance exercise 2–3 times a week, and avoid cutting calories too hard. Older adults, and anyone with kidney disease, should ask a doctor or dietitian how much protein is right.',
     },
     {
       question: 'How long until intermittent fasting improves my blood sugar?',
       answer:
-        'Most people notice improved fasting glucose within 2–4 weeks of consistent IF practice. Clinical trials report meaningful HbA1c improvements at 8–12 weeks. The 2024 meta-analysis of prediabetic and T2D adults found significant fasting glucose and HbA1c reductions within the trial periods (ranging from 4–24 weeks). Track your fasting glucose at home with a glucometer: take a baseline reading before starting, then recheck at 4 weeks and 8 weeks to confirm your trend.',
+        'It varies. HbA1c reflects about 3 months of blood sugar, so a test after about 3 months is the clearest check. If your doctor has suggested home testing, write down your readings and look at the trend.',
     },
   ];
 
   return (
     <>
       <SEO
-        title="Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement"
-        description="Can intermittent fasting lower blood sugar and improve prediabetes? Yes — backed by 2024–2025 RCTs. Complete guide: best IF protocols, safety, timing, and how to combine with supplements."
+        title="Intermittent Fasting and Blood Sugar: A 2026 Guide"
+        description="Can intermittent fasting lower blood sugar? What recent trials show, how 16:8 and other schedules compare, and who should not fast."
         keywords="intermittent fasting guide for diabetics, can intermittent fasting lower blood sugar, intermittent fasting prediabetes, IF blood sugar 2026, 16:8 fasting diabetes, time restricted eating prediabetes"
         image={heroImage}
         url="/blog/intermittent-fasting-blood-sugar"
         schema={schemaMarkup}
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         <div className="bg-gray-50 border-b">
           <div className="max-w-4xl mx-auto px-6 py-4">
             <Link to="/blog" className="inline-flex items-center text-emerald-600 hover:text-emerald-700 font-semibold">
@@ -347,7 +347,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
             </span>
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
               Intermittent Fasting &amp; Blood Sugar:
-              <span className="text-emerald-600"> The 2026 Guide for Prediabetes Improvement</span>
+              <span className="text-emerald-600"> A 2026 Guide</span>
             </h1>
             <div className="flex items-center gap-4 text-sm text-gray-600 mb-6">
               <span>ThriveHealth360 Team</span>
@@ -374,7 +374,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               <div className="flex gap-4">
                 <AlertCircle className="w-6 h-6 text-amber-600 flex-shrink-0" />
                 <div>
-                  <h3 className="font-bold text-amber-900 mb-2">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-amber-900 mb-2">⚠️ Medical Disclaimer</h2>
                   <p className="text-sm text-amber-800">
                     This article is for educational purposes only.
                     <strong> If you take diabetes medications (Metformin, sulfonylureas, insulin, or GLP-1 agonists), consult your doctor before starting any fasting protocol.</strong>{' '}
@@ -395,7 +395,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               height={480}
             />
             <figcaption className="text-center text-sm text-gray-600 mt-4">
-              Intermittent fasting improves insulin sensitivity and lowers fasting glucose — backed by 2024–2025 clinical evidence.
+              What recent trials show about fasting and blood sugar, and who should be careful.
             </figcaption>
           </figure>
 
@@ -406,7 +406,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               <h2 className="text-lg font-bold text-gray-900">🔍 Direct Answer: Can Intermittent Fasting Lower Blood Sugar?</h2>
             </div>
             <p className="text-gray-800 mb-3 leading-relaxed">
-              <strong>Yes — with strong clinical evidence.</strong> A 2024 meta-analysis of 14 RCTs in 1,101 adults with prediabetes or type 2 diabetes found that intermittent fasting (IF) significantly reduced HbA1c by <strong>0.81%</strong> and fasting glucose compared to controls. A 2025 meta-analysis of 10 RCTs confirmed IF also meaningfully reduces HOMA-IR (insulin resistance) and inflammation markers.
+              <strong>It can help.</strong> A 2024 meta-analysis of 14 RCTs in 1,101 adults with prediabetes or type 2 diabetes found that intermittent fasting (IF) significantly reduced HbA1c by <strong>0.81%</strong> and fasting glucose compared to controls. A 2025 meta-analysis of 10 RCTs also found small improvements in insulin resistance (HOMA-IR). It has not been shown to lower HbA1c more than ordinary calorie cutting.
             </p>
             <p className="text-gray-800 leading-relaxed">
               IF works by giving your insulin system an extended rest during the fasting window — allowing insulin levels to drop, cells to become more sensitive, and your body to switch to fat-burning mode (ketosis). It complements — not replaces — diet, exercise, and targeted supplements.
@@ -421,7 +421,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               <li><a href="#protocols" className="hover:underline">↓ The 4 IF Protocols Compared</a></li>
               <li><a href="#clinical-evidence" className="hover:underline">↓ What the 2024–2025 Research Shows</a></li>
               <li><a href="#how-to-start" className="hover:underline">↓ How to Start IF for Prediabetes (Step-by-Step)</a></li>
-              <li><a href="#combine-supplements" className="hover:underline">↓ Combining IF with Berberine Supplements</a></li>
+              <li><a href="#combine-supplements" className="hover:underline">↓ Fasting and Berberine</a></li>
               <li><a href="#safety" className="hover:underline">↓ Safety: Who Should & Shouldn't Fast</a></li>
               <li><a href="#faq" className="hover:underline">↓ Frequently Asked Questions</a></li>
             </ul>
@@ -442,8 +442,8 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               {[
                 { hrs: '0–4 hours after eating', what: 'Blood glucose and insulin are elevated. Cells are using glucose for energy.', color: 'red' },
                 { hrs: '4–8 hours (late fasting)', what: 'Blood glucose and insulin begin to fall. Your body starts drawing on liver glycogen stores.', color: 'orange' },
-                { hrs: '8–12 hours (deep fast)', what: 'Insulin reaches its lowest level. AMPK activates (the same pathway berberine targets). Insulin receptor sensitivity begins to improve.', color: 'amber' },
-                { hrs: '12–16 hours (metabolic reset)', what: 'Autophagy begins. Fat-burning increases. Insulin sensitivity measurably improves. GLUT4 transporters reset. This is the "sweet spot" for blood sugar benefits.', color: 'emerald' },
+                { hrs: '8–12 hours (deep fast)', what: 'Insulin falls to a low level. Your body relies more on stored energy.', color: 'amber' },
+                { hrs: '12–16 hours (longer fast)', what: 'Your body burns more fat for fuel. The exact timing differs from person to person.', color: 'emerald' },
               ].map((stage, i) => (
                 <div key={i} className={`flex items-start gap-4 ${colorClasses[stage.color].bg50} border-l-4 ${colorClasses[stage.color].border500} p-5 rounded-r-lg`}>
                   <Clock className={`w-5 h-5 ${colorClasses[stage.color].text600} flex-shrink-0 mt-0.5`} />
@@ -458,9 +458,9 @@ const IntermittentFastingBloodSugar: React.FC = () => {
             <div className="bg-blue-50 border-l-4 border-blue-600 p-5 rounded-r-lg">
               <h4 className="font-bold text-blue-900 mb-2">🧬 Key terms — defined simply</h4>
               <ul className="space-y-1 text-sm text-blue-800">
-                <li><strong>AMPK</strong> — your cell's fuel sensor, activated by fasting AND berberine. When active, it pulls glucose out of your bloodstream without insulin.</li>
+                <li><strong>AMPK</strong> — your cell's fuel sensor, switched on when energy is low, such as during fasting or exercise.</li>
                 <li><strong>HOMA-IR</strong> — a score measuring insulin resistance. Fasting consistently reduces it.</li>
-                <li><strong>Autophagy</strong> — cellular "self-cleaning" that begins around 12–16 hrs of fasting. Reduces inflammation that worsens insulin resistance.</li>
+                <li><strong>Autophagy</strong> — cellular "self-cleaning." Fasting triggers it in animal studies; when it starts in people is not clear.</li>
                 <li><strong>GLUT4</strong> — a glucose transporter protein. Extended fasting upregulates it, improving how efficiently your muscles absorb glucose.</li>
               </ul>
             </div>
@@ -517,7 +517,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                   <strong>Finding:</strong> A 2024 meta-analysis of 14 RCTs (1,101 adults with prediabetes or T2D) found IF significantly reduced body weight by 4.56 kg, HbA1c by 0.81%, and fasting glucose. IF also lowered total cholesterol and triglycerides.
                 </p>
                 <p className="text-sm font-semibold text-emerald-800 bg-white bg-opacity-60 px-3 py-2 rounded">
-                  ✅ Takeaway: IF produces clinically meaningful HbA1c and glucose improvements specifically in adults with prediabetes or T2D — not just healthy people.
+                  ✅ Takeaway: IF can improve HbA1c and glucose in adults with prediabetes or T2D. When compared with ordinary calorie cutting, it led to slightly more weight loss but no extra benefit for blood sugar.
                 </p>
               </div>
 
@@ -527,10 +527,10 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                   <span className="text-xs text-gray-500">[2, 3]</span>
                 </div>
                 <p className="text-sm text-blue-900 mb-2">
-                  <strong>Finding:</strong> Two independent 2025 meta-analyses of RCTs confirmed IF significantly reduces fasting blood glucose, insulin levels, HOMA-IR (insulin resistance score), HbA1c, and LDL-cholesterol in adults with metabolic syndrome — with GRADE-assessed moderate-to-high quality evidence.
+                  <strong>Finding:</strong> Two 2025 meta-analyses of trials in metabolic syndrome found lower fasting glucose, HOMA-IR (insulin resistance score), HbA1c and LDL cholesterol. The effects were small: in one, fasting glucose fell about 3 mg/dL and HbA1c 0.08 percentage points.
                 </p>
                 <p className="text-sm font-semibold text-blue-800 bg-white bg-opacity-60 px-3 py-2 rounded">
-                  ✅ Takeaway: The effects on insulin resistance (HOMA-IR) are particularly strong — making IF one of the most potent non-pharmacological tools available.
+                  ✅ Takeaway: Expect modest changes. IF is one option among several, not a stronger choice than other healthy eating plans.
                 </p>
               </div>
 
@@ -540,23 +540,23 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                   <span className="text-xs text-gray-500">[6]</span>
                 </div>
                 <p className="text-sm text-purple-900 mb-2">
-                  <strong>Finding:</strong> A landmark RCT by Sutton et al. found that early time-restricted eating (eating only from 7am–3pm) improved insulin sensitivity, reduced blood pressure, and lowered oxidative stress in men with prediabetes — <em>even without any weight loss</em>.
+                  <strong>Finding:</strong> A small 5-week trial by Sutton et al. found that early time-restricted eating (a 6-hour window with dinner before 3pm) improved insulin sensitivity, reduced blood pressure, and lowered oxidative stress in men with prediabetes — <em>even without any weight loss</em>.
                 </p>
                 <p className="text-sm font-semibold text-purple-800 bg-white bg-opacity-60 px-3 py-2 rounded">
-                  ✅ Takeaway: IF's blood sugar benefits are partially independent of weight loss — the timing itself matters, not just the calorie reduction.
+                  ✅ Takeaway: Eating earlier may help even without weight loss, but this was a small study in men only.
                 </p>
               </div>
 
               <div className="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-r-lg">
                 <div className="flex items-center gap-2 mb-3">
-                  <span className="text-xs font-bold uppercase tracking-widest bg-amber-200 text-amber-900 px-2 py-0.5 rounded-full">5:2 vs Medication RCT</span>
-                  <span className="text-xs text-gray-500">[8]</span>
+                  <span className="text-xs font-bold uppercase tracking-widest bg-amber-200 text-amber-900 px-2 py-0.5 rounded-full">16:8 and 14:10 Trial in Type 2 Diabetes</span>
+                  <span className="text-xs text-gray-500">[5]</span>
                 </div>
                 <p className="text-sm text-amber-900 mb-2">
                   <strong>Finding:</strong> A 2024 RCT comparing IF 16:8 and 14:10 protocols in obese T2D patients (3 days/week for 3 months) found both produced significant improvements in fasting glucose, HbA1c, and lipid profiles vs. control.
                 </p>
                 <p className="text-sm font-semibold text-amber-800 bg-white bg-opacity-60 px-3 py-2 rounded">
-                  ✅ Takeaway: Even 3 days of IF per week produces measurable benefits — daily practice produces even stronger results.
+                  ✅ Takeaway: Fasting on 3 days a week was enough to see a benefit over 3 months in this trial.
                 </p>
               </div>
             </div>
@@ -574,7 +574,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               <input
                 type="text"
                 name="name"
-                placeholder="First name"
+                aria-label="First name" autoComplete="given-name" placeholder="First name"
                 required
                 disabled={isLoading}
                 className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300 border border-gray-200"
@@ -582,7 +582,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
               <input
                 type="email"
                 name="email"
-                placeholder="Your email address"
+                aria-label="Email address" autoComplete="email" placeholder="Your email address"
                 required
                 disabled={isLoading}
                 className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300 border border-gray-200"
@@ -635,9 +635,9 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                   color: 'emerald',
                 },
                 {
-                  step: 'Optional: Try eTRE for Maximum Benefit',
+                  step: 'Optional: Try Earlier Eating',
                   icon: '☀️',
-                  detail: 'Finish all meals by 3–4pm. Most socially challenging but produces the strongest insulin sensitivity improvements per the 2018 landmark RCT. Best suited for early risers.',
+                  detail: 'Finish all meals by 3–4pm. Hard to fit around family meals. It improved insulin sensitivity in one small 2018 trial. Best suited for early risers.',
                   color: 'amber',
                 },
               ].map((s, i) => (
@@ -653,7 +653,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
 
             <div className="bg-gray-50 border border-gray-200 rounded-xl p-5">
               <h4 className="font-bold text-gray-900 mb-3">🍽️ What to Eat During Your Eating Window</h4>
-              <p className="text-sm text-gray-700 mb-3">The quality of your eating window determines 60% of your results. Follow the <strong>Plate Method</strong>:</p>
+              <p className="text-sm text-gray-700 mb-3">What you eat matters as much as when you eat. Follow the <strong>Plate Method</strong>:</p>
               <div className="grid md:grid-cols-3 gap-4">
                 {[
                   { label: '½ Plate', desc: 'Non-starchy vegetables: leafy greens, broccoli, bell peppers, zucchini', color: 'emerald' },
@@ -673,11 +673,11 @@ const IntermittentFastingBloodSugar: React.FC = () => {
           <section id="combine-supplements" className="mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
               <Zap className="w-8 h-8 text-emerald-600" />
-              Combining IF with Berberine Supplements: Why It May Work Better Together
+              Fasting and Berberine: What to Know First
             </h2>
 
             <p className="text-gray-700 mb-6 leading-relaxed">
-              Intermittent fasting and berberine work through <strong>complementary but overlapping pathways</strong> — both activate AMPK. When combined, the result may be broader blood sugar coverage than either alone. This is general guidance about the ingredient itself, not a recommendation for any specific branded product.
+              Some people ask about using berberine while fasting. <strong>We found no good trials of the two together</strong>, and both can lower blood sugar. Speak with your doctor before combining them, especially if you take any diabetes medicine.
             </p>
 
             <div className="overflow-x-auto rounded-xl border border-gray-200 mb-6">
@@ -691,9 +691,6 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                 </thead>
                 <tbody>
                   {[
-                    ['AMPK activation', '✅ Strong (during fast)', '✅ Strong (berberine)', '⚡ Potentially synergistic'],
-                    ['Post-meal glucose spikes', '⚠️ Reduced (fewer meals)', '✅ Studied for this specifically', '✅ Broader coverage'],
-                    ['Insulin receptor sensitivity', '✅ Improved (fasting reset)', '✅ Studied for this specifically', '⚡ Potentially synergistic'],
                     ['Fasting glucose reduction', '✅ Yes', '✅ Yes, in separate berberine research (not cited on this page)', '⚡ Effects not tested in combination'],
                     ['HbA1c improvement', '✅ –0.81% (meta-analysis)', '✅ Yes, in separate berberine research (not cited on this page)', '⚡ Effects not tested in combination'],
                   ].map(([mechanism, col2, col3, col4], i) => (
@@ -709,12 +706,11 @@ const IntermittentFastingBloodSugar: React.FC = () => {
             </div>
 
             <div className="bg-emerald-50 border-l-4 border-emerald-600 p-5 rounded-r-lg mb-6">
-              <h4 className="font-bold text-emerald-900 mb-2">⏰ Supplement Timing During IF</h4>
+              <h4 className="font-bold text-emerald-900 mb-2">⏰ If Your Doctor Agrees to Berberine</h4>
               <ul className="space-y-2 text-sm text-emerald-800">
-                <li>✓ <strong>Take berberine with your first meal</strong> (when you break your fast) — it works best with food</li>
-                <li>✓ <strong>Take a second dose with your last meal</strong> of the eating window, if your product's label calls for twice-daily dosing</li>
-                <li>✓ <strong>Do NOT take berberine during the fasting window</strong> — it can cause GI discomfort without food</li>
-                <li>✓ <strong>Drink water freely</strong> during the fast — hydration supports the metabolic processes IF activates</li>
+                <li>✓ <strong>Take berberine with your first meal</strong> (when you break your fast) to lower the chance of stomach upset</li>
+                <li>✓ <strong>Do not take it during the fasting window</strong>, when low blood sugar is more likely</li>
+                <li>✓ <strong>Drink water freely</strong> during the fast — unless your doctor limits your fluids</li>
               </ul>
             </div>
 
@@ -797,7 +793,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
             <section className="mb-16">
               <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-8">
                 <h2 className="text-3xl font-bold text-gray-900 mb-2">📚 Related Reading</h2>
-                <p className="text-gray-600 mb-6 text-sm">Based on topical authority in the prediabetes and blood sugar management niche:</p>
+                <p className="text-gray-600 mb-6 text-sm">More guides on prediabetes and blood sugar:</p>
                 <ul className="space-y-4">
                   {siloLinks.slice(0, 4).map((link) => (
                     <li key={link.toArticleId} className="bg-white rounded-lg p-5 border-l-4 border-blue-500 hover:shadow-md transition-shadow">
@@ -822,10 +818,10 @@ const IntermittentFastingBloodSugar: React.FC = () => {
                     Main Pillar Guide
                   </p>
                   <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                    IF Is Just One Pillar. See the Complete 5-Pillar Improvement Protocol.
+                    IF Is Just One Pillar. See All 5 Key Steps.
                   </h3>
                   <p className="text-gray-700 mb-4">
-                    Intermittent fasting is most powerful as part of a complete strategy — combined with a low-glycemic diet, exercise, targeted supplements, and sleep optimization. Our 2026 improvement guide covers the full protocol backed by the DPP Outcomes Study and ADA 2026 Standards of Care.
+                    Intermittent fasting works best as part of a wider plan — combined with a low-glycemic diet, exercise, targeted supplements, and sleep optimization. Our 2026 improvement guide covers the full protocol backed by the DPP Outcomes Study and ADA 2026 Standards of Care.
                   </p>
                   <Link
                     to="/blog/improve-prediabetes-2026"
@@ -858,7 +854,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
           <footer className="border-t-2 border-gray-200 pt-8">
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
-                <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
+                <h2 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h2>
                 <p className="text-xs text-amber-800 leading-relaxed">
                   This article is for educational purposes only. Always consult a qualified healthcare provider before starting any fasting protocol, especially if you take medications that affect blood sugar.
                   ThriveHealth360 does not diagnose, treat, cure, or prevent disease. Individual results may vary.
@@ -875,7 +871,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
           </footer>
 
         </article>
-      </main>
+      </div>
     </>
   );
 };
@@ -883,7 +879,7 @@ const IntermittentFastingBloodSugar: React.FC = () => {
 export default IntermittentFastingBloodSugar;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Intermittent Fasting & Blood Sugar: The 2026 Guide for Prediabetes Improvement",
+  title: "Intermittent Fasting and Blood Sugar: A 2026 Guide",
   excerpt: "What the 2024-2026 research actually shows about intermittent fasting for blood sugar control, plus medication safety guidance for those on Metformin, sulfonylureas, or insulin.",
   readTime: "14 min read",
   image: "/images/blog/intermittent-fasting-blood-sugar-hero.webp",

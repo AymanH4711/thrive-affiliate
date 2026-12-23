@@ -1,12 +1,21 @@
 // src/App.tsx
 import { Suspense, lazy } from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Link, Routes, Route, Navigate } from "react-router-dom";
 import { Header } from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
+import { ScrollManager } from "./components/layout/ScrollManager";
+import { SEO } from "./components/seo/SEO";
+import NotFoundPage from "./pages/NotFoundPage";
 
 // ── Lightweight placeholder for articles temporarily pulled from the site ──
 const ComingSoon = ({ title }: { title?: string }) => (
   <div className="max-w-2xl mx-auto px-6 py-24 text-center">
+    <SEO
+      title="Article Coming Soon | ThriveHealth360"
+      description="We are updating this article. Please check back soon."
+      schemaType="WebPage"
+      noindex
+    />
     <h1 className="text-3xl font-bold text-gray-900 mb-4">
       {title ?? "This Article Is Coming Soon"}
     </h1>
@@ -15,12 +24,12 @@ const ComingSoon = ({ title }: { title?: string }) => (
       recommendation meets our evidence and sourcing standards. Please check
       back soon.
     </p>
-    <a
-      href="/blog"
+    <Link
+      to="/blog"
       className="inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
     >
       ← Back to Blog
-    </a>
+    </Link>
   </div>
 );
 
@@ -41,7 +50,6 @@ import ExerciseForBloodSugarControlInType2DiabetesScienceArticle from "./pages/b
 import CGMvsBloodGlucoseMeter from "./pages/blog/Glucose-Monitoring/CGMvsBloodGlucoseMeter";
 import BerberineVsMetformin from "./pages/blog/Supplements&Natural-Health/BerberineVsMetformin";
 import GlucoTrustDiabetesScienceBackedBenefitArticle from "./pages/blog/Supplements&Natural-Health/glucotrust-diabetes-science-backed-benef-article";
-import GlucoCareNaturalDiabetesSupplementScienceBackedBenArticle from "./pages/blog/Supplements&Natural-Health/gluco-care-natural-diabetes-supplement-s-article";
 import DiabetesBloodSugarManagementScienceBackedBenefitsHArticle from "./pages/blog/Supplements&Natural-Health/diabetes-blood-sugar-management-science--article";
 import FiveWarningSignsPrediabetes from "./pages/blog/Featured-Article/5WarningSignsPrediabetes";
 
@@ -104,18 +112,26 @@ const SupplementComparison = lazy(() => import("./pages/tools/SupplementComparis
 function RouteFallback() {
   return (
     <div className="flex justify-center items-center py-24" aria-busy="true" aria-live="polite">
-      <span className="text-gray-400 text-sm">Loading…</span>
+      <span className="text-gray-500 text-sm">Loading…</span>
     </div>
   );
 }
 
-function App() {
+// Everything except the router, so the build step can render a route in Node
+// (scripts/inject-route-meta.mjs) with a StaticRouter around it.
+export function AppShell() {
   return (
-    <BrowserRouter>
       <div className="flex flex-col min-h-screen font-sans text-gray-900 bg-white">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-emerald-800 focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
+        <ScrollManager />
         <Header />
 
-        <main className="flex-grow">
+        <main id="main-content" tabIndex={-1} className="flex-grow focus:outline-none">
           <Suspense fallback={<RouteFallback />}>
             <Routes>
 
@@ -158,20 +174,6 @@ function App() {
               <Route
                 path="/blog/glucotrust-diabetes-science-backed-benefits"
                 element={<Navigate to="/blog/glucotrust-diabetes-science-backed-benefits-how-to-use" replace />}
-              />
-
-              {/* Gluco Care article */}
-              <Route
-                path="/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi"
-                element={<GlucoCareNaturalDiabetesSupplementScienceBackedBenArticle />}
-              />
-              <Route
-                path="/blog/gluco-care-natural-diabetes-supplement-science-backed-benefits-how-to-use"
-                element={<Navigate to="/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi" replace />}
-              />
-              <Route
-                path="/blog/gluco-care-review"
-                element={<Navigate to="/blog/gluco-care-natural-diabetes-supplement-science-backed-benefi" replace />}
               />
 
               {/* Diabetes Blood Sugar Management */}
@@ -239,7 +241,7 @@ function App() {
               <Route path="/privacy"              element={<PrivacyPage />} />
 
               {/* ── 404 catch-all ─────────────────────────────────────────── */}
-              <Route path="*" element={<Navigate to="/" replace />} />
+              <Route path="*" element={<NotFoundPage />} />
 
             </Routes>
           </Suspense>
@@ -247,6 +249,13 @@ function App() {
 
         <Footer />
       </div>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppShell />
     </BrowserRouter>
   );
 }

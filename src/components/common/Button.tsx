@@ -1,5 +1,7 @@
 // src/components/common/Button.tsx
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { cn } from '@/lib/utils';
 
 interface ButtonProps {
   children: React.ReactNode;
@@ -45,9 +47,25 @@ const Button = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPro
       lg: 'px-8 py-4 text-lg',
     };
 
-    const combinedClassName = `${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`;
+    // cn() lets a caller's className win over the variant's own colours.
+    const combinedClassName = cn(baseStyles, variants[variant], sizes[size], className);
 
-    if (href) {
+    // In-site links go through the router so the whole app isn't reloaded.
+    if (href && !disabled && href.startsWith('/') && !target) {
+      return (
+        <Link
+          ref={ref as React.ForwardedRef<HTMLAnchorElement>}
+          to={href}
+          rel={rel}
+          onClick={onClick}
+          className={combinedClassName}
+        >
+          {children}
+        </Link>
+      );
+    }
+
+    if (href && !disabled) {
       return (
         <a
           ref={ref as React.ForwardedRef<HTMLAnchorElement>}

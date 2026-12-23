@@ -42,19 +42,19 @@ import { DietMedicalDisclaimerCompact } from "@/components/disclaimers/DietDiscl
 // ============================================================================
 
 const seoConfig = {
-  title: "Best Foods for Blood Sugar Control: The Science-Backed Prediabetes Diet Plan",
+  title: "12 Best Foods for Blood Sugar Control + Meal Plan",
   metaDescription: "Discover the 12 best foods for blood sugar control backed by research. Practical dietary strategies to support healthy blood sugar without deprivation.",
   keywords: ["best foods blood sugar control", "low glycemic index foods", "prediabetes diet", "blood sugar friendly foods"],
   image: '/images/blog/best-foods-blood-sugar-cover.webp',
-  slug: '/blog/best-foods-blood-sugar-control'
+  slug: '/blog/best-foods-blood-sugar'
 };
 
 const tldrSummary = [
   "✅ Best Food Categories: Leafy greens, legumes, non-starchy vegetables, whole grains, berries, nuts/seeds",
-  "✅ Key Science: Soluble fiber + resistant starch + polyphenols help regulate blood sugar and support insulin sensitivity via GLUT4 transporter activity",
+  "✅ Key Science: People who eat more fiber have a lower risk of type 2 diabetes, and low-glycemic foods raise blood sugar more slowly",
   "✅ Impact: Some studies suggest these foods may help reduce postprandial glucose spikes in people with prediabetes",
   "✅ Quick Win: Start by replacing 1 refined carb with 1 legume-based meal per day",
-  "✅ Timeline: Most people see A1C improvements within 8-12 weeks"
+  "✅ Timeline: A1C reflects about 3 months, so retest with your doctor after 3 months of steady changes"
 ];
 
 // ============================================================================
@@ -90,9 +90,9 @@ const bestFoods: Food[] = [
     category: "Non-Starchy Vegetable",
     gi: 0,
     gl: 0,
-    badge: "Zero Impact",
-    benefit: "Zero impact on blood sugar; supports insulin sensitivity via magnesium",
-    mechanism: "Magnesium activates AMPK-dependent glucose metabolism; among the most effective dietary strategies for improving prediabetes [1]",
+    badge: "Very Low Impact",
+    benefit: "Very few carbohydrates, plus fiber and magnesium",
+    mechanism: "A review of diets for prediabetes puts green leafy vegetables among the foods to eat every day [1]",
     serving: "2-3 cups raw daily or 1 cup cooked",
     tips: "Add to smoothies, salads, or sauté with olive oil + garlic",
     icon: Leaf
@@ -105,8 +105,8 @@ const bestFoods: Food[] = [
     gi: "21-32",
     gl: "4-5 per ½ cup",
     badge: "Slow-Release",
-    benefit: "Soluble fiber + resistant starch slow glucose absorption by 25-30%",
-    mechanism: "Soluble fiber slows glucose absorption; each 10 g/day fiber increment reduces T2D risk by 27%; legumes among strongest evidence [1, 2]",
+    benefit: "Soluble fiber and resistant starch slow how fast glucose is absorbed",
+    mechanism: "People who ate the most fiber had a 19% lower risk of type 2 diabetes than those who ate the least [2]; plant proteins such as legumes are part of the diet pattern advised for prediabetes [1]",
     serving: "½-1 cup per meal, 3-4× per week",
     tips: "Mix into soups, make hummus, or use as pasta base",
     icon: Heart
@@ -119,8 +119,8 @@ const bestFoods: Food[] = [
     gi: "25-40",
     gl: "3-5 per cup",
     badge: "Antioxidant Rich",
-    benefit: "Anthocyanins improve insulin sensitivity; high fiber, low sugar",
-    mechanism: "Anthocyanins upregulate GLUT4 transporters, improving insulin sensitivity in insulin-resistant adults [3]",
+    benefit: "High in fiber and lower in sugar than most fruit",
+    mechanism: "In a 6-week trial of 32 insulin-resistant adults, smoothies with concentrated blueberry powder improved insulin sensitivity [3]. Ordinary servings were not tested",
     serving: "1 cup fresh daily",
     tips: "Pair with nuts or Greek yogurt for added protein",
     icon: Zap
@@ -134,7 +134,7 @@ const bestFoods: Food[] = [
     gl: "6-10 per serving",
     badge: "Viscous Fiber",
     benefit: "Beta-glucan forms coating that slows glucose absorption",
-    mechanism: "Soluble beta-glucan reduces postprandial glycemic response; dietary fiber linked to 27% lower T2D risk per 10 g/day increment [2]",
+    mechanism: "Beta-glucan is a soluble fiber that slows digestion; higher cereal fiber intake is linked to a 23% lower risk of type 2 diabetes [2]",
     serving: "½ cup cooked oats or ¾ cup cooked grain per meal",
     tips: "Choose steel-cut oats; cook with cinnamon for added benefit",
     icon: Battery
@@ -146,9 +146,9 @@ const bestFoods: Food[] = [
     category: "Protein + Omega-3",
     gi: 0,
     gl: 0,
-    badge: "Low Inflammation",
-    benefit: "Omega-3s reduce inflammation and improve insulin receptor sensitivity",
-    mechanism: "Omega-3s reduce inflammatory cytokines (TNF-α, IL-6) that impair glucose uptake, a plausible mechanism for improved insulin sensitivity",
+    badge: "Omega-3 Source",
+    benefit: "Protein and healthy fat with no carbohydrate",
+    mechanism: "Fish is part of the eating pattern advised for prediabetes [1]. It helps mainly by replacing refined carbs or processed meat",
     serving: "3-4 oz, 2-3× per week",
     tips: "Baked or grilled; avoid breaded/fried versions",
     icon: Fish
@@ -160,9 +160,9 @@ const bestFoods: Food[] = [
     category: "Protein + Healthy Fat",
     gi: "10-20",
     gl: "1-2 per ounce",
-    badge: "Metabolism Boost",
-    benefit: "Protein + healthy fats slow digestion; polyphenols boost insulin sensitivity",
-    mechanism: "Almonds significantly reduced HbA1c within 12 weeks in a randomized trial [6]; walnuts add anti-inflammatory and antioxidant benefits relevant to metabolic health broadly, though direct glycemic evidence for walnuts specifically is more limited [9]",
+    badge: "Filling Snack",
+    benefit: "Protein, fiber and healthy fats that digest slowly",
+    mechanism: "Almonds (56 g a day) lowered HbA1c over 12 weeks in a trial of young people at risk of diabetes, though not fasting glucose [6]; walnuts add anti-inflammatory and antioxidant benefits relevant to metabolic health broadly, though direct glycemic evidence for walnuts specifically is more limited [9]",
     serving: "1 oz (handful) as snack, or 2 tbsp nut butter with meal",
     tips: "Raw, unsalted preferred; add to salads, oatmeal, or eat as afternoon snack",
     icon: Droplets
@@ -174,8 +174,8 @@ const bestFoods: Food[] = [
     category: "Fiber + Micronutrient",
     gi: "10-15",
     gl: "1-2 per cup",
-    badge: "AMPK Activator",
-    benefit: "Nearly zero blood sugar impact; sulforaphane (in broccoli) activates AMPK",
+    badge: "Fill Half Your Plate",
+    benefit: "Very little effect on blood sugar, and filling for few calories",
     mechanism: "Cruciferous vegetables carry stronger cardiovascular-protective associations than other vegetable categories [4]; sulforaphane has shown AMPK-activating effects in early-stage research, though evidence specific to blood sugar is still developing",
     serving: "2-3 cups per day, variety of colors",
     tips: "Roast with olive oil for satiety; include at every meal",
@@ -188,10 +188,10 @@ const bestFoods: Food[] = [
     category: "Spice",
     gi: "N/A",
     gl: "N/A",
-    badge: "Glucose Controller",
-    benefit: "Polyphenols (cinnamtannins) enhance GLUT4 glucose transporter translocation",
-    mechanism: "1–6 g daily reduces fasting glucose by 10–29% and improves HOMA-IR in prediabetics; Ceylon preferred for safety [5]",
-    serving: "1-2 tsp per day (mixed into oatmeal, coffee, or tea)",
+    badge: "Sugar-Free Flavor",
+    benefit: "Adds sweetness without sugar",
+    mechanism: "Supplement trials in people with type 2 diabetes found lower fasting glucose and HbA1c on average, but results varied a lot [5]. The pinch used in cooking is much smaller",
+    serving: "Up to about 1 tsp per day (in oatmeal, coffee, or tea)",
     tips: "Ceylon cinnamon preferred (lower coumarin); Ceylon > Cassia",
     icon: Sparkles
   },
@@ -202,9 +202,9 @@ const bestFoods: Food[] = [
     category: "Healthy Fat",
     gi: 15,
     gl: 1,
-    badge: "Satiety King",
-    benefit: "Monounsaturated fat + fiber slow glucose absorption; no blood sugar spike",
-    mechanism: "Daily avocado improves HOMA-IR and reduces visceral adiposity within 12 weeks without increasing caloric intake [7]",
+    badge: "Healthy Fat",
+    benefit: "Fiber and healthy fat with very little sugar",
+    mechanism: "A 12-week trial found a healthier overall diet and lower inflammation, but no clear change in insulin sensitivity or weight [7]",
     serving: "½-1 avocado daily",
     tips: "Add to salads, use as spread instead of mayo, or eat plain with lemon",
     icon: Apple
@@ -217,8 +217,8 @@ const bestFoods: Food[] = [
     gi: 11,
     gl: 1,
     badge: "Gut Health",
-    benefit: "High protein slows gastric emptying; probiotics support gut health",
-    mechanism: "Protein + probiotics + calcium combination improves insulin sensitivity and reduces fasting glucose; regular consumption supports healthy body weight [10]",
+    benefit: "High in protein and low in sugar when unsweetened",
+    mechanism: "A small 4-week study without a comparison group (32 young adults) suggested better after-meal responses in those at higher genetic risk [10]",
     serving: "6-8 oz daily as snack or breakfast",
     tips: "Choose plain, full-fat varieties; add your own berries to control sugar",
     icon: Coffee
@@ -232,7 +232,7 @@ const bestFoods: Food[] = [
     gl: "N/A",
     badge: "Glucose Slower",
     benefit: "Acetic acid slows gastric emptying and lowers postprandial glucose",
-    mechanism: "Acetic acid reduces postprandial glucose by 20–30% and insulin response by 34% in controlled RCTs [8]",
+    mechanism: "Pooled trials found lower glucose and insulin after meals eaten with vinegar [8]. Ask your doctor first if you use insulin or have reflux, kidney disease or slow stomach emptying",
     serving: "1-2 tbsp mixed with water before meals, or in salad dressing",
     tips: "Don't consume undiluted (acidic to teeth); use in vinaigrettes",
     icon: Wine
@@ -244,9 +244,9 @@ const bestFoods: Food[] = [
     category: "Polysaccharide + Umami",
     gi: 10,
     gl: 1,
-    badge: "Immune Boost",
-    benefit: "Beta-glucans + polysaccharides modulate postprandial glucose; low calorie",
-    mechanism: "Mushroom polysaccharides show prebiotic effects supporting metabolic health",
+    badge: "Low Calorie",
+    benefit: "Savory flavor and bulk for very few carbs",
+    mechanism: "Useful as a swap for higher-carb or processed ingredients. Direct blood sugar evidence is limited",
     serving: "½-1 cup cooked, 3-4× per week",
     tips: "Cook with garlic and olive oil for absorption of polyphenols; add to soups/stews",
     icon: Microscope
@@ -269,8 +269,8 @@ const citations = [
     pmid: '38068801',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10707766/',
     covers: ['Leafy Greens', 'Legumes', 'General Diet'],
-    finding: "This review identifies a Mediterranean-style, low-glycemic dietary pattern built around leafy greens, legumes, and whole grains as one of the most effective non-pharmacological strategies for improving prediabetes to normoglycemia.",
-    actionable: "Consume 2–3 cups leafy greens and 1 serving of legumes daily as a foundation for supporting healthy blood sugar."
+    finding: "This review proposes a food pyramid for people with prediabetes: low-glycemic carbohydrates, five daily portions of fruit and vegetables (especially leafy greens), olive oil, nuts, fish and plant proteins, plus regular aerobic and resistance exercise.",
+    actionable: "Build meals around vegetables, especially leafy greens, and have plant proteins such as legumes several times a week."
   },
   {
     id: 'ref-2',
@@ -284,7 +284,7 @@ const citations = [
     url: 'https://pubmed.ncbi.nlm.nih.gov/24389767/',
     covers: ['Legumes', 'Whole Grains', 'Non-Starchy Vegetables'],
     finding: "Across 17 prospective cohort studies (488,293 participants), higher total dietary fiber intake was associated with a lower risk of type 2 diabetes (combined RR 0.81), with cereal fiber showing the strongest individual association (RR 0.77).",
-    actionable: "Aim for 25–35 g fiber daily from legumes (lentils, chickpeas), whole grains (oats, barley), and non-starchy vegetables to meaningfully reduce glycemic load."
+    actionable: "Aim for 25–35 g fiber daily from legumes (lentils, chickpeas), whole grains (oats, barley), and non-starchy vegetables. In this analysis the lower risk showed from about 25 g a day."
   },
   {
     id: 'ref-3',
@@ -297,8 +297,8 @@ const citations = [
     pmid: '20724487',
     url: 'https://pubmed.ncbi.nlm.nih.gov/20724487/',
     covers: ['Berries'],
-    finding: "Blueberry bioactive supplementation significantly improved insulin sensitivity in obese, insulin-resistant adults; anthocyanins were identified as the primary active compounds driving GLUT4 upregulation.",
-    actionable: "Consume 1 cup of fresh blueberries or mixed berries daily — pair with nuts or Greek yogurt to slow glucose absorption further."
+    finding: "In a 6-week randomized trial of 32 adults with obesity and insulin resistance, smoothies with concentrated blueberry powder improved insulin sensitivity more than matching smoothies without it.",
+    actionable: "Choose berries in place of sweets or juice. The trial used concentrated powder, so a cup of fresh berries may not have the same effect."
   },
   {
     id: 'ref-4',
@@ -312,7 +312,7 @@ const citations = [
     url: 'https://www.ahajournals.org/doi/10.1161/JAHA.120.017728',
     covers: ['Berries', 'Non-Starchy Vegetables', 'Leafy Greens'],
     finding: "This meta-analysis found that specific fruit and vegetable sources — including berries and leafy greens — carry stronger associations with reduced cardiovascular risk than fruit and vegetables as an undifferentiated category, supporting food-specific rather than generic recommendations.",
-    actionable: "Prioritize berries, leafy greens, and broccoli or Brussels sprouts — these categories carry the strongest diabetes-preventive evidence of all fruits and vegetables."
+    actionable: "Prioritize berries, leafy greens, and broccoli or Brussels sprouts — this study looked at heart disease and stroke, not blood sugar."
   },
   {
     id: 'ref-5',
@@ -325,8 +325,8 @@ const citations = [
     pmid: '37818728',
     url: 'https://pubmed.ncbi.nlm.nih.gov/37818728/',
     covers: ['Cinnamon'],
-    finding: "Across 24 RCTs, cinnamon supplementation produced a statistically significant reduction in fasting blood glucose and improved HOMA-IR in patients with type 2 diabetes.",
-    actionable: "Add 1–2 tsp Ceylon cinnamon daily to oatmeal, coffee, or tea; Ceylon (Cinnamomum zeylanicum) is preferred over Cassia due to lower coumarin content."
+    finding: "Across 24 randomized trials in people with type 2 diabetes, cinnamon supplements lowered fasting glucose, HbA1c and insulin resistance on average. The trials did not cover prediabetes.",
+    actionable: "Use cinnamon as a sugar-free flavoring, not as a treatment; Ceylon (Cinnamomum zeylanicum) is preferred over Cassia due to lower coumarin content."
   },
   {
     id: 'ref-6',
@@ -340,7 +340,7 @@ const citations = [
     url: 'https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2021.668622/full',
     covers: ['Nuts & Seeds'],
     finding: "In a 90-day randomized trial in adolescents and young adults at risk of prediabetes, daily almond consumption (56g) significantly reduced HbA1c, LDL-cholesterol, and total cholesterol compared to an iso-caloric control snack; stimulated insulin also decreased more in the almond group.",
-    actionable: "Consume 1 oz (≈23 almonds) daily as a snack or with meals; unsalted raw or dry-roasted preferred for maximum benefit."
+    actionable: "Consume 1 oz (≈23 almonds) daily as a snack or with meals; unsalted raw or dry-roasted. The trial used about twice this amount."
   },
   {
     id: 'ref-7',
@@ -354,7 +354,7 @@ const citations = [
     url: 'https://pubmed.ncbi.nlm.nih.gov/35700149/',
     covers: ['Avocado'],
     finding: "Replacing carbohydrate energy with avocado energy for 12 weeks was associated with a healthier dietary pattern and trends toward improved glucose control and reduced cardiometabolic risk markers in adults with insulin resistance, though the primary insulin-sensitivity outcome did not reach statistical significance.",
-    actionable: "Include ½–1 avocado daily in salads, as a spread, or with eggs; the monounsaturated fat and fiber work synergistically to slow glucose absorption."
+    actionable: "Include ½–1 avocado daily in salads, as a spread, or with eggs; it works best as a swap for refined carbs, not an extra."
   },
   {
     id: 'ref-8',
@@ -368,7 +368,7 @@ const citations = [
     url: 'https://pubmed.ncbi.nlm.nih.gov/28292654/',
     covers: ['Vinegar'],
     finding: "This systematic review and meta-analysis found that vinegar consumption significantly attenuates postprandial glucose and insulin responses in both healthy and metabolically unhealthy adults when consumed with a meal.",
-    actionable: "Consume 1–2 tbsp apple cider vinegar diluted in water before meals, or use in salad dressings; do not consume undiluted due to acidity."
+    actionable: "Try vinegar in salad dressing with a meal. Never drink it undiluted, because the acid can harm teeth and throat."
   },
   {
     id: 'ref-9',
@@ -395,7 +395,7 @@ const citations = [
     pmid: '30501031',
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6316314/',
     covers: ['Greek Yogurt'],
-    finding: "Four weeks of daily yogurt consumption improved postprandial glucose and insulin responses in young nondiabetic adults, with the effect concentrated in participants carrying a higher genetic risk score for type 2 diabetes.",
+    finding: "In 32 young adults without diabetes, after-meal insulin responses improved after four weeks of daily yogurt in those at higher genetic risk. There was no comparison group, so this is early evidence only.",
     actionable: "Choose plain, full-fat Greek yogurt (6–8 oz daily); avoid flavored varieties with added sugars — add your own berries to control the glycemic load."
   }
 ];
@@ -493,7 +493,7 @@ const faqs = [
   {
     id: 1,
     question: "Can I eat fruit if I have prediabetes?",
-    answer: "Yes, but choose low-GI fruits (berries), pair with protein/fat, and limit portions. Berries are ideal because their high fiber content lowers glycemic load."
+    answer: "Yes, but choose low-GI fruits (berries), pair with protein/fat, and limit portions. Berries are a good choice because they are high in fiber for their sugar content."
   },
   {
     id: 2,
@@ -503,12 +503,12 @@ const faqs = [
   {
     id: 3,
     question: "How long until I see A1C improvements?",
-    answer: "8-12 weeks for measurable change. Many people notice early wins within 2-3 weeks: more stable energy, reduced bloating, better sleep."
+    answer: "A1C reflects your average blood sugar over about 3 months, so that is the usual time to retest. Results vary from person to person."
   },
   {
     id: 4,
     question: "Can I use supplements instead of these foods?",
-    answer: "No. Whole foods synergize—the combination of fiber, polyphenols, and micronutrients works better together. Supplements support, not replace, whole foods."
+    answer: "No. Whole foods give you fiber, protein and nutrients that supplements don't replace, and the evidence for diet is stronger than for any supplement."
   },
   {
     id: 5,
@@ -519,12 +519,12 @@ const faqs = [
 
 const internalLinks = {
   pillar: {
-    text: "Natural Blood Sugar Control Pillar",
-    url: '/pillars/natural-blood-sugar-control'
+    text: "Natural Blood Sugar Guide",
+    url: '/natural-blood-sugar'
   },
   deepDive: {
-    text: "How Insulin Resistance Develops & How to Fix It",
-    url: '/blog/prediabetes-insulin-resistance-explained'
+    text: "How Insulin Resistance Develops & How to Manage It",
+    url: '/insulin-resistance-management'
   }
 };
 
@@ -560,7 +560,7 @@ const BestFoodsBloodSugar = () => {
       }}
       category="diet"
       referencesCount={citations.length}
-      title="Best Foods for Blood Sugar Control: The Science-Backed Prediabetes Diet Plan"
+      title="12 Best Foods for Blood Sugar Control (With a 3-Day Meal Plan)"
       readTime="12 min read"
       backLinkTo="/blog"
     >
@@ -597,10 +597,10 @@ const BestFoodsBloodSugar = () => {
           <section className="mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Food Choices Matter</h2>
             <p className="text-lg text-gray-700 mb-4">
-              Most people don't realize which foods are sabotaging their blood sugar. When you eat high-GI foods, your blood sugar spikes fast, then crashes. Over time, this exhausts your GLUT4 glucose transporters—your cells' "glucose doors."
+              It isn't always obvious which foods affect your blood sugar most. High-glycemic foods, such as sugary drinks and white bread, raise blood sugar quickly. If your body already struggles to use insulin, those rises are larger and last longer.
             </p>
             <p className="text-lg text-gray-700 mb-6">
-              But here's the good news: specific foods can reactivate these doors and restore your insulin sensitivity. This isn't about deprivation—it's about choosing foods that work WITH your biology instead of against it.
+              The good news: small, steady swaps help. This isn't about deprivation. It's about choosing foods that raise blood sugar more slowly and keep you full.
             </p>
             <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mb-6">
               <p className="text-blue-900 font-semibold">
@@ -620,10 +620,10 @@ const BestFoodsBloodSugar = () => {
                   The Glucose Entry Point (GLUT4 + Insulin Sensitivity)
                 </h3>
                 <p className="text-gray-700 mb-4">Think of GLUT4 as a glucose "door" on your cells. When insulin sensitivity is high, these doors open easily and pull sugar inside for energy. Best foods help keep these doors responsive.</p>
-                <p className="text-gray-700 mb-4">Your cells have a fuel sensor called AMPK. When you eat soluble fiber, resistant starch, and polyphenols, AMPK activation increases—like tuning an engine for efficiency.</p>
+                <p className="text-gray-700 mb-4">Your cells have a fuel sensor called AMPK. Exercise is a well-known way to switch it on. Some food compounds do so in laboratory studies, but it is not clear how much this matters in everyday meals.</p>
                 <div className="bg-white border-l-4 border-emerald-600 p-4 mt-4 rounded-r-lg">
                   <p className="text-emerald-900 font-semibold">Key Insight:</p>
-                  <p className="text-emerald-800">Normal postprandial glucose (after-meal) spike: 140-200 mg/dL. With optimized foods: 100-130 mg/dL. That 30-40% reduction compounds over time.</p>
+                  <p className="text-emerald-800">Two hours after a glucose test drink, under 140 mg/dL is normal, 140–199 mg/dL points to prediabetes, and 200 mg/dL or more points to diabetes. Slower-digesting foods help keep after-meal rises smaller.</p>
                 </div>
               </div>
               <div className="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-lg">
@@ -634,7 +634,7 @@ const BestFoodsBloodSugar = () => {
                 <p className="text-gray-700 mb-4"><strong>Soluble fiber</strong> works like a traffic controller for glucose—it slows how fast sugar enters your bloodstream, preventing blood sugar spikes.</p>
                 <p className="text-gray-700 mb-4"><strong>Resistant starch</strong> is like a delayed-release glucose packet. Your body processes it slowly, giving your pancreas time to manage insulin smoothly.</p>
                 <div className="bg-white border-l-4 border-purple-600 p-4 mt-4 rounded-r-lg">
-                  <p className="text-gray-800"><strong>The Result:</strong> Dietary fiber reduces postprandial glucose spikes significantly — each 10 g/day increment is associated with a 27% lower type 2 diabetes risk across prospective studies. <span className="text-xs text-gray-500">[Ref 2]</span></p>
+                  <p className="text-gray-800"><strong>The Result:</strong> Across 17 long-term studies, people who ate the most fiber had a 19% lower risk of type 2 diabetes than those who ate the least. This shows a link, not proof of cause. <span className="text-xs text-gray-500">[Ref 2]</span></p>
                 </div>
               </div>
               <div className="bg-indigo-50 border-l-4 border-indigo-600 p-6 rounded-r-lg">
@@ -642,8 +642,8 @@ const BestFoodsBloodSugar = () => {
                   <Sparkles className="w-6 h-6 text-indigo-600" />
                   The Polyphenol Effect (Antioxidants + Insulin)
                 </h3>
-                <p className="text-gray-700 mb-4">Polyphenols (in berries, greens, legumes) are plant compounds that boost insulin sensitivity. They help your cells respond better to insulin—like tuning an engine.</p>
-                <p className="text-gray-700">Specific compounds: anthocyanins (berries), catechins (green tea), quercetin (onions). Together, they restore GLUT4 responsiveness.</p>
+                <p className="text-gray-700 mb-4">Polyphenols (in berries, greens, legumes) are plant compounds that may help cells respond to insulin. The evidence is promising but comes mostly from small or short studies.</p>
+                <p className="text-gray-700">Specific compounds: anthocyanins (berries), catechins (green tea), quercetin (onions). You get them simply by eating a variety of plants.</p>
               </div>
             </div>
           </section>
@@ -713,7 +713,7 @@ const BestFoodsBloodSugar = () => {
           </section>
 
           {/* ── CTA #1 — MID-ARTICLE (50% Mark) — Email Capture ── */}
-          <section className="bg-gradient-to-r from-emerald-500 to-teal-500 text-white p-8 rounded-2xl mb-12 shadow-lg">
+          <section className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white p-8 rounded-2xl mb-12 shadow-lg">
             <p className="text-xs font-bold uppercase tracking-widest text-emerald-100 mb-2">
               Free Download — No Credit Card Needed
             </p>
@@ -721,16 +721,15 @@ const BestFoodsBloodSugar = () => {
             <p className="text-lg mb-6">
               These 12 foods work best as part of a complete plan. The{' '}
               <strong>"7-Day Blood Sugar Reset Guide"</strong> combines them into meal
-              combinations designed to help lower post-meal glucose spikes — written specifically
+              combinations built around protein, fiber and healthy fats — written specifically
               for adults 40+ with prediabetes.
             </p>
             <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg mb-6">
               <p className="font-semibold mb-3">Inside, you'll find:</p>
               <ul className="space-y-2">
-                <li>✅ 21 ready-to-make recipes using these 12 foods</li>
-                <li>✅ Shopping list with portion sizes</li>
-                <li>✅ Supplement timing guide for maximum AMPK activation</li>
-                <li>✅ Bonus: Spice pairings that boost insulin sensitivity</li>
+                <li>✅ Day-by-day meal ideas using many of these foods</li>
+                <li>✅ Lists of foods to choose and limit</li>
+                <li>✅ Simple daily tracking sheet</li>
               </ul>
             </div>
             <button
@@ -745,7 +744,7 @@ const BestFoodsBloodSugar = () => {
           {/* 3-DAY MEAL PLAN */}
           <section className="mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-2">3-Day Sample Meal Plan</h2>
-            <p className="text-gray-600 mb-6">See how to combine these 12 foods into real meals. Each day targets a total glycemic load (GL) of ≤ 30 — the evidence-based sweet spot for prediabetics.</p>
+            <p className="text-gray-600 mb-6">See how to combine these 12 foods into real meals. Each day targets a total glycemic load (GL) of ≤ 30 — a low overall load.</p>
 
             {/* Day selector tabs */}
             <div className="flex gap-2 mb-6 overflow-x-auto pb-1">
@@ -864,7 +863,7 @@ const BestFoodsBloodSugar = () => {
           {/* FINAL CTA & INTERNAL LINKS */}
           <section className="mb-12 bg-emerald-50 border-l-4 border-emerald-600 p-8 rounded-r-lg">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">✅ You Now Know the 12 Best Foods for Blood Sugar Control</h2>
-            <p className="text-lg text-gray-700 mb-4">The science is clear: food choices matter profoundly. Every meal is an opportunity to support GLUT4 transporter activity, feed beneficial gut bacteria, and support a healthier A1C.</p>
+            <p className="text-lg text-gray-700 mb-4">Food choices matter. Meals built on fiber, protein and vegetables are a practical way to support steadier blood sugar and a healthier A1C.</p>
             <p className="text-lg text-gray-700 mb-6">But knowing is not the same as doing. The step that changes everything? <strong>Commit to ONE food swap this week.</strong> Replace one refined carb meal with one legume-based meal. That's it.</p>
             <div className="mt-8 pt-8 border-t-2 border-emerald-200">
               <Link to={internalLinks.pillar.url} className="inline-block bg-emerald-600 text-white hover:bg-emerald-700 px-8 py-4 rounded-xl font-bold text-lg transition shadow-lg">Start Your Personal Blood Sugar Plan →</Link>
@@ -897,8 +896,8 @@ const BestFoodsBloodSugar = () => {
 export default BestFoodsBloodSugar;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Best Foods for Blood Sugar Control: The Science-Backed Prediabetes Diet Plan",
-  excerpt: "The foods that actually stabilize glucose, backed by 2024-2026 clinical research, plus a 3-day meal plan built around them.",
+  title: "12 Best Foods for Blood Sugar Control (With a 3-Day Meal Plan)",
+  excerpt: "Twelve foods that raise blood sugar slowly, what the research does and does not show for each, and a 3-day meal plan built around them.",
   readTime: "12 min read",
   image: "/images/blog/best-foods-blood-sugar-cover.webp",
   path: "/blog/best-foods-blood-sugar",

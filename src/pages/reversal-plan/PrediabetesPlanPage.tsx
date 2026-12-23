@@ -139,7 +139,7 @@ export default function PrediabetesPlanPage() {
         schema={schema}
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         {/* HERO SECTION WITH IMAGE */}
         <section className="bg-gradient-to-br from-emerald-50 to-teal-50 py-20">
           <div className="container mx-auto px-4 max-w-7xl">
@@ -395,7 +395,7 @@ export default function PrediabetesPlanPage() {
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

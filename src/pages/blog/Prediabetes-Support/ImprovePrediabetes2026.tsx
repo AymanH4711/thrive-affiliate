@@ -41,7 +41,7 @@ const heroImage = '/images/blog/reverse-prediabetes-2026-hero.webp';
 // ─── Types ───────────────────────────────────────────────────────────────────
 interface CitationProps {
   authors: string;
-  year: number;
+  year: number | string;
   title: string;
   journal: string;
   url: string;
@@ -109,11 +109,11 @@ const ImprovePrediabetes2026: React.FC = () => {
   const schemaMarkup = {
     '@context': 'https://schema.org',
     '@type': 'MedicalWebPage',
-    name: 'How to Improve Prediabetes in 2026: The Complete 5-Pillar Evidence-Based Protocol',
+    name: 'How to Improve Prediabetes in 2026: 5 Key Steps',
     description:
-      'The complete 2026 evidence-based protocol to improve prediabetes naturally — including diet, exercise, supplements, sleep, and stress management. Backed by 2024–2026 clinical research.',
+      'Five steps that can lower your risk of type 2 diabetes: food, exercise, sleep, stress, and what the research really says about supplements.',
     datePublished: '2026-04-07',
-    dateModified: '2026-04-07',
+    dateModified: '2026-12-23',
     author: {
       '@type': 'Organization',
       name: 'ThriveHealth Editorial Team',
@@ -137,14 +137,6 @@ const ImprovePrediabetes2026: React.FC = () => {
       code: { '@type': 'MedicalCode', codeValue: 'R73.03', codingSystem: 'ICD-10' },
     }
   };
-
-  useEffect(() => {
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.textContent = JSON.stringify(schemaMarkup);
-    document.head.appendChild(script);
-    return () => { document.head.removeChild(script); };
-  }, []);
 
   // ── Lead Magnet Handler ────────────────────────────────────────────────────
   const handleLeadMagnet = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -223,7 +215,7 @@ const ImprovePrediabetes2026: React.FC = () => {
       url: 'https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2025.1560676/full',
     },
     {
-      authors: 'Liu et al.',
+      authors: 'Liu D, Zhao H, Zhang Y, Hu J, Xu H.',
       year: 2025,
       title: 'Efficacy and safety of berberine on the components of metabolic syndrome: a systematic review and meta-analysis of randomized placebo-controlled trials',
       journal: 'Frontiers in Pharmacology',
@@ -245,30 +237,46 @@ const ImprovePrediabetes2026: React.FC = () => {
       doi: '10.2337/dc26-S003',
       url: 'https://diabetesjournals.org/care/article/49/Supplement_1/S50/163924/',
     },
+    {
+      authors: 'National Center for Complementary and Integrative Health (NCCIH)',
+      year: 'n.d.',
+      title: 'Diabetes and Dietary Supplements: What You Need To Know',
+      journal: 'National Institutes of Health',
+      url: 'https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements-what-you-need-to-know',
+    },
+    {
+      authors: 'Tabák AG, Herder C, Rathmann W, Brunner EJ, Kivimäki M.',
+      year: 2012,
+      title: 'Prediabetes: a high-risk state for diabetes development',
+      journal: 'The Lancet',
+      pmid: '22683128',
+      doi: '10.1016/S0140-6736(12)60283-9',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/22683128/',
+    },
   ];
 
   // ── Supplement Comparison Data ─────────────────────────────────────────────
   const comparisonData = [
     {
-      name: 'Berberine HCl (500 mg × 3/day)',
-      mechanism: 'Activates AMPK — same cellular pathway as Metformin; suppresses hepatic gluconeogenesis',
-      evidenceStrength: '⭐⭐⭐⭐⭐ Strongest — multiple systematic reviews & RCTs',
-      typicalReduction: 'Fasting glucose ↓ 15–25 mg/dL; HbA1c ↓ 0.8–1.2%',
-      notes: 'Most potent; may interact with medications. Always consult doctor first.',
+      name: 'Berberine',
+      mechanism: 'Appears to lower the glucose the liver releases, partly through an enzyme called AMPK',
+      evidenceStrength: 'Moderate. Many trials, but often small, short or low quality',
+      typicalReduction: 'About 9 mg/dL lower fasting glucose than placebo in people with metabolic syndrome [5]',
+      notes: 'Can interact with medicines. Not for use in pregnancy, while breastfeeding, or for infants [8].',
     },
     {
-      name: 'Ceylon Cinnamon (500–1,500 mg/day)',
-      mechanism: 'Slows carbohydrate digestion; mimics insulin via GLUT4 upregulation',
-      evidenceStrength: '⭐⭐⭐⭐ Moderate-strong — 2025 meta-analysis of 12 RCTs',
-      typicalReduction: 'Post-meal spikes ↓ 20–30 mg/dL; HbA1c improvement in T2D',
-      notes: 'Use Ceylon (Cinnamomum zeylanicum) only — not Cassia. Safer for daily use.',
+      name: 'Cinnamon',
+      mechanism: 'Not fully understood',
+      evidenceStrength: 'Limited. Studies differ widely in dose, length and participants [8]',
+      typicalReduction: 'Lower fasting glucose in some reviews; size of effect uncertain [8]',
+      notes: 'Cassia cinnamon contains coumarin, which may harm the liver in some people; Ceylon contains far less.',
     },
     {
-      name: 'Chromium Picolinate (200–1,000 mcg/day)',
-      mechanism: 'Improves insulin receptor sensitivity; enhances carbohydrate metabolism',
-      evidenceStrength: '⭐⭐⭐ Moderate — meta-analysis of 42 RCTs showing HbA1c reduction',
-      typicalReduction: 'Modest HbA1c improvement (–0.48%); best as add-on, not standalone',
-      notes: 'USP-verified forms preferred. Most effective combined with berberine.',
+      name: 'Chromium',
+      mechanism: 'A trace mineral the body needs to use glucose well',
+      evidenceStrength: 'Limited. A 2022 review covered 16 studies in type 2 diabetes [8]',
+      typicalReduction: 'May modestly help HbA1c in type 2 diabetes [8]',
+      notes: 'Rare reports of kidney and liver damage after large doses [8].',
     },
   ];
 
@@ -277,47 +285,47 @@ const ImprovePrediabetes2026: React.FC = () => {
     {
       question: 'Can prediabetes be improved permanently?',
       answer:
-        'Yes. With sustained lifestyle changes, many people return blood sugar to the normal range permanently. The landmark Diabetes Prevention Program showed a 58% reduction in progression to type 2 diabetes with intensive lifestyle intervention. However, consistency is essential — without ongoing healthy habits, prediabetes can return. The good news: most people who achieve improvement and maintain their lifestyle stay in the normal range long-term.',
+        'Many people bring their blood sugar back to the normal range, but nobody can promise it will stay there. In the Diabetes Prevention Program, a lifestyle program lowered the chance of developing type 2 diabetes by 58% over about 3 years. Prediabetes can return, so keep up the habits and have your blood sugar checked every year.',
     },
     {
       question: 'How long does it take to improve prediabetes?',
       answer:
-        'Most people see significant improvements within 3–6 months. Fasting glucose often drops 5–15 mg/dL within 2–4 weeks of consistent dietary changes. Significant improvement — returning HbA1c below 5.7% — typically takes 3–6 months of dedicated lifestyle and supplement support. The 2025 DPP Outcomes Study confirms that improvements can be sustained for 21+ years with continued healthy habits.',
+        'It varies. Fasting glucose can change within weeks, but HbA1c reflects about 3 months of blood sugar, so a 3-month retest is the usual first checkpoint. Some people reach the normal range and others do not, and lowering your risk is still worthwhile either way.',
     },
     {
       question: 'Do I need medication (Metformin) if I have prediabetes?',
       answer:
-        'Not necessarily. The Diabetes Prevention Program showed lifestyle intervention (58% reduction) outperforms Metformin alone (31% reduction) for preventing type 2 diabetes. However, your doctor may prescribe Metformin if you have very high-risk factors, such as HbA1c close to 6.4%, BMI over 35, or history of gestational diabetes. Always discuss the decision with your healthcare provider.',
+        'Not always. In the Diabetes Prevention Program, the lifestyle program lowered risk by 58% and metformin by 31%. Doctors may still suggest metformin for people at higher risk, such as those with a BMI of 35 or more, higher glucose levels, or past gestational diabetes. Decide this with your healthcare provider.',
     },
     {
-      question: 'What is the best supplement to improve prediabetes?',
+      question: 'Is there a best supplement for prediabetes?',
       answer:
-        'Berberine has the strongest individual clinical evidence — a 2025 systematic review of multiple RCTs confirmed it reduces fasting glucose and HOMA-IR scores comparably to Metformin. Ceylon cinnamon and chromium picolinate also have supporting evidence individually and may complement berberine, though we do not currently have a verified combined-formula product to recommend.',
+        'No supplement is proven to prevent type 2 diabetes. Berberine has been studied the most: a 2025 review found it lowered fasting glucose modestly compared with placebo in people with metabolic syndrome. Evidence for cinnamon and chromium is weaker. Talk to your doctor or pharmacist before starting any of them.',
     },
     {
       question: 'Is berberine safe to take with Metformin?',
       answer:
-        'Only under direct medical supervision. Both berberine and Metformin lower blood sugar through overlapping AMPK pathways — combining them can cause hypoglycemia (dangerously low blood sugar). If you are on Metformin and want to add berberine, your doctor may need to reduce your Metformin dose. Never combine them without professional guidance.',
+        'Only if your doctor agrees. Both can lower blood sugar and upset the stomach, and berberine can interact with medicines. The risk of low blood sugar is higher if you also take insulin or a sulfonylurea. Do not change your metformin dose on your own.',
     },
     {
       question: 'How much exercise do I actually need to improve prediabetes?',
       answer:
-        'The ADA 2026 Standards of Care recommends at least 150 minutes of moderate aerobic exercise per week (e.g., brisk walking) combined with 2–3 resistance training sessions. A 2025 network meta-analysis of 5,683 participants found that HIIT was most effective for reducing HbA1c, while combined aerobic + resistance training produced the best overall metabolic improvements. Even 10-minute post-meal walks reduce postprandial glucose spikes by 20–30%.',
+        'The ADA 2026 Standards of Care recommends at least 150 minutes of moderate aerobic exercise per week (e.g., brisk walking) combined with 2–3 resistance training sessions. A 2025 analysis of trials in people with prediabetes found aerobic exercise lowered HbA1c the most, while combining it with resistance training lowered fasting glucose the most. Short walks after meals also help limit the rise in blood sugar.',
     },
     {
       question: 'Does poor sleep actually make prediabetes worse?',
       answer:
-        'Yes — significantly. A 2025 review published in Endocrines confirmed that sleeping fewer than 6 hours per night is significantly associated with increased insulin resistance, prediabetes, and type 2 diabetes risk. Sleep deprivation elevates cortisol (a stress hormone that raises blood sugar), reduces insulin sensitivity, and triggers cravings for high-carbohydrate foods — a triple hit on blood sugar control.',
+        'It can. A 2025 review in Endocrines describes links between short sleep and insulin resistance. Poor sleep can also raise hunger, which makes food choices harder. If you snore heavily or wake up tired, ask your doctor about sleep apnea.',
     },
     {
-      question: 'What foods should I eat to improve prediabetes fastest?',
+      question: 'What foods should I eat if I have prediabetes?',
       answer:
-        'Prioritize: leafy greens (spinach, kale — rich in magnesium that activates AMPK), legumes (lentils, chickpeas — soluble fiber slows glucose absorption by 25–30%), berries (anthocyanins improve GLUT4 sensitivity), fatty fish (omega-3s reduce inflammation and improve insulin receptor function), and Ceylon cinnamon. Minimize: white bread, sugary drinks, processed snacks, and refined carbohydrates that cause rapid glucose spikes.',
+        'Build meals around non-starchy vegetables, legumes, whole grains, fish or other lean protein, nuts and olive oil, with whole fruit instead of juice. Cut back on sugary drinks, white bread, processed snacks and other refined carbohydrates that raise blood sugar quickly.',
     },
     {
       question: 'How do I track my progress at home?',
       answer:
-        'The most reliable home method is a fasting glucose glucometer — test first thing in the morning before eating. Take a baseline reading for 1–2 weeks before starting any intervention, then retest at 4 weeks and 8 weeks. A drop of 10–20 mg/dL in fasting glucose is a meaningful signal. For the bigger picture, ask your doctor for a repeat HbA1c at the 3-month mark — a reduction of 0.3% or more confirms your approach is working.',
+        'Ask your doctor whether home testing is useful for you, because many people with prediabetes do not need it. If you do test, check first thing in the morning before eating and look at the trend rather than one reading. A repeat HbA1c after about 3 months gives a clearer picture.',
     },
   ];
 
@@ -325,15 +333,15 @@ const ImprovePrediabetes2026: React.FC = () => {
   return (
     <>
       <SEO
-        title="How to Improve Prediabetes in 2026: The Complete 5-Pillar Evidence-Based Protocol"
-        description="The complete 2026 evidence-based protocol to improve prediabetes naturally. 5 pillars: diet, exercise, supplements, sleep, and stress. Backed by 2024–2026 clinical research."
+        title="How to Improve Prediabetes in 2026: 5 Key Steps"
+        description="Five steps that can lower your risk of type 2 diabetes: food, exercise, sleep, stress, and what the research really says about supplements."
         keywords="how to improve prediabetes, prediabetes improvement 2026, lower blood sugar naturally, berberine prediabetes, lifestyle intervention diabetes prevention"
         image={heroImage}
         url="/blog/improve-prediabetes-2026"
         schema={schemaMarkup}
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         {/* Back to Blog */}
         <div className="bg-gray-50 border-b">
           <div className="max-w-4xl mx-auto px-6 py-4">
@@ -352,20 +360,20 @@ const ImprovePrediabetes2026: React.FC = () => {
             </span>
             <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
               How to Improve Prediabetes in 2026:
-              <span className="text-emerald-600"> The Complete 5-Pillar Evidence-Based Protocol</span>
+              <span className="text-emerald-600"> 5 Key Steps</span>
             </h1>
             <div className="flex items-center gap-4 text-sm text-gray-600 mb-6">
               <span>ThriveHealth Team</span>
               <span>•</span>
               <span>15 min read</span>
               <span>•</span>
-              <span>Last updated: April 7, 2026</span>
+              <span>Last updated: December 23, 2026</span>
             </div>
             <div className="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-r-lg">
               <div className="flex gap-4">
                 <AlertCircle className="w-6 h-6 text-amber-600 flex-shrink-0" />
                 <div>
-                  <h3 className="font-bold text-amber-900 mb-2">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-amber-900 mb-2">⚠️ Medical Disclaimer</h2>
                   <p className="text-sm text-amber-800">
                     This article is for educational purposes only and is not intended to diagnose, treat, cure, or prevent any disease.
                     <strong> Do not stop or change any medications without consulting your healthcare provider.</strong>{' '}
@@ -380,13 +388,13 @@ const ImprovePrediabetes2026: React.FC = () => {
           <figure className="mb-12">
             <img
               src={heroImage}
-              alt="5-pillar protocol for improving prediabetes naturally: whole foods, exercise, supplements, sleep, and stress management"
+              alt="Five steps for improving prediabetes: whole foods, exercise, supplements, sleep, and stress management"
               className="w-full rounded-xl shadow-lg"
               width={800}
               height={480}
             />
             <figcaption className="text-center text-sm text-gray-600 mt-4">
-              The 2026 evidence-based 5-pillar protocol: nutrition, movement, targeted supplements, sleep, and stress reduction.
+              The five steps: food, movement, optional supplements, sleep, and stress reduction.
             </figcaption>
           </figure>
 
@@ -397,11 +405,11 @@ const ImprovePrediabetes2026: React.FC = () => {
               <h2 className="text-xl font-bold text-gray-900">⚡ TL;DR — Key Takeaways</h2>
             </div>
             <ul className="space-y-2 text-gray-700 font-sans text-sm">
-              <li>✅ <strong>Prediabetes can often be improved.</strong> The DPP study showed 58% reduction in diabetes progression with lifestyle changes — better than Metformin alone (31%).</li>
-              <li>✅ <strong>5 pillars work together:</strong> Low-glycemic diet + 150 min/week exercise + targeted supplements + 7–8 hrs sleep + stress reduction.</li>
-              <li>✅ <strong>Results timeline:</strong> Fasting glucose improves in 2–4 weeks; significant HbA1c improvement in 3–6 months.</li>
-              <li>✅ <strong>Best supplement:</strong> Berberine has the strongest individual evidence for blood sugar support.</li>
-              <li>✅ <strong>Backed by 2024–2026 RCTs</strong> including the 2025 DPP Outcomes Study and ADA 2026 Standards of Care.</li>
+              <li>✅ <strong>Prediabetes can often be improved.</strong> In the DPP trial, a lifestyle program lowered the chance of type 2 diabetes by 58% over about 3 years, compared with 31% for metformin.</li>
+              <li>✅ <strong>5 pillars work together:</strong> Balanced low-glycemic meals, 150 minutes of exercise a week, good sleep and less stress. Supplements are optional.</li>
+              <li>✅ <strong>Results timeline:</strong> Results vary. Recheck HbA1c with your doctor after about 3 months.</li>
+              <li>✅ <strong>Supplements:</strong> Berberine is the best studied, but none is proven to prevent diabetes, and it can interact with medicines.</li>
+              <li>✅ <strong>Main sources:</strong> the Diabetes Prevention Program, recent reviews and the ADA 2026 Standards of Care.</li>
             </ul>
           </div>
 
@@ -411,8 +419,8 @@ const ImprovePrediabetes2026: React.FC = () => {
             <ul className="space-y-2 text-sm text-blue-800">
               <li><a href="#what-is-prediabetes" className="hover:underline">↓ What Is Prediabetes & Why Act Now?</a></li>
               <li><a href="#pillar-1" className="hover:underline">↓ Pillar 1: Low-Glycemic Mediterranean Diet</a></li>
-              <li><a href="#pillar-2" className="hover:underline">↓ Pillar 2: Structured Exercise Protocol</a></li>
-              <li><a href="#pillar-3" className="hover:underline">↓ Pillar 3: Targeted Supplements</a></li>
+              <li><a href="#pillar-2" className="hover:underline">↓ Pillar 2: Regular Exercise</a></li>
+              <li><a href="#pillar-3" className="hover:underline">↓ Pillar 3: Optional Supplements</a></li>
               <li><a href="#pillar-4" className="hover:underline">↓ Pillar 4: Sleep Optimization</a></li>
               <li><a href="#pillar-5" className="hover:underline">↓ Pillar 5: Stress Reduction</a></li>
               <li><a href="#comparison-table" className="hover:underline">↓ Supplement Comparison Table</a></li>
@@ -427,18 +435,18 @@ const ImprovePrediabetes2026: React.FC = () => {
             <div className="bg-emerald-50 border-l-4 border-emerald-500 p-6 rounded-r-lg mb-6">
               <p className="text-emerald-900 font-semibold mb-2">🔍 The clinical definition:</p>
               <p className="text-emerald-800">
-                Prediabetes is diagnosed when your fasting blood glucose is <strong>100–125 mg/dL</strong> or your HbA1c (3-month blood sugar average) is <strong>5.7–6.4%</strong>. Without intervention, 15–30% of people with prediabetes develop type 2 diabetes within 5 years. But here's the critical fact: you have a window right now to improve your trajectory entirely.
+                Prediabetes is diagnosed when your fasting blood glucose is <strong>100–125 mg/dL</strong> or your HbA1c (3-month blood sugar average) is <strong>5.7–6.4%</strong>. Each year, about 5–10% of people with prediabetes go on to develop type 2 diabetes, and a similar share return to normal blood sugar [9]. Healthy changes improve your odds.
               </p>
             </div>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              The landmark <strong>Diabetes Prevention Program (DPP)</strong>, with 21 years of follow-up data published in 2025, confirmed that intensive lifestyle intervention reduces diabetes progression by <strong>58%</strong> — and that these benefits can be sustained for decades when healthy habits are maintained.
+              The landmark <strong>Diabetes Prevention Program (DPP)</strong>, found that an intensive lifestyle program lowered the chance of developing type 2 diabetes by <strong>58%</strong> over about 3 years. After 21 years of follow-up, that group still had a <strong>24%</strong> lower risk [1].
             </p>
             <p className="text-gray-700 mb-6 leading-relaxed">
               Prediabetes occurs because of <strong>insulin resistance</strong> — your cells have become less responsive to insulin's signals. Think of it like a lock that's gotten stiff: insulin (the key) is there, but it can't open the door efficiently. The 5 pillars below all work by making that lock more responsive again, through different but complementary mechanisms.
             </p>
             <div className="bg-blue-50 border-l-4 border-blue-500 p-5 rounded-r-lg">
               <p className="text-sm text-blue-800">
-                <strong>Key terms simplified:</strong> <strong>AMPK</strong> = your cell's fuel sensor (activated by berberine and exercise). <strong>GLUT4</strong> = a protein that transports glucose into muscle cells (activated by exercise and cinnamon). <strong>HOMA-IR</strong> = a score measuring insulin resistance (lower = better). <strong>Postprandial glucose</strong> = your blood sugar after eating (healthy: under 140 mg/dL at 2 hours).
+                <strong>Key terms simplified:</strong> <strong>AMPK</strong> = your cell's fuel sensor (activated by exercise). <strong>GLUT4</strong> = a protein that moves glucose into muscle cells (activated by insulin and exercise). <strong>HOMA-IR</strong> = a score measuring insulin resistance (lower = better). <strong>Postprandial glucose</strong> = your blood sugar after eating (healthy: under 140 mg/dL at 2 hours).
               </p>
             </div>
           </section>
@@ -452,25 +460,25 @@ const ImprovePrediabetes2026: React.FC = () => {
 
             <div className="bg-gray-50 border-l-4 border-emerald-500 p-5 rounded-r-lg mb-6">
               <p className="text-gray-700 italic text-sm">
-                <strong>Evidence:</strong> A 2025 systematic review of lifestyle interventions in 23,684 adults with prediabetes confirmed that dietary modification is the single most effective intervention for improving prediabetes and preventing type 2 diabetes. [2]
+                <strong>Evidence:</strong> A 2025 review of 31 trials found that face-to-face lifestyle programs lowered the chance of type 2 diabetes by 46% compared with usual care. [2] These programs combined food and activity changes.
               </p>
             </div>
 
             <p className="text-gray-700 mb-6 leading-relaxed">
-              The goal isn't deprivation — it's choosing foods that work <em>with</em> your blood sugar chemistry instead of against it. The Mediterranean-style low-glycemic approach does this better than any other eating pattern for prediabetes improvement.
+              The goal isn't deprivation — it's choosing foods that work <em>with</em> your blood sugar chemistry instead of against it. A Mediterranean-style eating pattern is one good option; the best plan is one you can keep up.
             </p>
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
               <div className="bg-green-50 border-2 border-green-300 rounded-xl p-5">
                 <h3 className="font-bold text-green-900 mb-3">✅ Eat More Of</h3>
                 <ul className="space-y-2 text-sm text-green-800">
-                  <li>🥬 <strong>Leafy greens</strong> — spinach, kale (magnesium activates AMPK)</li>
-                  <li>🫘 <strong>Legumes</strong> — lentils, chickpeas (soluble fiber slows glucose by 25–30%)</li>
-                  <li>🫐 <strong>Berries</strong> — blueberries, raspberries (anthocyanins improve GLUT4)</li>
-                  <li>🐟 <strong>Fatty fish</strong> — salmon, mackerel (omega-3s reduce insulin resistance)</li>
+                  <li>🥬 <strong>Leafy greens</strong> — spinach, kale (very few carbs, plus fiber and magnesium)</li>
+                  <li>🫘 <strong>Legumes</strong> — lentils, chickpeas (soluble fiber slows digestion)</li>
+                  <li>🫐 <strong>Berries</strong> — blueberries, raspberries (high in fiber for their sugar content)</li>
+                  <li>🐟 <strong>Fatty fish</strong> — salmon, mackerel (protein and healthy fat with no carbs)</li>
                   <li>🥑 <strong>Avocado & nuts</strong> — healthy fats slow gastric emptying</li>
                   <li>🌾 <strong>Whole grains</strong> — oats, quinoa (beta-glucan reduces glucose spikes)</li>
-                  <li>🫚 <strong>Olive oil</strong> — polyphenols improve insulin sensitivity</li>
+                  <li>🫚 <strong>Olive oil</strong> — a good swap for butter</li>
                 </ul>
               </div>
               <div className="bg-red-50 border-2 border-red-200 rounded-xl p-5">
@@ -489,7 +497,7 @@ const ImprovePrediabetes2026: React.FC = () => {
             <div className="bg-blue-50 border-l-4 border-blue-600 p-5 rounded-r-lg">
               <h4 className="font-bold text-blue-900 mb-2">🍽️ The Plate Method (Easy to Follow)</h4>
               <p className="text-sm text-blue-800">
-                Fill <strong>½ your plate</strong> with non-starchy vegetables → <strong>¼ plate</strong> with lean protein → <strong>¼ plate</strong> with whole grains or legumes. Add 1–2 tsp Ceylon cinnamon to meals daily. Drink water or unsweetened tea — never juice or soda.
+                Fill <strong>½ your plate</strong> with non-starchy vegetables → <strong>¼ plate</strong> with lean protein → <strong>¼ plate</strong> with whole grains or legumes. Choose water or unsweetened tea over juice and soda.
               </p>
             </div>
           </section>
@@ -498,31 +506,31 @@ const ImprovePrediabetes2026: React.FC = () => {
           <section id="pillar-2" className="mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
               <Activity className="w-8 h-8 text-emerald-600" />
-              Pillar 2: Structured Exercise Protocol
+              Pillar 2: Regular Exercise
             </h2>
 
             <div className="bg-gray-50 border-l-4 border-emerald-500 p-5 rounded-r-lg mb-6">
               <p className="text-gray-700 italic text-sm">
-                <strong>Evidence:</strong> A 2025 network meta-analysis of 5,683 prediabetic patients (74 RCTs) found HIIT most effective for HbA1c reduction (–0.44%), while combined aerobic + resistance training produced the best overall lipid and metabolic improvements. Even light activity meaningfully reduces glucose. [3, 4]
+                <strong>Evidence:</strong> Analyses of trials in people with prediabetes found that every type of exercise improved blood sugar more than no exercise. Combining moderate aerobic exercise with resistance training was among the best options. [3, 4]
               </p>
             </div>
 
             <p className="text-gray-700 mb-6 leading-relaxed">
-              Exercise works through a mechanism completely independent of insulin: it activates <strong>GLUT4 transporters</strong> in your muscles directly — your cells absorb glucose without needing insulin to "unlock" them. This is why even a 10-minute walk after meals can reduce postprandial glucose by 20–30%.
+              Exercise works through a mechanism completely independent of insulin: it activates <strong>GLUT4 transporters</strong> in your muscles directly — your cells absorb glucose without needing insulin to "unlock" them. This is one reason even a short walk after a meal can soften the rise in blood sugar.
             </p>
 
             <div className="space-y-4 mb-6">
               <div className="bg-blue-50 border-l-4 border-blue-600 p-5 rounded-r-lg">
                 <h3 className="font-bold text-blue-900 mb-2">🚶 Step 1: Post-Meal Walks (Start Immediately)</h3>
-                <p className="text-sm text-blue-800">10–15 minutes after every meal. This single habit produces the fastest blood sugar improvements. Aim for 3 walks daily — after breakfast, lunch, and dinner. No gym required.</p>
+                <p className="text-sm text-blue-800">10–15 minutes after every meal. It's a simple place to start and needs no gym. If three walks a day is too much, begin with one after your largest meal.</p>
               </div>
               <div className="bg-purple-50 border-l-4 border-purple-600 p-5 rounded-r-lg">
                 <h3 className="font-bold text-purple-900 mb-2">🏃 Step 2: 150 Minutes Moderate Aerobic Weekly</h3>
-                <p className="text-sm text-purple-800">Brisk walking, cycling, swimming, or dancing — anything that raises your heart rate to 50–70% of max. Spread across 5 days (30 min/day). The ADA 2026 Standards of Care confirm this as the minimum effective dose. [7]</p>
+                <p className="text-sm text-purple-800">Brisk walking, cycling, swimming, or dancing — anything that raises your heart rate to 50–70% of max. Spread across 5 days (30 min/day). The ADA 2026 Standards of Care recommend at least this much for people at high risk. [7]</p>
               </div>
               <div className="bg-rose-50 border-l-4 border-rose-600 p-5 rounded-r-lg">
                 <h3 className="font-bold text-rose-900 mb-2">💪 Step 3: 2–3 Resistance Training Sessions Weekly</h3>
-                <p className="text-sm text-rose-800">Squats, lunges, resistance bands, light weights. Muscle is your largest glucose disposal organ — building it creates a bigger "storage tank" for blood sugar. Combined aerobic + resistance is the most effective protocol for overall metabolic improvement.</p>
+                <p className="text-sm text-rose-800">Squats, lunges, resistance bands, light weights. Muscle is your largest glucose disposal organ — building it creates a bigger "storage tank" for blood sugar. Combining it with aerobic exercise works well for blood sugar. [3, 4]</p>
               </div>
             </div>
 
@@ -540,58 +548,58 @@ const ImprovePrediabetes2026: React.FC = () => {
           <section id="pillar-3" className="mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
               <Zap className="w-8 h-8 text-emerald-600" />
-              Pillar 3: Targeted Supplements
+              Pillar 3: Optional Supplements
             </h2>
 
             <div className="bg-gray-50 border-l-4 border-emerald-500 p-5 rounded-r-lg mb-6">
               <p className="text-gray-700 italic text-sm">
-                <strong>Evidence:</strong> A 2025 systematic review and meta-analysis confirmed berberine significantly reduces fasting plasma glucose and HOMA-IR in adults with metabolic syndrome, with a safety profile comparable to Metformin. [5] Supplements work best alongside lifestyle changes — not instead of them.
+                <strong>Evidence:</strong> A 2025 review of placebo-controlled trials found berberine lowered fasting glucose by about 9 mg/dL in people with metabolic syndrome, and called for better-quality trials. [5] No supplement replaces lifestyle changes or prescribed medicine, and none is proven to prevent type 2 diabetes. [8]
               </p>
             </div>
 
             <p className="text-gray-700 mb-6 leading-relaxed">
-              The right supplements target blood sugar through mechanisms that diet and exercise can't fully address on their own. Think of it as covering all three "doors" glucose needs to pass through: the AMPK activation door (berberine), the post-meal absorption door (Ceylon cinnamon), and the insulin receptor door (chromium).
+              Supplements are optional. Below is what the research says about three common ones, including the limits. Speak with your doctor or pharmacist before taking any of them.
             </p>
 
             <div className="space-y-4 mb-6">
               <div className="bg-emerald-50 border-l-4 border-emerald-600 p-6 rounded-r-lg">
-                <h3 className="text-xl font-bold text-emerald-900 mb-2">🌿 Berberine HCl (500 mg, 3× daily with meals)</h3>
+                <h3 className="text-xl font-bold text-emerald-900 mb-2">🌿 Berberine</h3>
                 <p className="text-sm text-emerald-800 mb-2">
-                  <strong>Mechanism:</strong> Activates AMPK — the same molecular pathway as Metformin — reducing hepatic glucose output and improving cellular glucose uptake. Also improves gut microbiota composition favorably.
+                  <strong>Mechanism:</strong> It appears to lower the amount of glucose the liver releases, partly through an enzyme called AMPK.
                 </p>
                 <p className="text-sm text-emerald-800">
-                  <strong>Evidence:</strong> Multiple RCTs show fasting glucose reductions of 15–25 mg/dL and HbA1c improvements of 0.8–1.2% — comparable to pharmaceutical interventions.
+                  <strong>Evidence:</strong> Trials show modest drops in fasting glucose and triglycerides. [5] Many were small and done in China, and some were of poor quality. [8]
                 </p>
                 <p className="text-xs text-emerald-700 mt-2 bg-emerald-100 px-3 py-1 rounded">
-                  ⚠️ May interact with medications. Always check with your doctor first.
+                  ⚠️ Can interact with medicines. Do not use in pregnancy or while breastfeeding, and never give it to infants. [8]
                 </p>
               </div>
 
               <div className="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-lg">
-                <h3 className="text-xl font-bold text-amber-900 mb-2">🌳 Ceylon Cinnamon (500–1,500 mg/day)</h3>
+                <h3 className="text-xl font-bold text-amber-900 mb-2">🌳 Cinnamon</h3>
                 <p className="text-sm text-amber-800 mb-2">
-                  <strong>Mechanism:</strong> Active compounds (cinnamaldehyde, cinnamtannins) slow carbohydrate digestion and upregulate GLUT4 transporters, reducing post-meal glucose spikes.
+                  <strong>Mechanism:</strong> Not fully understood. Lab studies suggest several possible effects.
                 </p>
                 <p className="text-sm text-amber-800">
-                  <strong>Evidence:</strong> 2025 meta-analysis of 12 RCTs confirmed meaningful HbA1c and fasting glucose improvement in T2D. Always use Ceylon (Cinnamomum zeylanicum) — not Cassia, which contains liver-stressing coumarin.
+                  <strong>Evidence:</strong> A 2019 review of 16 studies found lower fasting glucose in people with prediabetes and type 2 diabetes, but doses and study designs varied widely. Cassia cinnamon contains coumarin, which may harm the liver in some people. [8]
                 </p>
               </div>
 
               <div className="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-lg">
-                <h3 className="text-xl font-bold text-purple-900 mb-2">⚡ Chromium Picolinate (200–1,000 mcg/day)</h3>
+                <h3 className="text-xl font-bold text-purple-900 mb-2">⚡ Chromium</h3>
                 <p className="text-sm text-purple-800 mb-2">
-                  <strong>Mechanism:</strong> Essential cofactor for insulin receptors — improves how efficiently your cells respond to insulin signals and helps regulate carbohydrate metabolism.
+                  <strong>Mechanism:</strong> A trace mineral found in many foods. The body needs small amounts to use glucose well.
                 </p>
                 <p className="text-sm text-purple-800">
-                  <strong>Evidence:</strong> Meta-analysis of 42 RCTs found chromium produces a meaningful HbA1c reduction (–0.48%). Best used as an add-on to berberine, not a standalone solution.
+                  <strong>Evidence:</strong> A 2022 review of 16 studies suggested it may help HbA1c in people with type 2 diabetes. There are a few reports of kidney and liver damage after large doses. [8]
                 </p>
               </div>
             </div>
 
             <div className="bg-indigo-50 border-2 border-indigo-200 rounded-xl p-5">
-              <h4 className="font-bold text-indigo-900 mb-2">💡 Why Combining Supplements Is Sometimes Considered</h4>
+              <h4 className="font-bold text-indigo-900 mb-2">💡 Should You Combine Supplements?</h4>
               <p className="text-sm text-indigo-800">
-                Each supplement targets a different pathway. Berberine alone addresses AMPK. Cinnamon alone addresses post-meal spikes. Chromium alone addresses receptor sensitivity. Combining them individually may address more than one pathway at once, though we don't currently have a verified pre-combined product to point to — check with your doctor before combining supplements.
+                There is little good research on taking these together, and each one you add raises the chance of side effects or interactions. Check with your doctor or pharmacist first.
               </p>
             </div>
           </section>
@@ -605,7 +613,7 @@ const ImprovePrediabetes2026: React.FC = () => {
 
             <div className="bg-gray-50 border-l-4 border-emerald-500 p-5 rounded-r-lg mb-6">
               <p className="text-gray-700 italic text-sm">
-                <strong>Evidence:</strong> A 2025 review in <em>Endocrines</em> confirmed that sleeping under 6 hours per night is significantly associated with increased insulin resistance, prediabetes risk, and type 2 diabetes development. Even one night of partial sleep deprivation measurably increases insulin resistance the next morning. [6]
+                <strong>Evidence:</strong> A 2025 review in <em>Endocrines</em> describes how too little sleep is linked to insulin resistance and a higher risk of type 2 diabetes. [6]
               </p>
             </div>
 
@@ -615,7 +623,7 @@ const ImprovePrediabetes2026: React.FC = () => {
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
               <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-5">
-                <h3 className="font-bold text-indigo-900 mb-3">😴 Sleep Hygiene Protocol</h3>
+                <h3 className="font-bold text-indigo-900 mb-3">😴 Better Sleep Habits</h3>
                 <ul className="space-y-2 text-sm text-indigo-800">
                   <li>✓ <strong>Same bedtime every night</strong> — even weekends (reduces "social jetlag")</li>
                   <li>✓ <strong>No screens 1 hour before bed</strong> — blue light suppresses melatonin</li>
@@ -638,7 +646,7 @@ const ImprovePrediabetes2026: React.FC = () => {
 
             <div className="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg">
               <p className="text-sm text-amber-800">
-                <strong>Quick win:</strong> Going to bed 30 minutes earlier tonight is one of the fastest free interventions for blood sugar control. Consistent sleep timing alone has been shown to improve insulin sensitivity within 2–3 weeks.
+                <strong>Quick win:</strong> If you usually sleep less than 7 hours, try going to bed 30 minutes earlier and keep the same bedtime each night.
               </p>
             </div>
           </section>
@@ -652,15 +660,15 @@ const ImprovePrediabetes2026: React.FC = () => {
 
             <div className="bg-gray-50 border-l-4 border-emerald-500 p-5 rounded-r-lg mb-6">
               <p className="text-gray-700 italic text-sm">
-                <strong>Why it matters:</strong> Chronic stress keeps cortisol elevated around the clock. Cortisol signals your liver to release stored glucose — directly raising fasting blood sugar — and simultaneously blunts insulin sensitivity. Managing stress is a clinical blood sugar intervention, not a "nice to have."
+                <strong>Why it matters:</strong> Chronic stress keeps cortisol elevated around the clock. Cortisol signals your liver to release stored glucose — directly raising fasting blood sugar — and simultaneously blunts insulin sensitivity. Managing stress also makes healthy eating, sleep and exercise easier to keep up.
               </p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-4 mb-6">
               {[
-                { title: 'Deep Breathing (5 min)', desc: '4-7-8 technique: inhale 4s, hold 7s, exhale 8s. Activates parasympathetic nervous system, lowering cortisol within minutes.', color: 'emerald' },
-                { title: 'Daily 10-min Walk', desc: 'Walking in nature specifically reduces cortisol and activates GLUT4 simultaneously — a double benefit for blood sugar.', color: 'blue' },
-                { title: 'Mindfulness (10 min)', desc: 'A 2024 meta-analysis found mindfulness-based stress reduction meaningfully improves HbA1c in adults with metabolic conditions.', color: 'purple' },
+                { title: 'Deep Breathing (5 min)', desc: '4-7-8 technique: inhale 4s, hold 7s, exhale 8s. A simple way to relax anywhere.', color: 'emerald' },
+                { title: 'Daily 10-min Walk', desc: 'Helps you unwind and gets your muscles using glucose at the same time.', color: 'blue' },
+                { title: 'Mindfulness (10 min)', desc: 'Sit quietly and focus on your breathing. Many people find it helps with stress and sleep.', color: 'purple' },
               ].map((item, i) => (
                 <div key={i} className={`bg-${item.color}-50 border border-${item.color}-200 rounded-xl p-5`}>
                   <h3 className={`font-bold text-${item.color}-900 mb-2 text-sm`}>{item.title}</h3>
@@ -674,10 +682,10 @@ const ImprovePrediabetes2026: React.FC = () => {
           <section id="comparison-table" className="mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-6 flex items-center gap-3">
               <Microscope className="w-8 h-8 text-emerald-600" />
-              Supplement Comparison: 2024–2026 Evidence
+              Supplement Comparison: What the Evidence Shows
             </h2>
             <p className="text-gray-600 text-sm mb-4">
-              Ranked by clinical evidence strength. All include only GMP-certified, lab-verified options.
+              Listed from most to least studied. This is general information, not a dose recommendation.
             </p>
             {/* Desktop table */}
             <div className="hidden md:block overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
@@ -694,15 +702,10 @@ const ImprovePrediabetes2026: React.FC = () => {
                     <tr
                       key={idx}
                       className={`border-b border-gray-100 transition-colors ${
-                        idx === comparisonData.length - 1
-                          ? 'bg-emerald-50 ring-2 ring-inset ring-emerald-300'
-                          : idx % 2 === 0 ? 'bg-white hover:bg-gray-50' : 'bg-gray-50 hover:bg-gray-100'
+                        idx % 2 === 0 ? 'bg-white hover:bg-gray-50' : 'bg-gray-50 hover:bg-gray-100'
                       }`}
                     >
                       <td className="px-4 py-4 text-sm font-bold text-gray-900 min-w-[160px]">
-                        {idx === comparisonData.length - 1 && (
-                          <span className="inline-block text-xs bg-emerald-600 text-white font-bold px-2 py-0.5 rounded-full mb-1 mr-1">⭐ Best</span>
-                        )}
                         {item.name}
                       </td>
                       <td className="px-4 py-4 text-sm text-gray-700 min-w-[180px]">{item.mechanism}</td>
@@ -720,14 +723,9 @@ const ImprovePrediabetes2026: React.FC = () => {
                 <div
                   key={idx}
                   className={`rounded-xl border-2 p-5 ${
-                    idx === comparisonData.length - 1
-                      ? 'border-emerald-400 bg-emerald-50'
-                      : 'border-gray-200 bg-white'
+                    'border-gray-200 bg-white'
                   }`}
                 >
-                  {idx === comparisonData.length - 1 && (
-                    <span className="inline-block text-xs bg-emerald-600 text-white font-bold px-2 py-0.5 rounded-full mb-2">⭐ Best Multi-Pathway Option</span>
-                  )}
                   <h3 className="font-bold text-gray-900 text-base mb-3">{item.name}</h3>
                   <dl className="space-y-2 text-sm">
                     <div><dt className="font-semibold text-gray-600 text-xs uppercase tracking-wide">Mechanism</dt><dd className="text-gray-700">{item.mechanism}</dd></div>
@@ -752,7 +750,7 @@ const ImprovePrediabetes2026: React.FC = () => {
                     'Get tested — fasting glucose + HbA1c. This is your baseline.',
                     'Remove all sugary drinks. Replace with water, green tea, or sparkling water.',
                     'Start 10-min post-dinner walks — do this before anything else.',
-                    'Begin berberine (500mg × 3/day) with meals.',
+                    'Thinking about a supplement? Ask your doctor or pharmacist first.',
                     'Set a consistent bedtime — same time every night.',
                   ],
                 },
@@ -760,10 +758,10 @@ const ImprovePrediabetes2026: React.FC = () => {
                   weeks: 'Week 3–4: Build Momentum',
                   color: 'blue',
                   steps: [
-                    'Extend walks to 20–30 min after each main meal (3x daily).',
+                    'Extend your walks to 20–30 minutes on most days.',
                     'Add 2 resistance training sessions (bodyweight or bands — 20 min each).',
                     'Apply the Plate Method to every meal (½ veg, ¼ protein, ¼ whole grain).',
-                    'Track fasting glucose daily with a glucometer — aim for a downward trend.',
+                    'If your doctor suggests home testing, log your fasting glucose and watch the trend.',
                     'Add 5 min of deep breathing before bed.',
                   ],
                 },
@@ -773,8 +771,8 @@ const ImprovePrediabetes2026: React.FC = () => {
                   steps: [
                     'Reach 150 min/week total aerobic exercise target.',
                     'Add 3rd weekly resistance session if tolerated.',
-                    'Consider intermittent fasting (12–16 hr window) if energy levels permit.',
-                    'At week 8: repeat fasting glucose test and compare to baseline.',
+                    'Curious about intermittent fasting? Ask your doctor first, especially if you take diabetes medicine.',
+                    'At week 8: review what is working and what is hard to keep up.',
                     'Schedule HbA1c retest with your doctor at 3-month mark.',
                   ],
                 },
@@ -813,7 +811,7 @@ const ImprovePrediabetes2026: React.FC = () => {
               <input
                 type="text"
                 name="name"
-                placeholder="First name"
+                aria-label="First name" autoComplete="given-name" placeholder="First name"
                 required
                 disabled={isLoading}
                 className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
@@ -821,7 +819,7 @@ const ImprovePrediabetes2026: React.FC = () => {
               <input
                 type="email"
                 name="email"
-                placeholder="Your email address"
+                aria-label="Email address" autoComplete="email" placeholder="Your email address"
                 required
                 disabled={isLoading}
                 className="px-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-300"
@@ -860,12 +858,12 @@ const ImprovePrediabetes2026: React.FC = () => {
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-gray-900 mb-3">Scientific References</h2>
             <p className="text-gray-600 text-sm mb-6">
-              This article is based on 2024–2026 peer-reviewed clinical research. All studies are accessible via PubMed or the original journals.
+              Sources include clinical trials, research reviews and official health guidance. Each link opens the original source.
             </p>
             <div className="space-y-3">
               {citations.map((c, i) => (
                 <div key={i} className="flex gap-3 bg-gray-50 border-l-4 border-gray-300 hover:border-emerald-500 transition-colors p-4 rounded-r-lg group">
-                  <span className="text-xs font-bold text-gray-400 mt-0.5 flex-shrink-0 min-w-[2rem]">[{i + 1}]</span>
+                  <span className="text-xs font-bold text-gray-500 mt-0.5 flex-shrink-0 min-w-[2rem]">[{i + 1}]</span>
                   <p className="text-sm text-gray-700 leading-relaxed">
                     <span className="font-semibold text-gray-900">{c.authors} ({c.year}).</span>{' '}
                     <a
@@ -907,7 +905,7 @@ const ImprovePrediabetes2026: React.FC = () => {
             <section className="mb-16">
               <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-8">
                 <h2 className="text-3xl font-bold text-gray-900 mb-2">📚 Related Reading</h2>
-                <p className="text-gray-600 mb-6 text-sm">Based on topical authority in the prediabetes and blood sugar management niche:</p>
+                <p className="text-gray-600 mb-6 text-sm">More guides on prediabetes and blood sugar:</p>
                 <ul className="space-y-4">
                   {siloLinks.slice(0, 4).map((link) => (
                     <li key={link.toArticleId} className="bg-white rounded-lg p-5 border-l-4 border-blue-500 hover:shadow-md transition-shadow">
@@ -964,7 +962,7 @@ const ImprovePrediabetes2026: React.FC = () => {
           </footer>
 
         </article>
-      </main>
+      </div>
     </>
   );
 };
@@ -972,8 +970,8 @@ const ImprovePrediabetes2026: React.FC = () => {
 export default ImprovePrediabetes2026;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "How to Improve Prediabetes in 2026: The Complete 5-Pillar Evidence-Based Protocol",
-  excerpt: "The complete 2026 evidence-based protocol to improve prediabetes naturally. 5 pillars: diet, exercise, supplements, sleep, and stress. Backed by 2024-2026 clinical research.",
+  title: "How to Improve Prediabetes in 2026: 5 Key Steps",
+  excerpt: "Five steps that can lower your risk of type 2 diabetes: food, exercise, sleep, stress, and what the research really says about supplements.",
   readTime: "15 min read",
   image: "/images/blog/reverse-prediabetes-2026-hero.webp",
   path: "/blog/improve-prediabetes-2026",

@@ -4,11 +4,7 @@
 
 import React from 'react';
 
-interface BlogListingProps {
-  // Add any props you need here
-}
-
-const BlogListing: React.FC<BlogListingProps> = () => {
+const BlogListing: React.FC = () => {
   // Since the blog data is now hardcoded in BlogPage.tsx and BlogArticlePage.tsx,
   // this component might not be needed. 
   // 

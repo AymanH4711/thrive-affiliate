@@ -9,10 +9,11 @@ import { authorityPacks } from '../data/authorityPacks';
  * @param pillarId - The pillar ID
  * @returns Array of required semantic entities
  */
-export const useSemanticEntities = (pillarId: string): string[] => {
-  const pack = authorityPacks[pillarId];
-  return pack?.entities || [];
-};
+const getSemanticEntities = (pillarId: string): string[] =>
+  authorityPacks[pillarId]?.entities || [];
+
+export const useSemanticEntities = (pillarId: string): string[] =>
+  getSemanticEntities(pillarId);
 
 /**
  * Verify that your article mentions all required entities
@@ -25,7 +26,7 @@ export const verifyEntityCoverage = (
   pillarId: string,
   articleText: string
 ): { covered: string[]; missing: string[] } => {
-  const entities = useSemanticEntities(pillarId);
+  const entities = getSemanticEntities(pillarId);
   
   const covered = entities.filter((entity) =>
     articleText.toLowerCase().includes(entity.toLowerCase())
@@ -47,7 +48,7 @@ export const getEntityCoverageReport = (
   articleText: string
 ) => {
   const { covered, missing } = verifyEntityCoverage(pillarId, articleText);
-  const entities = useSemanticEntities(pillarId);
+  const entities = getSemanticEntities(pillarId);
   
   return {
     total: entities.length,

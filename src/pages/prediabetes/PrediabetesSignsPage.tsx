@@ -381,7 +381,7 @@ export default function PrediabetesSignsPage() {
                 {
                   stat: 'Up to 70%',
                   label: 'Lifetime risk of progression',
-                  sub: 'CDC estimate; 15–30% progress within 5 years without action',
+                  sub: 'Expert panel estimate; about 5–10% progress each year (Tabák et al., Lancet 2012)',
                 },
                 {
                   stat: '58%',

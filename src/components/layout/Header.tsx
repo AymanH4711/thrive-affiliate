@@ -10,7 +10,10 @@ export const Header = () => {
 
   const handleNavClick = () => {
     setIsOpen(false);
+    setOpenDropdown(null);
   };
+
+  const isDropdownOpen = openDropdown === 'blood-sugar';
 
   const isBloodSugarActive = location.pathname.includes('/prediabetes') || 
                              location.pathname.includes('/insulin-resistance') ||
@@ -35,16 +38,23 @@ export const Header = () => {
 
           {/* Blood Sugar Support Dropdown */}
           <div 
-            className="relative group"
+            className="relative"
+            onFocus={() => setOpenDropdown('blood-sugar')}
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setOpenDropdown(null);
+            }}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') setOpenDropdown(null);
+            }}
             onMouseEnter={() => setOpenDropdown('blood-sugar')}
             onMouseLeave={() => setOpenDropdown(null)}
           >
-            <button className={`flex items-center gap-1 whitespace-nowrap ${isBloodSugarActive ? 'text-emerald-600' : 'text-gray-700'} hover:text-emerald-600 transition`}>
+            <button type="button" aria-haspopup="true" aria-expanded={isDropdownOpen} className={`flex items-center gap-1 whitespace-nowrap ${isBloodSugarActive ? 'text-emerald-600' : 'text-gray-700'} hover:text-emerald-600 transition`}>
               Blood Sugar Support
               <ChevronDown size={18} />
             </button>
 
-            <div className="absolute left-0 mt-0 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+            <div className={`absolute left-0 mt-0 w-48 bg-white rounded-lg shadow-lg transition-all duration-200 py-2 ${isDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
               <Link to="/prediabetes-support" onClick={handleNavClick} className="block px-4 py-2 text-gray-700 hover:bg-emerald-50 hover:text-emerald-600">
                 Prediabetes Support
               </Link>
@@ -82,8 +92,12 @@ export const Header = () => {
 
         {/* Mobile Menu Button */}
         <button 
-          onClick={() => setIsOpen(!isOpen)} 
-          className="lg:hidden text-gray-700 hover:text-emerald-600"
+          type="button"
+          onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
+          className="lg:hidden p-2 -mr-2 text-gray-700 hover:text-emerald-600"
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -91,14 +105,16 @@ export const Header = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-white border-t px-4 py-4 space-y-3">
+        <div id="mobile-menu" className="lg:hidden bg-white border-t px-4 py-4 space-y-3">
           <Link to="/" onClick={handleNavClick} className="block text-gray-700 hover:text-emerald-600">
             Home
           </Link>
 
           <div>
-            <button 
-              onClick={() => setOpenDropdown(openDropdown === 'blood-sugar' ? null : 'blood-sugar')}
+            <button
+              type="button"
+              aria-expanded={isDropdownOpen}
+              onClick={() => setOpenDropdown(isDropdownOpen ? null : 'blood-sugar')}
               className="w-full text-left text-gray-700 hover:text-emerald-600 flex items-center gap-1"
             >
               Blood Sugar Support

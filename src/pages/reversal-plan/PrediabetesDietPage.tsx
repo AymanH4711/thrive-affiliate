@@ -41,7 +41,7 @@ export default function PrediabetesDietPage() {
         url="/prediabetes-diet"
         schema={schema}
       />
-      <main className="min-h-screen bg-white font-sans text-gray-800">
+      <div className="min-h-screen bg-white font-sans text-gray-800">
         
         {/* HERO SECTION */}
         <section className="bg-gradient-to-br from-emerald-600 to-teal-700 text-white py-16">
@@ -94,7 +94,7 @@ export default function PrediabetesDietPage() {
               
               {/* Exercise */}
               <Link to="/prediabetes-exercise" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">2</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">2</div>
                 <span className="font-semibold text-gray-600 hover:text-emerald-600 text-sm">Exercise</span>
               </Link>
               
@@ -102,7 +102,7 @@ export default function PrediabetesDietPage() {
               
               {/* Monitor */}
               <Link to="/glucose-monitoring-tools" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
                 <span className="font-semibold text-gray-600 hover:text-emerald-600 text-sm">Monitor</span>
               </Link>
               
@@ -110,7 +110,7 @@ export default function PrediabetesDietPage() {
               
               {/* Supplements */}
               <Link to="/natural-blood-sugar" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
                 <span className="font-semibold text-gray-600 hover:text-emerald-600 text-sm">Supplements</span>
               </Link>
 
@@ -118,7 +118,7 @@ export default function PrediabetesDietPage() {
 
               {/* Sleep & Stress */}
               <Link to="/prediabetes-sleep-stress" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
                 <span className="font-semibold text-gray-600 hover:text-emerald-600 text-sm">Sleep & Stress</span>
               </Link>
             </div>
@@ -149,7 +149,7 @@ export default function PrediabetesDietPage() {
             <div className="grid md:grid-cols-2 gap-6">
               {[
                 { stat: '~39%', desc: 'Lower post-meal glucose response when vegetables and protein are eaten before carbs, in a study of adults with prediabetes (Shukla et al. 2019)' },
-                { stat: '4–12 Weeks', desc: 'Typical timeframe to see measurable fasting glucose improvements' },
+                { stat: '~3 Months', desc: 'The period an A1C test reflects, so a good time to retest' },
               ].map((item, i) => (
                 <div key={i} className="bg-emerald-50 border border-emerald-200 rounded-xl p-6 text-center">
                   <p className="text-3xl font-bold text-emerald-600 mb-2">{item.stat}</p>
@@ -560,7 +560,7 @@ export default function PrediabetesDietPage() {
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

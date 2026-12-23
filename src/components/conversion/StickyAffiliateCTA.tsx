@@ -79,7 +79,7 @@ function MiniStars({ rating, reviewCount }: { rating: number; reviewCount?: numb
       ))}
       <span className="ml-1 text-xs text-gray-600 font-medium">{rating.toFixed(1)}</span>
       {reviewCount && (
-        <span className="ml-0.5 text-xs text-gray-400">
+        <span className="ml-0.5 text-xs text-gray-500">
           ({reviewCount.toLocaleString()})
         </span>
       )}

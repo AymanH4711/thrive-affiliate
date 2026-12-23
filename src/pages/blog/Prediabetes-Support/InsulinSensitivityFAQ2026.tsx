@@ -116,7 +116,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
         schema={schemaMarkup}
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         <div className="bg-gray-50 border-b">
           <div className="max-w-4xl mx-auto px-6 py-4">
             <Link to="/blog" className="inline-flex items-center text-emerald-700 hover:text-emerald-800 font-semibold">
@@ -720,7 +720,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
           </footer>
 
         </article>
-      </main>
+      </div>
     </>
   );
 };

@@ -18,8 +18,8 @@ export default function GeneralWellnessCategory() {
   ];
 
   // NOTE: "products" here is a broader category than the other three pages —
-  // it can hold supplements, guides, or programs, even though only a
-  // spreadsheet tool remains here currently. The Diabetes Solution Kit
+  // it can hold supplements, guides, or programs. It currently lists one
+  // spreadsheet tool and one digital guide. The Diabetes Solution Kit
   // guide (formerly "Fix Blood Sugar") moved to Blood Sugar Support —
   // see BloodSugarSupportCategory.tsx.
   const categoryData = {
@@ -53,6 +53,21 @@ export default function GeneralWellnessCategory() {
         creator: "Independent creator (Digistore24 marketplace)",
         affiliateLink: "https://www.checkout-ds24.com/redir/665557/Ayman_Hathoot/",
         icon: ClipboardList
+      },
+      {
+        id: "metabolic-health-habit-dashboard",
+        name: "Metabolic Health Habit Dashboard",
+        type: "guide" as const,
+        tagline: "40-Page Fillable PDF + Free Online Edition — $27",
+        description: "A daily habit-tracking system built on findings from the Diabetes Prevention Program, the Finnish Diabetes Prevention Study, and the Da Qing 30-year follow-up: nine daily habits across three pillars (Plate, Move, Rhythm), a 4-week self-scoring log, and a one-page dashboard. This is an educational and organizational tool only — it does not diagnose any condition, adjust medication, or replace advice from your doctor, nurse, or pharmacist.",
+        benefits: [
+          "Nine daily habits built from published diabetes-prevention trials",
+          "Includes protein and eating-window calculators",
+          "Free online edition included, 60-day money-back guarantee"
+        ],
+        creator: "Health Secrets Editorial Team",
+        affiliateLink: "https://healthsecrets.com/products/metabolic-health-habit-dashboard?aff=Ayman_Hathoot",
+        icon: Activity
       }
     ]
   };
@@ -85,7 +100,7 @@ export default function GeneralWellnessCategory() {
         url="/supplements/general-wellness"
         schema={schema}
       />
-      <main className="min-h-screen bg-gray-50 font-sans text-gray-800">
+      <div className="min-h-screen bg-gray-50 font-sans text-gray-800">
 
         {/* HERO SECTION */}
         <section className={`bg-gradient-to-br ${colors.bgGradient} text-white pt-24 pb-16`}>
@@ -115,7 +130,7 @@ export default function GeneralWellnessCategory() {
               <div className="flex items-start gap-3">
                 <AlertCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h2>
                   <p className="text-xs text-amber-800 leading-relaxed font-semibold">
                     The information on this page is for <strong>educational purposes only</strong> and does not constitute medical advice. These statements have not been evaluated by the U.S. Food and Drug Administration (FDA). This is a review of publicly marketed material, not a verification or endorsement of its specific medical claims, and is not a substitute for prescribed medications, individualized medical care, or a balanced diet and lifestyle. <strong>Always consult a qualified healthcare provider before following any protocol described in a guide or resource listed here</strong>, especially if you have diabetes, prediabetes, or any other health condition, or take medications such as metformin, insulin, or other glucose-lowering drugs. Individual results vary and are not guaranteed.
                   </p>
@@ -262,7 +277,7 @@ export default function GeneralWellnessCategory() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

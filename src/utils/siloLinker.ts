@@ -36,13 +36,12 @@ export class SiloLinker {
     const sourceArticle = this.articleMap.find((a) => a.id === articleId);
 
     if (!sourceArticle) {
-      console.warn(`Article ${articleId} not found in articleSiloMap`);
       return [];
     }
 
     // Find candidate articles
     const candidates = this.articleMap.filter(
-      (article) => article.id !== articleId
+      (article) => article.id !== articleId && article.isPublished !== false
     );
 
     // Score and rank candidates
@@ -63,13 +62,20 @@ export class SiloLinker {
     target: ArticleMetadata
   ): SiloLink {
     let relevanceScore = 0;
-    let reason = '';
+    // Shown to readers under each suggested article.
+    const topics: Record<string, string> = {
+      prediabetes: 'prediabetes',
+      'natural-blood-sugar': 'everyday food and blood sugar choices',
+      'insulin-resistance': 'insulin resistance',
+      'glucose-monitoring': 'glucose monitoring',
+      'weight-wellness': 'weight and activity',
+    };
+    const reason = `More on ${topics[target.primarySilo] ?? 'blood sugar'}.`;
     let placement: SiloLink['placement'] = 'body';
 
     // 1. Same primary silo (highest relevance)
     if (source.primarySilo === target.primarySilo) {
       relevanceScore += 0.5;
-      reason = `Both target "${source.primarySilo}" pillar`;
       placement = 'body'; // Add mid-article
     }
 
@@ -79,7 +85,6 @@ export class SiloLinker {
       target.secondarySilos.includes(source.primarySilo)
     ) {
       relevanceScore += 0.3;
-      reason = `Related topics in topical authority cluster`;
       placement = 'conclusion'; // Add at end
     }
 
@@ -90,7 +95,6 @@ export class SiloLinker {
 
     if (keywordOverlap > 0) {
       relevanceScore += keywordOverlap * 0.15;
-      reason = `${keywordOverlap} keyword overlap`;
     }
 
     // 4. Difficulty progression (beginners link to more advanced)
@@ -100,7 +104,6 @@ export class SiloLinker {
 
     if (sourceDiff < targetDiff) {
       relevanceScore += 0.2;
-      reason = `Natural progression from ${source.difficulty} to ${target.difficulty}`;
       placement = 'conclusion';
     }
 
@@ -110,7 +113,6 @@ export class SiloLinker {
 
     if (sourceDate > targetDate) {
       relevanceScore += 0.1;
-      reason = `${source.title} (new) references ${target.title} (foundational)`;
     }
 
     // Generate suggested anchor text

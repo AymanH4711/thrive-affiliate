@@ -26,6 +26,7 @@ import { SEO } from "@/components/seo/SEO";
 import type { BlogArticleMeta } from "@/data/types";
 import { useSiloLinks } from '@/utils/siloLinker';
 import { FAQSection } from '@/components/FAQSection';
+import { DownloadModal } from '@/components/DownloadModal';
 
 // ============================================================================
 // CONFIGURATION & CONSTANTS
@@ -35,15 +36,15 @@ import { FAQSection } from '@/components/FAQSection';
 const prediabetesFAQs = [
   {
     question: "Can prediabetes be improved?",
-    answer: "Yes, absolutely. The Diabetes Prevention Program (DPP) study showed that intensive lifestyle intervention reduces progression to type 2 diabetes by 58%. Most people see significant improvements within 3-6 months with consistent diet, exercise, and weight loss changes."
+    answer: "Often, yes. In the Diabetes Prevention Program (DPP), an intensive lifestyle program lowered the chance of developing type 2 diabetes by 58% over about 3 years. Some people return to normal blood sugar. Results vary, and it can come back, so regular testing still matters."
   },
   {
     question: "What is the difference between prediabetes and type 2 diabetes?",
-    answer: "Prediabetes is a warning stage with elevated blood sugar (A1C 5.7-6.4%, fasting glucose 100-125 mg/dL). Type 2 diabetes is a diagnosis with higher readings (A1C ≥6.5%, fasting glucose ≥126 mg/dL). The key difference: prediabetes can often be improved; type 2 requires lifelong management."
+    answer: "Prediabetes is a warning stage with elevated blood sugar (A1C 5.7-6.4%, fasting glucose 100-125 mg/dL). Type 2 diabetes is a diagnosis with higher readings (A1C ≥6.5%, fasting glucose ≥126 mg/dL). The key difference: prediabetes can often be improved; type 2 needs ongoing care, even when it goes into remission."
   },
   {
     question: "If I have prediabetes, will I definitely get type 2 diabetes?",
-    answer: "No. Without intervention, 30-40% develop type 2 within 5 years (the CDC reports this from 2023 data). The Diabetes Prevention Program showed that intensive lifestyle intervention reduced progression by 58% overall, and by 71% specifically among participants over 60 — so acting sooner tends to help more, though there's no fixed deadline after which change stops being worthwhile."
+    answer: "No. Each year, about 5-10% of people with prediabetes go on to develop type 2 diabetes, and a similar share return to normal blood sugar. The Diabetes Prevention Program showed that intensive lifestyle intervention reduced progression by 58% overall, and by 71% specifically among participants over 60 — so acting sooner tends to help more, though there's no fixed deadline after which change stops being worthwhile."
   },
   {
     question: "What causes prediabetes?",
@@ -55,15 +56,15 @@ const prediabetesFAQs = [
   },
   {
     question: "How quickly can prediabetes be improved?",
-    answer: "Most people see significant improvements within 2-4 weeks with committed lifestyle changes. Fasting glucose typically drops 5-12 mg/dL by week 4. Significant improvement (return to normal A1C) often takes 3-6 months of consistent effort."
+    answer: "It varies from person to person. A1C reflects about 3 months of blood sugar, so a repeat test after about 3 months is the usual first checkpoint."
   },
   {
     question: "Do I need medication for prediabetes?",
-    answer: "Usually no. Lifestyle changes (diet, exercise, weight loss) are the first-line treatment and are highly effective. Some doctors prescribe Metformin for very high-risk patients, but most prediabetes cases respond well to lifestyle alone."
+    answer: "Often not. Lifestyle changes (food, exercise and weight loss) are the usual first step. Doctors may suggest metformin for people at higher risk, so ask what is right for you."
   },
   {
     question: "Is prediabetes a real diagnosis?",
-    answer: "Yes. While not yet a disease state like type 2 diabetes, prediabetes is an official clinical diagnosis recognized by the CDC, ADA, and WHO. It's your body's signal that something needs to change—which is actually good news because you can act now."
+    answer: "Yes. The CDC and the American Diabetes Association recognize prediabetes, although the exact cut-off numbers differ between organizations and countries. It's your body's signal that something needs to change—which is actually good news because you can act now."
   },
   {
     question: "What foods should I avoid if I have prediabetes?",
@@ -77,7 +78,7 @@ const prediabetesImage = '/images/blog/prediabetes-vs-type2-cover.webp';
 // Default related articles (fallback if siloLinks is empty)
 const defaultRelatedArticles = [
   {
-    toSlug: '5-warning-signs-prediabetes',
+    toSlug: '5-warning-signs-of-prediabetes',
     toTitle: '5 Warning Signs of Prediabetes (And What to Do About It)',
     reason: 'Learn to identify early warning signs before prediabetes progresses to type 2 diabetes.',
     relevanceScore: 0.95,
@@ -91,16 +92,16 @@ const defaultRelatedArticles = [
     placement: 'after-verdict'
   },
   {
-    toSlug: 'berberine-metformin',
-    toTitle: 'Berberine: The Natural Alternative to Metformin (Evidence‑Based)',
-    reason: 'Berberine is a powerful supplement for improving insulin sensitivity in prediabetes.',
+    toSlug: 'berberine-vs-metformin',
+    toTitle: 'Berberine vs Metformin: What the Evidence Shows',
+    reason: 'What studies do and do not show about berberine, and who should avoid it.',
     relevanceScore: 0.88,
     placement: 'after-verdict'
   },
   {
     toSlug: 'post-meal-walks',
-    toTitle: 'Post‑Meal Walks: The Most Powerful Blood Sugar Tool',
-    reason: 'A 15-minute walk after meals can reduce blood sugar spikes by 20-30%, especially effective for prediabetes.',
+    toTitle: 'Post‑Meal Walks and Blood Sugar',
+    reason: 'How a short walk after meals can help limit the rise in blood sugar.',
     relevanceScore: 0.85,
     placement: 'after-verdict'
   }
@@ -140,28 +141,35 @@ const citations = [
     issue: '10120',
     pages: 'P541-551',
     url: 'https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(17)33102-1/abstract',
-    pmid: '29657119',
+    pmid: '29221645',
     doi: '10.1016/S0140-6736(17)33102-1',
     published: 'December 5, 2017'
   },
   {
-    authors: 'Carnethon MR, Jacobs Jr DR, Sidney S, Liu K, Maruthur NM, Peralta CA, et al.',
-    year: 2003,
-    title: 'A longitudinal study of physical activity and incident diabetes among young adults: The CARDIA study',
-    journal: 'American Journal of Epidemiology',
-    volume: '157',
-    issue: '12',
-    pages: '1079-1086',
-    url: 'https://academic.oup.com/aje/article/157/12/1079/86894',
-    pmid: '12796043',
-    doi: '10.1093/aje/kwg105'
-  },
-  {
     authors: 'Saeedi P, Petersohn I, Salpea P, et al.',
-    year: 2021,
+    year: 2019,
     title: 'Global and regional diabetes prevalence estimates for 2019 and projections for 2030 and 2045',
     journal: 'Diabetes Research and Clinical Practice',
     url: 'https://www.sciencedirect.com/science/article/abs/pii/S0168822719312306'
+  },
+  {
+    authors: 'Tabák AG, Herder C, Rathmann W, Brunner EJ, Kivimäki M.',
+    year: 2012,
+    title: 'Prediabetes: a high-risk state for diabetes development',
+    journal: 'The Lancet',
+    volume: '379',
+    issue: '9833',
+    pages: '2279-2290',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/22683128/',
+    pmid: '22683128',
+    doi: '10.1016/S0140-6736(12)60283-9'
+  },
+  {
+    authors: 'US Preventive Services Task Force',
+    year: 2021,
+    title: 'Screening for Prediabetes and Type 2 Diabetes: Recommendation Statement',
+    journal: 'USPSTF',
+    url: 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes'
   }
 ];
 
@@ -170,20 +178,21 @@ const citations = [
 // ============================================================================
 
 const PrediabetesVsType2Diabetes: React.FC = () => {
+  const [isDownloadModalOpen, setIsDownloadModalOpen] = React.useState(false);
   const siloLinks = useSiloLinks('prediabetes-vs-type2-diabetes') || [];
   const relatedArticles = siloLinks.length > 0 ? siloLinks : defaultRelatedArticles;
 
   return (
     <>
       <SEO
-        title="What Is Prediabetes vs. Type 2 Diabetes? A Complete Guide to the Differences, Risks, and Next Steps"
-        description="Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment—plus why one can often be improved and the other requires lifelong management."
+        title="Prediabetes vs. Type 2 Diabetes: Key Differences"
+        description="How prediabetes and type 2 diabetes differ in test results, symptoms and treatment, and what you can do to lower your risk."
         keywords="prediabetes vs type 2 diabetes, difference between prediabetes and diabetes, prediabetes, type 2 diabetes, diabetes prevention"
         image={prediabetesImage}
         url="/blog/prediabetes-vs-type2-diabetes"
       />
 
-      <main className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         {/* Back Button */}
         <div className="bg-gray-50 border-b border-gray-200 sticky top-0 z-40">
           <div className="max-w-4xl mx-auto px-6 py-4">
@@ -219,7 +228,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 Evidence‑Based
               </span>
               <span>•</span>
-              <span>Updated April 2026</span>
+              <span>Updated December 2026</span>
               <span>•</span>
               <span>10 min read</span>
             </div>
@@ -275,7 +284,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="text-emerald-600 font-bold mr-2">•</span>
-                    <span><strong>Risk:</strong> 30-40% progress to type 2 in 5 years (without action)</span>
+                    <span><strong>Risk:</strong> about 5–10% progress to type 2 each year</span>
                   </li>
                 </ul>
               </div>
@@ -312,7 +321,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
             <div className="mt-6 bg-white rounded-lg p-4 border-l-4 border-blue-500">
               <p className="text-gray-800">
-                <strong>🔑 The Critical Insight:</strong> Prediabetes is your body's final warning before type 2 diabetes becomes a lifelong condition. This window—where blood sugar is elevated but not yet causing damage—is your best opportunity to improve your trajectory. Action now can prevent a lifetime of medication and health complications.
+                <strong>🔑 The Critical Insight:</strong> Prediabetes is an early warning. Changes you make at this stage can lower your chance of developing type 2 diabetes, or delay it.
               </p>
             </div>
           </section>
@@ -327,7 +336,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-lg mb-6">
               <h3 className="text-xl font-bold text-yellow-900 mb-3">🟡 Prediabetes: The Yellow Light</h3>
               <p className="text-yellow-800">
-                Your blood sugar levels are elevated—higher than normal but not yet high enough to be classified as diabetes. Your body is sending a warning: "Something isn't working right with how I'm processing glucose." The good news? You can often improve this entirely by changing course.
+                Your blood sugar levels are elevated—higher than normal but not yet high enough to be classified as diabetes. Your body is sending a warning: "Something isn't working right with how I'm processing glucose." The good news? You can often improve this with steady changes.
               </p>
             </div>
 
@@ -341,7 +350,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-6 mb-6">
               <p className="text-blue-900 font-semibold flex items-start">
                 <Zap className="w-5 h-5 mr-3 text-blue-600 flex-shrink-0 mt-0.5" />
-                <span><strong>The Statistic That Should Get Your Attention:</strong> The CDC's National Diabetes Statistics Report, most recently updated September 2026, finds that approximately <strong>115.2 million American adults have prediabetes</strong>—that's <strong>43.5% of the adult population</strong>, or nearly 1 in 2.3 adults. Yet <strong>only 21.4% are aware</strong> they have it. The vast majority are driving toward that red light without realizing it.</span>
+                <span><strong>The Statistic That Should Get Your Attention:</strong> The CDC's National Diabetes Statistics Report, most recently updated September 2026, finds that approximately <strong>115.2 million American adults have prediabetes</strong>—that's <strong>43.5% of the adult population</strong>, or nearly 1 in 2.3 adults. Yet <strong>only 21.4% are aware</strong> they have it. That is why testing matters.</span>
               </p>
             </div>
           </section>
@@ -409,10 +418,10 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 <h3 className="text-2xl font-bold text-emerald-900 mb-3">✅ The Improvement Window</h3>
                 <div className="space-y-2 text-sm text-emerald-800">
                   <p><strong>DPP Study Result:</strong> 58% reduction in diabetes progression with lifestyle changes</p>
-                  <p><strong>Without Intervention:</strong> 30-40% progress to type 2 within 5 years</p>
-                  <p><strong>With Lifestyle Changes:</strong> Up to 71% reduction in progression (DPP, participants over 60)</p>
-                  <p><strong>DiRECT Trial:</strong> 46% remission rate with intensive weight loss</p>
-                  <p><strong>Time Frame:</strong> Significant improvements within 3-6 months</p>
+                  <p><strong>Without changes:</strong> about 5–10% progress to type 2 each year</p>
+                  <p><strong>Adults 60 and over:</strong> 71% lower risk in the same program</p>
+                  <p><strong>DiRECT Trial:</strong> 46% of people with type 2 diabetes were in remission after 1 year on a supervised weight-loss program</p>
+                  <p><strong>Time Frame:</strong> Recheck A1C after about 3 months</p>
                 </div>
               </div>
             </div>
@@ -420,10 +429,10 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-lg">
               <h3 className="text-xl font-bold text-amber-900 mb-3">📈 Why This Matters</h3>
               <p className="text-amber-800 mb-3">
-                The 2026 CDC report shows that diabetes and prediabetes affect nearly <strong>half of all American adults</strong>. Yet this crisis is largely preventable and improvable—especially at the prediabetes stage.
+                The 2026 CDC report shows that diabetes and prediabetes together affect <strong>more than half of American adults</strong>. Many cases of type 2 diabetes can be prevented or delayed.
               </p>
               <p className="text-amber-800">
-                <strong>Acting sooner helps more.</strong> If you're in the prediabetes category, starting lifestyle changes now gives you the best chance of seeing meaningful improvement within 3-6 months — but there's no fixed deadline after which change stops being worthwhile.
+                <strong>Acting sooner helps more.</strong> If you're in the prediabetes category, starting lifestyle changes now gives you the best chance of improvement, but there's no fixed deadline after which change stops being worthwhile.
               </p>
             </div>
           </section>
@@ -449,7 +458,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
               </ul>
 
               <p className="text-gray-700 leading-relaxed">
-                At this stage, your body is experiencing what doctors call <strong>insulin resistance</strong>. Your cells have become less responsive to insulin's signals; your pancreas has to work harder and harder to keep blood sugar in check. Think of it like a speaker that won't turn up no matter how high you raise the volume.
+                At this stage, your body is experiencing what doctors call <strong>insulin resistance</strong>. Your cells have become less responsive to insulin's signals; your pancreas has to work harder and harder to keep blood sugar in check. Over time it may not keep up, and blood sugar rises.
               </p>
             </div>
 
@@ -463,7 +472,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-blue-500">
                   <h4 className="font-bold text-gray-900 mb-2">Physical Inactivity</h4>
-                  <p className="text-gray-700">A systematic review in the British Journal of Sports Medicine (2023) found that regular physical activity reduces type 2 diabetes risk by 25-40%.</p>
+                  <p className="text-gray-700">Active muscles use glucose for fuel. Being physically active fewer than 3 times a week is a recognized risk factor.</p>
                 </div>
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-blue-500">
@@ -473,7 +482,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-blue-500">
                   <h4 className="font-bold text-gray-900 mb-2">Family History and Genetics</h4>
-                  <p className="text-gray-700">Having a parent or sibling with type 2 diabetes significantly increases your risk, though lifestyle still plays the dominant role.</p>
+                  <p className="text-gray-700">Having a parent or sibling with type 2 diabetes significantly increases your risk, but healthy habits still lower it.</p>
                 </div>
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-blue-500">
@@ -486,10 +495,10 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-emerald-50 border-2 border-emerald-300 rounded-xl p-6">
               <h3 className="text-xl font-bold text-emerald-900 mb-4">The Diabetes Prevention Program Study: The Research That Changed Everything</h3>
               <p className="text-emerald-800">
-                Without intervention, the landmark Diabetes Prevention Program (DPP) study found that <strong>up to 70% of people with prediabetes will develop type 2 diabetes within their lifetime</strong>. However—and this is the crucial part—the <strong>same study showed that intensive lifestyle intervention reduces progression to diabetes by 58%</strong>.
+                The Diabetes Prevention Program (DPP) followed more than 3,000 adults at high risk. Over about 3 years, <strong>an intensive lifestyle program lowered the chance of developing type 2 diabetes by 58%</strong>, and metformin lowered it by 31%, compared with placebo [1].
               </p>
               <p className="text-emerald-800 mt-3">
-                This means your actions today directly determine your health tomorrow.
+                The program aimed for about 7% weight loss and 150 minutes of activity a week.
               </p>
             </div>
           </section>
@@ -513,7 +522,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 <ul className="space-y-2 text-red-800">
                   <li className="flex items-start">
                     <AlertCircle className="w-5 h-5 text-red-600 mr-3 flex-shrink-0 mt-0.5" />
-                    <span><strong>Cardiovascular Disease:</strong> 2-4x higher risk of heart attack and stroke</span>
+                    <span><strong>Cardiovascular Disease:</strong> Nearly twice the risk of heart disease or stroke</span>
                   </li>
                   <li className="flex items-start">
                     <AlertCircle className="w-5 h-5 text-red-600 mr-3 flex-shrink-0 mt-0.5" />
@@ -538,12 +547,12 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="mb-8">
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Can Type 2 Diabetes Be Improved?</h3>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                While type 2 diabetes is typically considered chronic, <strong>significant weight loss (15% or more)</strong> can lead to <strong>remission</strong> in many cases. The DiRECT trial demonstrated remission rates of 46% at one year with intensive dietary intervention.
+                Some people with type 2 diabetes reach <strong>remission</strong> after losing a substantial amount of weight. In the DiRECT trial, 46% were in remission after one year on a supervised diet program [3]. Do this only with your doctor, because medicines may need adjusting.
               </p>
 
               <div className="bg-blue-50 border-2 border-blue-300 rounded-xl p-6">
                 <p className="text-blue-900">
-                  <strong>Important distinction:</strong> Remission is not a cure. It means blood sugar returns to normal levels, but the underlying insulin resistance remains. Sustained lifestyle changes are required to maintain remission. If you revert to old habits, type 2 can return.
+                  <strong>Important distinction:</strong> Remission is not a cure. It means blood sugar stays below the diabetes range without glucose-lowering medicine. Type 2 diabetes can return, so regular check-ups are still needed.
                 </p>
               </div>
             </div>
@@ -576,7 +585,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
               <div className="bg-rose-50 border border-rose-300 p-4 rounded-lg">
                 <p className="text-sm text-rose-900">
-                  <strong>What this means:</strong> Every single day, thousands of Americans visit emergency rooms due to preventable diabetes complications. Many require hospitalization and some face life-altering consequences like amputation. Early prediabetes intervention prevents nearly all of this suffering.
+                  <strong>What this means:</strong> Diabetes can lead to serious complications. Finding and managing high blood sugar early lowers that risk.
                 </p>
               </div>
             </div>
@@ -595,11 +604,11 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                   {[
                     { factor: 'A1C Range', prediabetes: '5.7%–6.4%', type2: '≥6.5%' },
                     { factor: 'Fasting Glucose', prediabetes: '100–125 mg/dL', type2: '≥126 mg/dL' },
-                    { factor: 'Improvement', prediabetes: 'Highly improvable', type2: 'Manageable, remission possible' },
-                    { factor: 'Primary Treatment', prediabetes: 'Lifestyle changes', type2: 'Medication + lifestyle' },
+                    { factor: 'Improvement', prediabetes: 'Often improvable', type2: 'Manageable, remission possible' },
+                    { factor: 'Primary Treatment', prediabetes: 'Lifestyle changes', type2: 'Lifestyle, usually with medication' },
                     { factor: 'Typical Onset', prediabetes: 'Gradual, often silent', type2: 'Gradual, sometimes acute' },
-                    { factor: 'Complication Risk', prediabetes: 'Elevated but not yet damaging', type2: 'Significantly elevated' },
-                    { factor: 'Medication Needed', prediabetes: 'Rarely', type2: 'Usually' },
+                    { factor: 'Complication Risk', prediabetes: 'Somewhat elevated', type2: 'Significantly elevated' },
+                    { factor: 'Medication Needed', prediabetes: 'Sometimes', type2: 'Often' },
                     { factor: 'Lifestyle Impact', prediabetes: 'Preventative changes work', type2: 'Requires ongoing management' },
                   ].map((row, idx) => (
                     <tr key={idx} className={idx % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
@@ -631,19 +640,19 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 
               <div className="bg-white border-l-4 border-orange-500 p-6 rounded-lg shadow-sm">
                 <h4 className="font-bold text-orange-900 mb-2">Stage 3: Prediabetes (Your Optimal Intervention Window)</h4>
-                <p className="text-gray-700">Pancreas struggles to keep up. Blood glucose rises above normal. This is when you can still improve your trajectory completely with lifestyle changes. 58% reduction in progression with action.</p>
+                <p className="text-gray-700">Pancreas struggles to keep up. Blood glucose rises above normal. Lifestyle changes can lower the chance of moving to type 2 diabetes.</p>
               </div>
 
               <div className="bg-white border-l-4 border-red-500 p-6 rounded-lg shadow-sm">
                 <h4 className="font-bold text-red-900 mb-2">Stage 4: Type 2 Diabetes</h4>
-                <p className="text-gray-700">Beta‑cells are exhausted. Blood glucose rises above diagnostic thresholds (A1C ≥6.5%). Complications begin. Medication is typically required.</p>
+                <p className="text-gray-700">The pancreas can no longer make enough insulin to keep up. Blood glucose rises above diagnostic thresholds (A1C ≥6.5%). The risk of complications grows, and medication is often needed.</p>
               </div>
             </div>
 
             <div className="mt-8 bg-gradient-to-r from-emerald-50 to-green-50 border-2 border-emerald-300 rounded-xl p-6">
               <p className="text-emerald-900 flex items-start">
                 <TrendingDown className="w-6 h-6 mr-3 text-emerald-600 flex-shrink-0 mt-0.5" />
-                <span><strong>Critical Insight:</strong> Most people spend years in Stage 2 and Stage 3 without knowing it. By the time they're diagnosed with type 2 diabetes (Stage 4), significant damage has often already begun. Early detection and intervention can stop—or even improve—this progression.</span>
+                <span><strong>Critical Insight:</strong> Most people spend years in Stage 2 and Stage 3 without knowing it. Early testing gives you more time to act.</span>
               </p>
             </div>
           </section>
@@ -655,29 +664,29 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 Free Download — No Credit Card Needed
               </p>
               <h2 className="text-3xl font-bold mb-4">
-                You're Still in the Improvement Window. Here's Your First Step.
+                Ready for a First Step? Start With One Week.
               </h2>
               <p className="text-lg text-purple-100 mb-6 max-w-xl mx-auto">
                 The DPP study showed a <strong>58% reduction</strong> in diabetes progression with lifestyle changes.
-                Our free <strong>7-Day Blood Sugar Reset Guide</strong> gives you the exact meal plan,
-                supplement timing, and daily tracking sheet to start seeing results this week.
+                Our free <strong>7-Day Blood Sugar Reset Guide</strong> gives you a simple meal plan, daily habits and tracking prompts to get started.
               </p>
               <div className="bg-white/10 backdrop-blur-sm p-5 rounded-xl mb-6 text-left max-w-md mx-auto">
                 <p className="font-semibold mb-3 text-center">Inside the free guide:</p>
                 <ul className="space-y-2 text-sm text-purple-100">
                   <li>✅ 7-day meal plan — no guessing, no deprivation</li>
-                  <li>✅ Supplement timing schedule (berberine, cinnamon, chromium)</li>
-                  <li>✅ Daily fasting glucose tracking sheet</li>
-                  <li>✅ 10-minute post-meal movement routine</li>
+                  <li>✅ Supplement facts, limits and safety notes</li>
+                  <li>✅ Daily tracking prompts</li>
+                  <li>✅ Simple walks after meals</li>
                   <li>✅ Sleep & stress protocol for blood sugar control</li>
                 </ul>
               </div>
-              <Link
-                to="/blog/best-foods-blood-sugar"
+              <button
+                type="button"
+                onClick={() => setIsDownloadModalOpen(true)}
                 className="inline-flex items-center gap-2 bg-white text-purple-700 hover:bg-purple-50 font-bold px-8 py-4 rounded-xl transition shadow-md text-lg"
               >
                 Get Your Free 7-Day Reset Guide →
-              </Link>
+              </button>
               <p className="text-xs text-purple-300 mt-4">
                 We respect your privacy. Unsubscribe anytime.
               </p>
@@ -704,7 +713,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                 <ul className="space-y-2 text-purple-800 text-sm">
                   <li className="flex items-start">
                     <CheckCircle2 className="w-5 h-5 text-purple-600 mr-2 flex-shrink-0 mt-0.5" />
-                    <span>Anyone over age 45 (every 3 years)</span>
+                    <span>Adults 35–70 with overweight or obesity [6], and most adults from middle age on</span>
                   </li>
                   <li className="flex items-start">
                     <CheckCircle2 className="w-5 h-5 text-purple-600 mr-2 flex-shrink-0 mt-0.5" />
@@ -756,28 +765,28 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                   <span className="inline-block w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mr-4 flex-shrink-0">2</span>
                   <div>
                     <p className="font-semibold text-gray-900"><strong>Make dietary changes immediately</strong></p>
-                    <p className="text-gray-700 text-sm">Reduce refined carbs and sugar. Add fiber-rich vegetables and whole grains. Reduce portion sizes. Our "Best Foods for Blood Sugar Control" guide provides specific meal plans.</p>
+                    <p className="text-gray-700 text-sm">Reduce refined carbs and sugar. Add fiber-rich vegetables and whole grains. Reduce portion sizes. Our "Best Foods for Blood Sugar Control" guide includes a sample 3-day meal plan.</p>
                   </div>
                 </li>
                 <li className="flex items-start">
                   <span className="inline-block w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mr-4 flex-shrink-0">3</span>
                   <div>
                     <p className="font-semibold text-gray-900"><strong>Start moving your body</strong></p>
-                    <p className="text-gray-700 text-sm">Aim for 150 minutes of moderate activity per week. Even 15-minute walks after meals can reduce blood sugar spikes by 20-30%.</p>
+                    <p className="text-gray-700 text-sm">Aim for 150 minutes of moderate activity per week. Short walks after meals count too.</p>
                   </div>
                 </li>
                 <li className="flex items-start">
                   <span className="inline-block w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mr-4 flex-shrink-0">4</span>
                   <div>
-                    <p className="font-semibold text-gray-900"><strong>Consider supplements and monitoring</strong></p>
-                    <p className="text-gray-700 text-sm">Berberine and Ceylon cinnamon have strong evidence for improving insulin sensitivity. Consider a home glucose monitor to track your progress.</p>
+                    <p className="font-semibold text-gray-900"><strong>Ask before adding supplements</strong></p>
+                    <p className="text-gray-700 text-sm">No supplement is proven to prevent type 2 diabetes, and some, such as berberine, can interact with medicines. Ask your doctor before starting one, and ask whether home glucose testing would help you.</p>
                   </div>
                 </li>
                 <li className="flex items-start">
                   <span className="inline-block w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mr-4 flex-shrink-0">5</span>
                   <div>
                     <p className="font-semibold text-gray-900"><strong>Retest in 3 months</strong></p>
-                    <p className="text-gray-700 text-sm">Get your blood work repeated to see your progress. Most people see significant improvements within 3-6 months with consistent effort.</p>
+                    <p className="text-gray-700 text-sm">Get your blood work repeated to see your progress. Results vary, so use them to plan next steps with your doctor.</p>
                   </div>
                 </li>
               </ol>
@@ -786,7 +795,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-blue-50 border-2 border-blue-300 rounded-xl p-6">
               <p className="text-blue-900 flex items-start">
                 <Heart className="w-6 h-6 mr-3 text-blue-600 flex-shrink-0 mt-0.5" />
-                <span><strong>Your Success Depends on Action.</strong> The science is clear: intensive lifestyle intervention reduced progression to type 2 diabetes by 58% in the Diabetes Prevention Program. Starting sooner gives you more time to see results — but there's no deadline after which change stops helping. Start today.</span>
+                <span><strong>Small steps count.</strong> An intensive lifestyle program reduced progression to type 2 diabetes by 58% in the Diabetes Prevention Program. Starting sooner gives you more time to see results — but there's no deadline after which change stops helping. Start today.</span>
               </p>
             </div>
           </section>
@@ -795,7 +804,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
           <section id="references" className="mb-16">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Scientific References</h2>
             <p className="text-gray-700 mb-6">
-              This article is based on the latest peer‑reviewed clinical research (2002–2024). Click the links to view the studies.
+              Sources include clinical trials, research reviews and official health data. Click the links to view them.
             </p>
             <div className="space-y-4">
               {citations.map((citation, i) => (
@@ -834,7 +843,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-8">
               <h2 className="text-3xl font-bold text-gray-900 mb-2">📚 Related Reading</h2>
               <p className="text-gray-600 mb-6 text-sm">
-                Based on topical authority in the prediabetes and blood sugar management niche:
+                More guides on prediabetes and blood sugar:
               </p>
 
               <ul className="space-y-4">
@@ -847,15 +856,11 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
                       → {link.toTitle}
                     </Link>
                     <p className="text-sm text-gray-700 mb-2">
-                      <span className="font-semibold">Why related:</span> {link.reason}
+                      {link.reason}
                     </p>
                   </li>
                 ))}
               </ul>
-
-              <p className="text-xs text-gray-500 mt-6 text-center">
-                ℹ️ These articles are automatically matched to help you explore related topics.
-              </p>
             </div>
           </section>
 
@@ -866,7 +871,7 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
           <footer className="border-t-2 border-gray-200 pt-8">
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-amber-50 border border-amber-200 rounded-lg p-6">
-                <h4 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h4>
+                <h2 className="font-bold text-amber-900 mb-3">⚠️ Medical Disclaimer</h2>
                 <p className="text-xs text-amber-800 leading-relaxed">
                   The information provided is for educational purposes only and does not substitute for professional medical advice.
                   Always consult your physician before making significant changes to your diet, exercise routine, or supplement regimen, especially if you are on diabetes medications or have other health conditions.
@@ -875,14 +880,15 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
                 <h4 className="font-bold text-blue-900 mb-3">💰 Affiliate Disclosure</h4>
                 <p className="text-xs text-blue-800 leading-relaxed">
-                  This post contains affiliate links to products we genuinely recommend. We earn a small commission at no extra cost to you when you purchase through these links.
+                  This article has no product links. Other pages on this site contain affiliate links, and we may earn a commission if you buy through them, at no extra cost to you.
                   Commission doesn't determine which products we cover or how we describe them—our assessments are based on evidence quality, third-party testing, and ingredient transparency.
                 </p>
               </div>
             </div>
           </footer>
         </article>
-      </main>
+      </div>
+      <DownloadModal isOpen={isDownloadModalOpen} onClose={() => setIsDownloadModalOpen(false)} />
     </>
   );
 };
@@ -890,8 +896,8 @@ const PrediabetesVsType2Diabetes: React.FC = () => {
 export default PrediabetesVsType2Diabetes;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "What Is Prediabetes vs. Type 2 Diabetes? A Complete Guide to the Differences, Risks, and Next Steps",
-  excerpt: "Confused about prediabetes vs. type 2 diabetes? Learn the key differences in causes, symptoms, treatment — plus why one can often be improved and the other requires lifelong management.",
+  title: "Prediabetes vs. Type 2 Diabetes: Key Differences",
+  excerpt: "How prediabetes and type 2 diabetes differ in test results, symptoms and treatment, and what you can do to lower your risk.",
   readTime: "10 min read",
   image: "/images/blog/prediabetes-vs-type2-cover.webp",
   path: "/blog/prediabetes-vs-type2-diabetes",

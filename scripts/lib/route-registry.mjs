@@ -16,6 +16,14 @@ export const SITE_ORIGIN = 'https://thrivehealth360.org';
  * it walks each `<Route ... />` tag and tracks brace depth so the self-closing
  * `/>` inside `element={<Navigate ... />}` does not terminate the outer tag.
  */
+// An article whose blogMeta says `isPublished: false` is only a "coming soon"
+// page, so it stays out of the sitemap until it is published.
+function isUnpublishedArticle(importPath) {
+  if (!importPath) return false;
+  const file = `${path.resolve(path.dirname(appFile), importPath)}.tsx`;
+  return fs.existsSync(file) && /\bisPublished\s*:\s*false\b/.test(fs.readFileSync(file, 'utf8').split('export const blogMeta')[1] ?? '');
+}
+
 export function parseRegistry() {
   // Strip JSX comments first: App.tsx keeps placeholder routes inside `{/* ... */}`.
   const source = fs
@@ -78,7 +86,8 @@ export function parseRegistry() {
       importPath: component ? imports.get(component) : undefined,
       isDynamic: routePath.includes(':') || routePath === '*',
       isRedirect: component === 'Navigate',
-      isPlaceholder: component === 'ComingSoon',
+      isPlaceholder:
+        component === 'ComingSoon' || isUnpublishedArticle(imports.get(component)),
     });
   }
 

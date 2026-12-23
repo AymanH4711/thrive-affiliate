@@ -2,16 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { DollarSign, ArrowRight, ShieldCheck, FileText, Eye, Star } from 'lucide-react';
 
-/**
- * Internal SEO component
- * Ensures the page is SEO-ready without requiring external file resolution.
- */
-const SEO: React.FC<{
-  title?: string;
-  description?: string;
-  keywords?: string;
-  url?: string;
-}> = () => null;
+import { SEO } from '@/components/seo/SEO';
 
 // ─────────────────────────────────────────────
 //  Page: /affiliate-disclosure
@@ -229,8 +220,9 @@ const AffiliateDisclosurePage: React.FC = () => {
     <>
       <SEO
         title="Affiliate Disclosure Policy | ThriveHealth360"
-        description="Read the full Affiliate Disclosure Policy for ThriveHealth360. We earn commissions from qualifying purchases at no extra cost to you. Commission doesn't determine which products we cover or how we describe them."
+        description="How ThriveHealth360 earns commissions, how affiliate links are marked, and why commission does not decide what we cover."
         url="/affiliate-disclosure"
+        schemaType="WebPage"
       />
 
       <div className="bg-white min-h-screen">

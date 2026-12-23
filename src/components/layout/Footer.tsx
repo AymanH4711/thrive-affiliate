@@ -81,9 +81,9 @@ export default function Footer() {
           {/* ── Prediabetes Guides ───────────────────────────────────────── */}
           {/* FIX 3: replaced broken /guides/* routes with real pillar routes */}
           <div className="text-left">
-            <h3 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
+            <h2 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
               Prediabetes Guides
-            </h3>
+            </h2>
             <ul className="space-y-3 text-sm text-gray-600 font-sans">
               <li>
                 <Link to="/prediabetes-plan" className="hover:text-emerald-600 transition">
@@ -98,14 +98,14 @@ export default function Footer() {
 
           {/* ── Research ─────────────────────────────────────────────────── */}
           <div className="text-left">
-            <h3 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
+            <h2 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
               Research
-            </h3>
+            </h2>
             <ul className="space-y-3 text-sm text-gray-600 font-sans">
               <li><Link to="/blog/berberine-vs-metformin"            className="hover:text-emerald-600 transition">Berberine Guide</Link></li>
               <li><Link to="/supplements/metabolic-weight"           className="hover:text-emerald-600 transition">Weight Optimization</Link></li>
               <li><Link to="/supplements/insulin-sensitivity"        className="hover:text-emerald-600 transition">Insulin Sensitivity</Link></li>
-              <li><Link to="/supplements/general-wellness"           className="hover:text-emerald-600 transition">Longevity Science</Link></li>
+              <li><Link to="/supplements/general-wellness"           className="hover:text-emerald-600 transition">General Wellness</Link></li>
             </ul>
           </div>
 
@@ -113,9 +113,9 @@ export default function Footer() {
           {/* FIX 4: added Terms of Service + Affiliate Disclosure (FTC requirement) */}
           {/* FIX 5: removed duplicate Privacy Policy (was in both this column and bottom bar) */}
           <div className="text-left">
-            <h3 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
+            <h2 className="font-bold text-gray-900 mb-6 text-sm uppercase tracking-wider font-display">
               Company
-            </h3>
+            </h2>
             <ul className="space-y-3 text-sm text-gray-600 font-sans">
               <li><Link to="/about"                className="hover:text-emerald-600 transition">About Us</Link></li>
               <li><Link to="/contact"              className="hover:text-emerald-600 transition">Contact Support</Link></li>
@@ -130,7 +130,7 @@ export default function Footer() {
         {/* ── Footer Bottom ─────────────────────────────────────────────── */}
         {/* FIX 6: copyright → ThriveHealth360 (was "Thrive Health") */}
         {/* FIX 7: bottom bar now carries all four legal links, no duplicates */}
-        <div className="pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400 font-sans">
+        <div className="pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 font-sans">
           <p>&copy; {currentYear} ThriveHealth360. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <Link to="/privacy"              className="hover:text-emerald-600 transition">Privacy Policy</Link>

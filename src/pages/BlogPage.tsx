@@ -216,7 +216,7 @@ const BlogPage = (): JSX.Element => {
     <>
       <SEO
         title="Blood Sugar & Prediabetes Blog | ThriveHealth360"
-        description="ThriveHealth360 blog: Evidence-based guides on prediabetes, blood sugar management, nutrition, exercise, and lifestyle strategies. For informational purposes only — not medical advice."
+        description="Plain-language guides on prediabetes, blood sugar, food, exercise and supplements, with sources you can check."
         keywords="blood sugar blog, prediabetes blog, health tips, diabetes prevention, wellness articles"
         image="/images/og-default.png"
         url="/blog"

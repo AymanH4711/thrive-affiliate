@@ -54,14 +54,14 @@ export default function DiabetesSolutionKitGuide() {
   return (
     <>
       <SEO
-        title="Diabetes Solution Kit | 3-Phase Digital Program by Barton Publishing"
-        description="A 100+ page digital guide covering a 3-phase approach to blood sugar management, medically fronted by Scott Saunders, MD. Includes cookbook, carb-counting cheatsheet, and grocery list."
+        title="Diabetes Solution Kit: What the Digital Guide Covers"
+        description="A 100+ page digital guide covering a 3-phase approach to blood sugar management, with a cookbook, carb-counting sheet and grocery list."
         keywords="diabetes solution kit, barton publishing blood sugar, 3 phase blood sugar plan, diabetes ebook guide"
         image="/images/og-default.png"
         url="/guides/diabetes-solution-kit"
         schema={schema}
       />
-      <main className="min-h-screen bg-gray-50 font-sans text-gray-800">
+      <div className="min-h-screen bg-gray-50 font-sans text-gray-800">
 
         {/* HERO */}
         <section className={`bg-gradient-to-br ${colors.bgGradient} text-white pt-24 pb-16`}>
@@ -101,7 +101,7 @@ export default function DiabetesSolutionKitGuide() {
               <div className="flex items-start gap-3">
                 <AlertCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h2>
                   <p className="text-xs text-amber-800 leading-relaxed font-semibold">
                     The information on this page is for <strong>educational purposes only</strong> and does not constitute medical advice. These statements have not been evaluated by the U.S. Food and Drug Administration (FDA). This is a review of publicly marketed material, not a verification or endorsement of its specific medical claims, and is not a substitute for prescribed medications, individualized medical care, or a balanced diet and lifestyle. <strong>Always consult a qualified healthcare provider before following any protocol described in this guide</strong>, especially if you have diabetes, prediabetes, or any other health condition, or take medications such as metformin, insulin, or other glucose-lowering drugs. Individual results vary and are not guaranteed.
                   </p>
@@ -233,7 +233,7 @@ export default function DiabetesSolutionKitGuide() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

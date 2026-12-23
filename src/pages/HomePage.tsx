@@ -52,7 +52,7 @@ const LeadMagnet: React.FC = () => {
         {/* Marketing Content */}
         <div className="md:w-1/2 p-8 md:p-12 text-white bg-gradient-to-br from-emerald-900 to-emerald-800">
           <div className="flex items-center gap-2 mb-4">
-            <span className="bg-emerald-500 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-widest">
+            <span className="bg-emerald-600 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-widest">
               Free Access
             </span>
           </div>
@@ -90,10 +90,10 @@ const LeadMagnet: React.FC = () => {
               <h3 className="text-xl font-bold text-gray-900 mb-2">Get Instant Access</h3>
               <p className="text-sm text-gray-500 mb-4">Free for readers worldwide. No credit card required.</p>
               <div className="space-y-3">
-                <input type="text" placeholder="First Name" required value={name}
+                <input type="text" aria-label="First name" autoComplete="given-name" placeholder="First Name" required value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-50 focus:border-emerald-600 outline-none transition text-sm" />
-                <input type="email" placeholder="Email Address" required value={email}
+                <input type="email" aria-label="Email address" autoComplete="email" placeholder="Email Address" required value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-4 focus:ring-emerald-50 focus:border-emerald-600 outline-none transition text-sm" />
               </div>
@@ -101,7 +101,7 @@ const LeadMagnet: React.FC = () => {
                 className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl shadow-lg shadow-emerald-200 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
                 <Download className="w-5 h-5" /> {isSending ? 'Sending...' : 'Send My Free Guide'}
               </button>
-              <div className="flex items-center justify-center gap-2 text-[10px] text-gray-400 uppercase tracking-widest font-medium">
+              <div className="flex items-center justify-center gap-2 text-[10px] text-gray-500 uppercase tracking-widest font-medium">
                 <Lock className="w-3 h-3" /> Secure & Spam-Free · Cloudflare Protected
               </div>
             </form>
@@ -114,7 +114,7 @@ const LeadMagnet: React.FC = () => {
               <p className="text-gray-600 mb-6 text-sm">
                 Your guide is downloading now — check your downloads folder.
               </p>
-              <p className="text-xs text-gray-400 leading-relaxed">
+              <p className="text-xs text-gray-500 leading-relaxed">
                 Didn't start automatically? <a href="/downloads/MetabolicReset_FullBook.pdf" download className="underline hover:text-gray-600">Click here to download it directly</a>.
               </p>
             </div>
@@ -194,7 +194,7 @@ export default function HomePage() {
                 <div className="flex flex-col sm:flex-row gap-3">
                   <button
                     onClick={() => { setQuizStarted(true); setCurrentQuestion(0); setAnswers([]); setShowResults(false); }}
-                    className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-8 rounded-2xl transition shadow-xl shadow-emerald-900/40 text-base flex items-center justify-center gap-2"
+                    className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-8 rounded-2xl transition shadow-xl shadow-emerald-900/40 text-base flex items-center justify-center gap-2"
                   >
                     Take the Free Assessment <ArrowRight className="w-5 h-5" />
                   </button>
@@ -303,7 +303,7 @@ export default function HomePage() {
                     </div>
                   </a>
                   {card.affiliate && (
-                    <div className="px-6 pb-4 pt-0 text-xs text-gray-400 border-t border-gray-100 mt-2">
+                    <div className="px-6 pb-4 pt-0 text-xs text-gray-500 border-t border-gray-100 mt-2">
                       🔗 We may earn a commission if you buy (at no extra cost to you). 
                       <a href="/affiliate-disclosure" className="underline" target="_blank" rel="noopener noreferrer">
                         Learn more
@@ -339,7 +339,7 @@ export default function HomePage() {
               <div className="mb-10 text-emerald-600">
                 <div className="flex justify-between items-center mb-6">
                   <span className="font-bold text-xs uppercase tracking-[0.2em]">Question {currentQuestion + 1} of 5</span>
-                  <button onClick={resetQuiz} aria-label="Close assessment" className="text-gray-400 hover:text-gray-600 p-2 text-xl">✕</button>
+                  <button onClick={resetQuiz} aria-label="Close assessment" className="text-gray-500 hover:text-gray-600 p-2 text-xl">✕</button>
                 </div>
                 <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
                   <div className="h-full bg-emerald-500 rounded-full transition-all duration-700 ease-out"
@@ -383,7 +383,7 @@ export default function HomePage() {
               >
                 Get My Free Reset Guide
               </button>
-              <button onClick={resetQuiz} className="text-sm text-gray-400 hover:text-gray-600 underline">Close</button>
+              <button onClick={resetQuiz} className="text-sm text-gray-500 hover:text-gray-600 underline">Close</button>
             </div>
           </div>
         )}

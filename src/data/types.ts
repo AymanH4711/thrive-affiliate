@@ -37,7 +37,7 @@ export interface ProductData {
   name: string;
   pillar: string;
   category?: string;
-  price?: number;
+  price?: string;
   url?: string;
 }
 

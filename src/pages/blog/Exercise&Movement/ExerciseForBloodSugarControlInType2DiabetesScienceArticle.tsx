@@ -349,7 +349,7 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
   return (
     <ArticleLayout
       seo={{
-        title: "Exercise for Blood Sugar Control in Type 2 Diabetes: Science-Backed Guide",
+        title: "Exercise for Blood Sugar Control in Type 2 Diabetes",
         description: "Exercise for blood sugar: how regular movement may support post-meal glucose management, how to begin safely, and how to track habits.",
         keywords: "exercise for blood sugar, insulin sensitivity, glucose metabolism, prediabetes, type 2 diabetes, HbA1c, blood glucose, metabolic health",
         image: "/images/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science-/hero.webp",
@@ -357,10 +357,10 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
         articleType: "product-review",
       }}
       category="lifestyle"
-      title="Exercise for Blood Sugar Control in Type 2 Diabetes: Science-Backed Guide"
+      title="Exercise for Blood Sugar Control in Type 2 Diabetes"
       affiliateCTA={{
         productName: "Metabolic Health Habit Dashboard — Health Secrets",
-        href: "https://healthsecrets.com/products/metabolic-health-habit-dashboard#aff=Ayman_Hathoot",
+        href: "https://healthsecrets.com/products/metabolic-health-habit-dashboard?aff=Ayman_Hathoot",
       }}
       hideStickyCTA={true}
     >
@@ -390,7 +390,7 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
             See the daily habits, the research behind them, and whether Metabolic Health Habit Dashboard — Health Secrets is the right fit before you decide.
           </p>
           <a
-            href={"https://healthsecrets.com/products/metabolic-health-habit-dashboard#aff=Ayman_Hathoot"}
+            href={"https://healthsecrets.com/products/metabolic-health-habit-dashboard?aff=Ayman_Hathoot"}
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             style={{ background: "#fbbf24", color: "#1c1917", fontWeight: 700, fontSize: "1rem", padding: ".9rem 2.25rem", borderRadius: "40px", textDecoration: "none", display: "inline-block", boxShadow: "0 4px 16px rgba(251,191,36,.45)" }}
@@ -500,7 +500,7 @@ const ExerciseForBloodSugarControlInType2DiabetesScienceArticle: React.FC = () =
 export default ExerciseForBloodSugarControlInType2DiabetesScienceArticle;
 
 export const blogMeta: BlogArticleMeta = {
-  title: "Exercise for Blood Sugar Control in Type 2 Diabetes: Science-Backed Guide",
+  title: "Exercise for Blood Sugar Control in Type 2 Diabetes",
   excerpt: "Exercise for blood sugar: how regular movement may support post-meal glucose management, how to begin safely, and how to track habits.",
   readTime: "10 min read",
   image: "/images/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science-/hero.webp",

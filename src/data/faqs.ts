@@ -12,37 +12,37 @@ export interface FAQItem {
 export const berberineFAQs: FAQItem[] = [
   {
     question: "How does berberine compare to metformin for blood sugar control?",
-    answer: "Berberine and metformin both help lower blood sugar, but work through different mechanisms. Berberine activates AMPK (similar to exercise) while metformin reduces glucose production in the liver. Studies show berberine can be as effective as metformin for HbA1c reduction, with fewer gastrointestinal side effects.",
+    answer: "Berberine lowers blood sugar in trials, by about 0.6 to 0.7 HbA1c points on average in people with type 2 diabetes. One small 3-month trial found results similar to metformin. Metformin has much stronger evidence, including large, long trials, so berberine should not be treated as an equal substitute.",
     searchIntent: "comparison",
     difficulty: "high"
   },
   {
     question: "What is the recommended dosage of berberine?",
-    answer: "The typical therapeutic dose of berberine is 500mg taken 2-3 times daily (1,000-1,500mg total daily). For blood sugar control, 500mg three times daily before meals is most effective. Always start with a lower dose and consult your healthcare provider.",
+    answer: "There is no officially recommended dose, because berberine is a supplement and not an approved diabetes treatment. Many trials used 500 mg three times a day for about 3 months. Ask your doctor or pharmacist what is suitable for you.",
     searchIntent: "dosage",
     difficulty: "critical"
   },
   {
     question: "Are there any side effects of berberine?",
-    answer: "Common side effects include gastrointestinal discomfort (diarrhea, constipation, flatulence) in 10-15% of users. These are usually mild and decrease with continued use. Berberine may interact with certain medications, so consult your doctor before starting.",
+    answer: "The most common are nausea, stomach pain, bloating, constipation and diarrhea. Berberine can also interact with many medicines. It should not be used in pregnancy, while breastfeeding, or by infants.",
     searchIntent: "side effects",
     difficulty: "high"
   },
   {
     question: "Can berberine replace metformin completely?",
-    answer: "Berberine can be an effective alternative or complement to metformin, but this should only be decided with your healthcare provider. Some people use berberine as a natural option, while others combine both. Individual response varies based on genetics and health status.",
+    answer: "No one should swap metformin for berberine on their own. Berberine is not an approved replacement, and stopping prescribed treatment can let blood sugar rise. If metformin does not suit you, ask your doctor about other options.",
     searchIntent: "replacement",
     difficulty: "critical"
   },
   {
     question: "How long does it take for berberine to work?",
-    answer: "Berberine typically shows effects within 1-2 weeks, with maximum benefits seen after 8-12 weeks of consistent use. Blood sugar improvements are usually noticeable within the first month, but full metabolic benefits may take longer.",
+    answer: "In trials, fasting glucose began to fall within the first weeks and results were usually measured at about 3 months. Responses vary, and some people see little change.",
     searchIntent: "timeline",
     difficulty: "beginner"
   },
   {
     question: "Is berberine safe for long-term use?",
-    answer: "Berberine appears safe for long-term use when taken at recommended doses. Traditional Chinese medicine has used berberine-containing herbs for thousands of years. Modern studies show good safety profiles, but regular monitoring and medical supervision are recommended.",
+    answer: "We do not know. Most trials lasted around 3 months, so long-term safety is not well studied. Use it only with medical supervision, especially if you take other medicines or have kidney or liver disease.",
     searchIntent: "safety",
     difficulty: "high"
   }

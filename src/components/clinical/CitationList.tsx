@@ -304,7 +304,7 @@ export function CitationList({
       </div>
 
       {import.meta.env.DEV && (
-        <p className="mt-6 text-xs text-gray-400 leading-relaxed">
+        <p className="mt-6 text-xs text-gray-500 leading-relaxed">
           Citation status managed via the ThriveHealth360 /cite-audit → /cite-clean workflow.
           Do not publish until all entries show ✅ VERIFIED, ✅ BRIDGED, or ✅ CONFIRMED.
         </p>

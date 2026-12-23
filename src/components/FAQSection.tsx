@@ -105,11 +105,6 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
                         Important
                       </span>
                     )}
-                    {faq.searchIntent && (
-                      <span className="bg-gray-200 text-gray-700 px-2 py-1 rounded">
-                        {faq.searchIntent}
-                      </span>
-                    )}
                   </div>
                 </div>
 

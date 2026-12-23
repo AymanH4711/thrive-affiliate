@@ -21,7 +21,7 @@ export const PrediabetesMonitoringPage: React.FC = () => {
             The Prediabetes Monitoring & Tracking Blueprint
           </h1>
           <p className="text-teal-100 text-base md:text-lg mt-3 max-w-2xl leading-relaxed">
-            Track the right metabolic markers, spot trends early, and deploy proactive lifestyle interventions to restore insulin sensitivity.
+            Track the right metabolic markers, spot trends early, and make steady lifestyle changes.
           </p>
         </div>
 

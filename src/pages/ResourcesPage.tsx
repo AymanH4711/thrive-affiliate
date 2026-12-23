@@ -13,7 +13,7 @@ export const ResourcesPage: React.FC = () => {
     },
     {
       title: "Evidence-Based Nutritional Guides",
-      description: "Deep-dive frameworks designed to target and restore insulin sensitivity naturally.",
+      description: "Deep-dive frameworks to help you support insulin sensitivity with everyday habits.",
       items: [
         { name: "Glycemic Index Deep-Dive Planners", desc: "Comprehensive companion maps for structuring low-glycemic, high-satiety meals." },
         { name: "The Metabolic Improvement Blueprint", desc: "Our signature step-by-step curriculum for managing chronic insulin spikes." }

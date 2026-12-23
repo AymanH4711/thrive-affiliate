@@ -149,7 +149,7 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact ThriveHealth360 | Editorial & Content Enquiries"
-        description="Have questions about our prediabetes content? Contact our editorial team. We typically respond within 2 business days. For medical concerns, always consult a qualified healthcare provider."
+        description="Questions about our content? Contact the editorial team. We usually reply within 2 business days. For medical concerns, see a doctor."
         keywords="contact thrive health, diabetes support, prediabetes help, health guide contact"
         image="/images/og-default.png"
         url="/contact"
@@ -204,7 +204,7 @@ export default function ContactPage() {
                   <h3 className="font-bold text-gray-900">Support Hours</h3>
                   <p className="text-sm text-gray-600">Mon – Fri: 9:00 AM – 5:00 PM GMT</p>
                   <p className="text-sm text-gray-500 text-xs mt-1">(approx. 4 AM–12 PM EST · 7 PM–3 AM AEST)</p>
-                  <p className="text-sm text-gray-400 italic mt-1">Closed weekends & public holidays. We aim to reply within 2 business days.</p>
+                  <p className="text-sm text-gray-500 italic mt-1">Closed weekends & public holidays. We aim to reply within 2 business days.</p>
                 </div>
               </div>
 
@@ -230,7 +230,7 @@ export default function ContactPage() {
                 <ol className="space-y-4">
                   {RESPONSE_STEPS.map(({ step, title, desc }) => (
                     <li key={step} className="flex gap-4">
-                      <span className="text-2xl font-black text-emerald-100 leading-none select-none">{step}</span>
+                      <span className="text-2xl font-black text-emerald-700 leading-none select-none">{step}</span>
                       <div>
                         <p className="font-semibold text-gray-800 text-sm">{title}</p>
                         <p className="text-xs text-gray-500 mt-0.5">{desc}</p>
@@ -275,10 +275,12 @@ export default function ContactPage() {
 
               <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-1">Full Name</label>
+                  <label htmlFor="contact-name" className="block text-sm font-bold text-gray-700 mb-1">Full Name</label>
                   <input
                     type="text"
+                    id="contact-name"
                     name="name"
+                    autoComplete="name"
                     value={formData.name}
                     onChange={handleChange}
                     required
@@ -288,10 +290,12 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-1">Email Address</label>
+                  <label htmlFor="contact-email" className="block text-sm font-bold text-gray-700 mb-1">Email Address</label>
                   <input
                     type="email"
+                    id="contact-email"
                     name="email"
+                    autoComplete="email"
                     value={formData.email}
                     onChange={handleChange}
                     required
@@ -301,9 +305,10 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-1">Subject</label>
+                  <label htmlFor="contact-subject" className="block text-sm font-bold text-gray-700 mb-1">Subject</label>
                   <input
                     type="text"
+                    id="contact-subject"
                     name="subject"
                     value={formData.subject}
                     onChange={handleChange}
@@ -313,8 +318,9 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-bold text-gray-700 mb-1">Message</label>
+                  <label htmlFor="contact-message" className="block text-sm font-bold text-gray-700 mb-1">Message</label>
                   <textarea
+                    id="contact-message"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
@@ -362,12 +368,12 @@ export default function ContactPage() {
               </form>
 
               {/* Trust Signals */}
-              <div className="mt-6 flex flex-col items-center gap-2 text-gray-400 text-xs text-center">
+              <div className="mt-6 flex flex-col items-center gap-2 text-gray-500 text-xs text-center">
                 <div className="flex items-center gap-2 uppercase tracking-widest">
                   <ShieldCheck className="w-3 h-3" />
                   Messages delivered via EmailJS (third-party processor)
                 </div>
-                <p className="text-gray-400">We do not sell or share your personal information.{' '}
+                <p className="text-gray-500">We do not sell or share your personal information.{' '}
                   <Link to="/privacy" className="underline hover:text-gray-600">Privacy Policy</Link>
                 </p>
               </div>

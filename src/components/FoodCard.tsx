@@ -113,7 +113,7 @@ const getGLLabel = (gl: number | string): string => {
     : gl;
   
   if (isNaN(glValue)) return 'N/A';
-  if (glValue === 0) return '✅ Zero Impact';
+  if (glValue === 0) return '✅ Very Low Impact';
   if (glValue <= 5) return '✅ Very Low';
   if (glValue <= 10) return '⚠️ Moderate';
   return '🔴 Higher Impact';
@@ -148,18 +148,18 @@ export const FoodCard: React.FC<FoodCardProps> = ({
       data-food-card={food.id}
     >
       {/* HEADER: Icon, Name, Badge */}
-      <div className="flex items-start gap-3 mb-4">
+      <div className="flex flex-wrap sm:flex-nowrap items-start gap-3 mb-4">
         {IconComponent && (
           <IconComponent className="w-8 h-8 text-emerald-600 flex-shrink-0 mt-1" />
         )}
         
-        <div className="flex-grow">
+        <div className="grow basis-2/3 sm:basis-0 min-w-0">
           <h3 className="text-xl font-bold text-gray-900">{food.name}</h3>
           <p className="text-sm text-gray-600">{food.subtext}</p>
         </div>
 
         {/* Badge */}
-        <span className="ml-auto bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap flex-shrink-0">
+        <span className="sm:ml-auto bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full text-center">
           {food.badge}
         </span>
       </div>

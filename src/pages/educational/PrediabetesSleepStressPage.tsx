@@ -60,7 +60,7 @@ export default function PrediabetesSleepStressPage() {
               <div className="flex items-start gap-3">
                 <Activity className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h3>
+                  <h2 className="font-bold text-sm text-amber-900 mb-1">⚠️ Medical Disclaimer</h2>
                   <p className="text-xs text-amber-800 leading-relaxed font-semibold">
                     The information on this page is for <strong>educational purposes only</strong> and does not constitute medical advice. These statements have not been evaluated by the U.S. Food and Drug Administration (FDA). No strategy or recommendation here is intended to diagnose, treat, cure, or prevent any disease. Sleep disorders, chronic stress, and prediabetes are serious health conditions — always consult a qualified healthcare provider before making significant changes to your health routine, especially if you are taking medications or have other medical conditions. Individual results may vary.
                   </p>
@@ -77,7 +77,7 @@ export default function PrediabetesSleepStressPage() {
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <Link to="/prediabetes-diet" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-indigo-600 text-sm">Diet</span>
@@ -87,7 +87,7 @@ export default function PrediabetesSleepStressPage() {
               
               {/* Exercise */}
               <Link to="/prediabetes-exercise" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-indigo-600 text-sm">Exercise</span>
@@ -97,7 +97,7 @@ export default function PrediabetesSleepStressPage() {
               
               {/* Monitoring */}
               <Link to="/glucose-monitoring-tools" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
                 <span className="font-semibold text-gray-600 hover:text-indigo-600 text-sm">Monitor</span>
               </Link>
               
@@ -105,7 +105,7 @@ export default function PrediabetesSleepStressPage() {
               
               {/* Supplements */}
               <Link to="/natural-blood-sugar" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
                 <span className="font-semibold text-gray-600 hover:text-indigo-600 text-sm">Supplements</span>
               </Link>
 
@@ -186,7 +186,7 @@ export default function PrediabetesSleepStressPage() {
 
             <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
               <p className="text-blue-900 font-semibold">
-                <strong>📊 The Science:</strong> The American Diabetes Association's 2025 Standards of Care explicitly identifies sleep management as a crucial component of prediabetes care. Research shows both insufficient sleep (&lt;6 hrs) and excessive sleep (&gt;9 hrs) can increase the risk of developing type 2 diabetes by up to 50%. Stress management interventions have also demonstrated significant reductions in HbA1c in clinical trials — making these lifestyle factors meaningful additions to diet and exercise.
+                <strong>📊 The Science:</strong> The American Diabetes Association's 2025 Standards of Care explicitly identifies sleep management as a crucial component of prediabetes care. Research shows both insufficient sleep (&lt;6 hrs) and excessive sleep (&gt;9 hrs) are linked with a higher risk of type 2 diabetes. Managing stress can also make healthy habits easier to keep up, alongside diet and exercise.
               </p>
             </div>
           </div>
@@ -207,7 +207,7 @@ export default function PrediabetesSleepStressPage() {
                   <div className="flex-1">
                     <h3 className="font-bold text-gray-900 mb-2">Target: 7–9 Hours Nightly</h3>
                     <p className="text-gray-700 mb-3">
-                      This is the evidence-backed sweet spot for insulin sensitivity. The ADA's 2025 Standards of Care advises aiming for approximately 7 hours nightly. Less than 6 hours significantly impairs glucose control — a 2024 NIH-funded study found that restricting sleep to 6.2 hours or less increased insulin resistance by nearly 15%. Sleeping more than 9 hours is also associated with increased diabetes risk and can indicate poor-quality sleep.
+                      Most adults do well with this amount. The ADA's 2025 Standards of Care advises aiming for approximately 7 hours nightly. Short sleep can affect glucose control: in a randomized trial in women, sleeping about 6 hours a night for six weeks reduced insulin sensitivity (Zuraikat et al., Diabetes Care 2024). Sleeping more than 9 hours is also associated with increased diabetes risk and can indicate poor-quality sleep.
                     </p>
                     <p className="text-sm text-gray-600"><strong>Action:</strong> Set a consistent bedtime and wake time, even on weekends.</p>
                   </div>
@@ -399,7 +399,7 @@ export default function PrediabetesSleepStressPage() {
                 { label: 'Sleep Duration & Quality', detail: 'Track nightly hours with a journal or wearable. Aim for 7–9 hours consistently. Note how you feel each morning (rested vs. groggy).' },
                 { label: 'Perceived Stress (weekly)', detail: 'Rate your weekly stress 1–10. Scores above 6 correlate with higher cortisol. Use the rating to trigger proactive stress relief.' },
                 { label: 'Resting Heart Rate', detail: 'A gradually decreasing resting heart rate indicates improving cardiovascular fitness and stress resilience.' },
-                { label: 'Energy & Mood', detail: 'Improved energy, fewer afternoon crashes, and a more positive mood are early signs that cortisol is normalizing and glucose is stabilizing.' },
+                { label: 'Energy & Mood', detail: 'Improved energy, fewer afternoon crashes, and a more positive mood are worth noting, although they do not measure blood sugar.' },
               ].map((marker, i) => (
                 <div key={i} className="flex items-start gap-4 p-5 bg-indigo-50 border border-indigo-200 rounded-xl">
                   <CheckCircle2 className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-1" />

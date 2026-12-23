@@ -25,7 +25,7 @@ export default function NaturalBloodSugar() {
         image="/images/og-default.png"
         url="/natural-blood-sugar"
       />
-      <main className="min-h-screen bg-white font-sans text-gray-800">
+      <div className="min-h-screen bg-white font-sans text-gray-800">
         
         {/* HERO SECTION */}
         <section className="bg-gradient-to-br from-rose-900 to-rose-800 text-white py-14 lg:py-20 overflow-hidden relative">
@@ -141,7 +141,7 @@ export default function NaturalBloodSugar() {
             <div className="flex items-center justify-center gap-4 flex-wrap">
               {/* Diet */}
               <Link to="/prediabetes-diet" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-rose-600 text-sm">Diet</span>
@@ -151,7 +151,7 @@ export default function NaturalBloodSugar() {
               
               {/* Exercise */}
               <Link to="/prediabetes-exercise" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-rose-600 text-sm">Exercise</span>
@@ -161,7 +161,7 @@ export default function NaturalBloodSugar() {
               
               {/* Monitoring */}
               <Link to="/glucose-monitoring-tools" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">
                   <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <span className="font-semibold text-gray-600 hover:text-rose-600 text-sm">Monitor</span>
@@ -179,7 +179,7 @@ export default function NaturalBloodSugar() {
               
               {/* Sleep & Stress */}
               <Link to="/prediabetes-sleep-stress" className="flex items-center gap-4 hover:opacity-80 transition">
-                <div className="w-10 h-10 bg-gray-400 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
+                <div className="w-10 h-10 bg-gray-600 text-white rounded-full flex items-center justify-center font-bold text-sm">5</div>
                 <span className="font-semibold text-gray-600 hover:text-rose-600 text-sm">Sleep & Stress</span>
               </Link>
             </div>
@@ -190,7 +190,7 @@ export default function NaturalBloodSugar() {
         <nav aria-label="Page sections" className="sticky top-0 z-20 bg-rose-50 border-b border-rose-100 shadow-sm">
           <div className="container mx-auto px-4 overflow-x-auto">
             <div className="flex space-x-6 py-4 text-sm font-semibold text-rose-800 whitespace-nowrap">
-              <button onClick={() => scrollToSection('herbs')} className="hover:text-rose-600">Herbs That Work</button>
+              <button onClick={() => scrollToSection('herbs')} className="hover:text-rose-600">Herbs Studied</button>
               <button onClick={() => scrollToSection('foods')} className="hover:text-rose-600">Foods to Eat</button>
               <button onClick={() => scrollToSection('supplements')} className="hover:text-rose-600">Supplements</button>
               <button onClick={() => scrollToSection('lifestyle')} className="hover:text-rose-600">Lifestyle Tips</button>
@@ -203,7 +203,7 @@ export default function NaturalBloodSugar() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Herbs That May Support Blood Sugar Control</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              These time-tested herbs have modern clinical evidence for glucose control. Use as teas, extracts, or supplements.
+              These herbs have been studied for blood sugar, but the US National Institutes of Health says there is no reliable evidence that herbal supplements control diabetes. Talk to your doctor before using one, especially if you take medicine.
             </p>
             
             <div className="space-y-6">
@@ -286,7 +286,7 @@ export default function NaturalBloodSugar() {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Evidence-Based Supplements</h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              These supplements have strong clinical evidence for blood sugar support. Start with one and monitor.
+              These supplements have been studied for blood sugar, with mixed results. The amounts shown are those used in studies, not a recommendation. Ask your doctor or pharmacist before starting one.
             </p>
             
             <div className="space-y-8">
@@ -294,7 +294,7 @@ export default function NaturalBloodSugar() {
                 {
                   name: 'Alpha-Lipoic Acid (ALA)',
                   dose: '600–1200mg/day',
-                  evidence: 'Significantly improves insulin resistance (HOMA-IR) and reduces fasting blood sugar; benefits on HbA1c are more modest and dose/duration dependent'
+                  evidence: 'Results are mixed, and most research is in people with diabetic nerve pain'
                 },
                 {
                   name: 'Chromium Picolinate',
@@ -309,7 +309,7 @@ export default function NaturalBloodSugar() {
                 {
                   name: 'Vitamin D',
                   dose: '2000–4000 IU/day',
-                  evidence: 'Supplementation may improve beta-cell function and insulin sensitivity in deficient individuals; test your levels before supplementing'
+                  evidence: 'Supplementation may improve beta-cell function and insulin sensitivity in deficient individuals; ask your doctor to test your level first, and whether this amount is right for you'
                 },
               ].map((supp, i) => (
                 <div key={i} className="bg-gradient-to-r from-rose-50 to-pink-50 border border-rose-200 rounded-xl p-6">
@@ -317,7 +317,7 @@ export default function NaturalBloodSugar() {
                     <Pill className="w-8 h-8 text-rose-600 flex-shrink-0" aria-hidden="true" />
                     <div className="flex-1">
                       <h3 className="font-bold text-lg text-gray-900 mb-1">{supp.name}</h3>
-                      <p className="text-sm text-gray-600 mb-2">Dose: {supp.dose}</p>
+                      <p className="text-sm text-gray-600 mb-2">Amount used in studies: {supp.dose}</p>
                       <p className="text-gray-700">{supp.evidence}</p>
                     </div>
                   </div>
@@ -398,8 +398,7 @@ export default function NaturalBloodSugar() {
               <ArrowRight className="w-5 h-5" aria-hidden="true" />
             </Link>
             <p className="mt-4 text-xs text-gray-500 italic">
-              * Some product links are affiliate links. We may earn a commission at no extra cost to you.{' '}
-              <a href="#affiliate-disclosure" className="underline hover:text-gray-700">See full disclosure below.</a>
+              This page has no product links. Some other pages on this site do.
             </p>
           </div>
         </section>
@@ -413,7 +412,7 @@ export default function NaturalBloodSugar() {
                 <div>
                   <p className="font-bold text-sm text-blue-900 mb-1">Affiliate Disclosure</p>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    <strong>Transparency notice:</strong> This page contains affiliate links. ThriveHealth360 may earn a commission if you purchase through these links, at <strong>no additional cost to you</strong>. This financial relationship doesn't determine which products we cover or how we describe them — our assessments are based on evidence quality, third-party testing, and ingredient transparency; however, you should conduct your own research and consult a qualified healthcare professional before purchasing any supplement. This disclosure is provided in accordance with the FTC's guidelines on endorsements and testimonials (16 CFR §255).
+                    <strong>Transparency notice:</strong> This page has no product links, but other pages on this site contain affiliate links. ThriveHealth360 may earn a commission if you purchase through those links, at <strong>no additional cost to you</strong>. This financial relationship doesn't determine which products we cover or how we describe them — our assessments are based on evidence quality, third-party testing, and ingredient transparency; however, you should conduct your own research and consult a qualified healthcare professional before purchasing any supplement. This disclosure is provided in accordance with the FTC's guidelines on endorsements and testimonials (16 CFR §255).
                   </p>
                 </div>
               </div>
@@ -421,7 +420,7 @@ export default function NaturalBloodSugar() {
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

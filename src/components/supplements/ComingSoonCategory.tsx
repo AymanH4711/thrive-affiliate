@@ -42,7 +42,7 @@ export default function ComingSoonCategory({ categoryId, name, shortName, descri
         url={url}
         schemaType="WebPage"
       />
-      <main className="min-h-screen bg-gray-50 font-sans text-gray-800">
+      <div className="min-h-screen bg-gray-50 font-sans text-gray-800">
         <section className={`bg-gradient-to-br ${colors.bgGradient} text-white pt-24 pb-16`}>
           <div className="container mx-auto px-4 text-center max-w-4xl">
             <Link to="/supplements" className="inline-flex items-center text-white/70 hover:text-white mb-6 transition">
@@ -99,7 +99,7 @@ export default function ComingSoonCategory({ categoryId, name, shortName, descri
             Browse Available Categories <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
-      </main>
+      </div>
     </>
   );
 }
