@@ -4,7 +4,7 @@
 // No product-specific affiliate CTA is currently attached to this article.
 
 import React, { useState } from 'react';
-import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { submitLeadMagnet } from '@/api/leadMagnet';
 import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -70,14 +70,12 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
     const name = (form.elements.namedItem('name') as HTMLInputElement).value.trim();
 
     try {
-      // Start the file immediately; lead capture and email delivery are best-effort.
-      triggerDownload('7-day-blood-sugar-reset.pdf');
-
       const { subscribed, emailed } = await submitLeadMagnet({
         email,
         name,
         resourceName: '7-Day Blood Sugar Reset Guide',
         source: 'blog-insulin-sensitivity-faq-2026',
+        downloadFilename: '7-day-blood-sugar-reset.pdf',
       });
 
       if (subscribed || emailed) {

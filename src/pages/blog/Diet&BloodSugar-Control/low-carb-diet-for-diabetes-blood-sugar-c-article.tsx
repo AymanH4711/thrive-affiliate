@@ -36,7 +36,7 @@ import { RiskCallout } from "@/components/clinical/RiskCallout";
 import { MedicalDisclaimer } from "@/components/clinical/MedicalDisclaimer";
 import { FAQSection } from "@/components/FAQSection";
 import { useSiloLinks } from "@/utils/siloLinker";
-import { submitLeadMagnet, triggerDownload } from "@/api/leadMagnet";
+import { submitLeadMagnet } from "@/api/leadMagnet";
 
 interface SectionImage {
   path: string;
@@ -436,14 +436,12 @@ const LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle: React.FC = () =
     const name = (form.elements.namedItem("name") as HTMLInputElement).value.trim();
 
     try {
-      // Start the file immediately; lead capture and email delivery are best-effort.
-      triggerDownload('7-day-blood-sugar-reset.pdf');
-
       const { subscribed, emailed } = await submitLeadMagnet({
         email,
         name,
         resourceName: "7-Day Blood Sugar Reset Guide",
         source: "blog-low-carb-diet-diabetes",
+        downloadFilename: "7-day-blood-sugar-reset.pdf",
       });
 
       if (subscribed || emailed) {

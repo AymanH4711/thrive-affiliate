@@ -7,6 +7,12 @@ interface LeadMagnetInput {
   name: string;
   resourceName: string;
   source: string;
+  /**
+   * File under /downloads/ to deliver. It starts only after the security check
+   * ends (passed, skipped or failed): browser and download-manager windows
+   * would otherwise open on top of the check and block it.
+   */
+  downloadFilename?: string;
 }
 
 /**
@@ -67,7 +73,13 @@ async function sendLeadMagnetEmailFallback(
   }
 }
 
-export async function submitLeadMagnet({ email, name, resourceName, source }: LeadMagnetInput) {
+export async function submitLeadMagnet({
+  email,
+  name,
+  resourceName,
+  source,
+  downloadFilename,
+}: LeadMagnetInput) {
   let turnstileToken: string | null = null;
   let securityCheckFailed = false;
 
@@ -79,6 +91,9 @@ export async function submitLeadMagnet({ email, name, resourceName, source }: Le
     securityCheckFailed = true;
     console.warn('Turnstile challenge could not be completed:', error);
   }
+
+  // Always deliver the file, whatever happened to the security check.
+  if (downloadFilename) triggerDownload(downloadFilename);
 
   const subResult = await subscribeToNewsletter(
     email,

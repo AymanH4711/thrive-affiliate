@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { submitLeadMagnet } from '@/api/leadMagnet';
 import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -86,14 +86,12 @@ const BerberineVsMetformin: React.FC = () => {
     const name = (form.elements.namedItem('name') as HTMLInputElement).value.trim();
 
     try {
-      // Start the file immediately; lead capture and email delivery are best-effort.
-      triggerDownload('7-day-blood-sugar-reset.pdf');
-
       const { subscribed, emailed } = await submitLeadMagnet({
         email,
         name,
         resourceName: '7-Day Blood Sugar Reset Guide',
         source: 'blog-berberine-vs-metformin',
+        downloadFilename: '7-day-blood-sugar-reset.pdf',
       });
 
       if (subscribed || emailed) {

@@ -9,7 +9,7 @@ import {
 
 import { SEO } from '@/components/seo/SEO';
 
-import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { submitLeadMagnet } from '@/api/leadMagnet';
 
 // ── Lead Magnet ───────────────────────────────────────────────────────────────
 const LeadMagnet: React.FC = () => {
@@ -17,23 +17,23 @@ const LeadMagnet: React.FC = () => {
   const [name, setName]             = useState('');
   const [isSubscribed, setIsSubscribed] = useState(false);
   const [isSending, setIsSending]   = useState(false);
+  const [emailFailed, setEmailFailed] = useState(false);
 
   const handleDownload = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSending(true);
 
     try {
-      // Deliver the free guide immediately; lead capture and email are best-effort.
-      triggerDownload('MetabolicReset_FullBook.pdf');
-
       const { subscribed, emailed } = await submitLeadMagnet({
         email,
         name,
         resourceName: 'The Complete 12-Week Metabolic Reset Protocol',
         source: 'homepage-full-book',
+        downloadFilename: 'MetabolicReset_FullBook.pdf',
       });
 
       setIsSubscribed(true);
+      setEmailFailed(!emailed);
 
       if (!subscribed && !emailed) {
         console.warn('Full-book lead was not saved and the email was not sent.');
@@ -114,6 +114,11 @@ const LeadMagnet: React.FC = () => {
               <p className="text-gray-600 mb-6 text-sm">
                 Your guide is downloading now — check your downloads folder.
               </p>
+              {emailFailed && (
+                <p role="status" className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 mb-4">
+                  We could not email you a copy, so please keep the downloaded file.
+                </p>
+              )}
               <p className="text-xs text-gray-500 leading-relaxed">
                 Didn't start automatically? <a href="/downloads/MetabolicReset_FullBook.pdf" download className="underline hover:text-gray-600">Click here to download it directly</a>.
               </p>

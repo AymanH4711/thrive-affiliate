@@ -39,7 +39,7 @@
 //   /images/blog/low-carb-restaurant-dining-for-diabetes-evidence-based-dieta/precautions.webp
 
 import React, { useState } from "react";
-import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { submitLeadMagnet } from '@/api/leadMagnet';
 import { Link } from 'react-router-dom'; // Ensure this is imported for the privacy link
 import {
   ArrowLeft,
@@ -415,14 +415,12 @@ const LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle: React.FC = () =
     const name = (form.elements.namedItem("name") as HTMLInputElement).value.trim();
 
     try {
-      // Start the file immediately; lead capture and email delivery are best-effort.
-      triggerDownload('7-day-blood-sugar-reset.pdf');
-
       const { subscribed, emailed } = await submitLeadMagnet({
         email,
         name,
         resourceName: "7-Day Blood Sugar Reset Guide",
         source: "blog-low-carb-restaurant-dining",
+        downloadFilename: "7-day-blood-sugar-reset.pdf",
       });
 
       if (subscribed || emailed) {

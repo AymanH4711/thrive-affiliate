@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { X, Download, Mail, FileText } from 'lucide-react';
-import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { submitLeadMagnet } from '@/api/leadMagnet';
 import { suggestEmailCorrection } from '@/utils/emailTypos';
 
 interface DownloadModalProps {
@@ -53,20 +53,15 @@ export const DownloadModal = ({
     setDeliveryWarning('');
 
     try {
-      // The guide is free: start the download immediately and never make it wait
-      // for EmailJS or Brevo. Those services are best-effort lead capture.
-      // On a retry the file is already downloaded, so do not download it twice.
-      if (!downloadStarted) {
-        triggerDownload(resourceFilename);
-        setDownloadStarted(true);
-      }
-
       const { subscribed, emailed, code } = await submitLeadMagnet({
         email,
         name,
         resourceName,
         source: subscribeSource,
+        // On a retry the file is already downloaded, so do not download it twice.
+        downloadFilename: downloadStarted ? undefined : resourceFilename,
       });
+      setDownloadStarted(true);
 
       setEmailSent(emailed);
 

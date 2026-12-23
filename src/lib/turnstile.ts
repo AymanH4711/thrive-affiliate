@@ -151,7 +151,7 @@ function createChallengeOverlay(action: string, onSkip: () => void) {
   card.style.textAlign = 'center';
 
   const title = document.createElement('p');
-  title.textContent = isGuide ? 'One more step to get your email' : 'One more step to send your message';
+  title.textContent = isGuide ? 'One more step to get your guide' : 'One more step to send your message';
   title.style.margin = '0 0 0.35rem';
   title.style.fontWeight = '700';
   title.style.color = '#0f172a';
@@ -159,7 +159,7 @@ function createChallengeOverlay(action: string, onSkip: () => void) {
 
   const description = document.createElement('p');
   description.textContent = isGuide
-    ? 'Your download has started. Please complete this check so we can also email you the guide.'
+    ? 'Please complete this check. Your download will then start, and we will email you the guide.'
     : 'Please complete this check so we can send your message.';
   description.style.margin = '0 0 0.9rem';
   description.style.color = '#475569';
@@ -174,7 +174,7 @@ function createChallengeOverlay(action: string, onSkip: () => void) {
   // The box covers the page, so there must always be a way out of it.
   const skip = document.createElement('button');
   skip.type = 'button';
-  skip.textContent = isGuide ? 'Skip, I do not need the email' : 'Cancel';
+  skip.textContent = isGuide ? 'Skip the email, just download' : 'Cancel';
   skip.style.marginTop = '0.9rem';
   skip.style.padding = '0.5rem';
   skip.style.fontSize = '0.85rem';
