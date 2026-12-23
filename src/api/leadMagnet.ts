@@ -69,12 +69,14 @@ async function sendLeadMagnetEmailFallback(
 
 export async function submitLeadMagnet({ email, name, resourceName, source }: LeadMagnetInput) {
   let turnstileToken: string | null = null;
+  let securityCheckFailed = false;
 
   try {
     turnstileToken = await getTurnstileToken('lead_magnet');
   } catch (error) {
     // The download must still work. The server will reject the lead capture if
     // it has Turnstile enforcement enabled, so we surface a warning below.
+    securityCheckFailed = true;
     console.warn('Turnstile challenge could not be completed:', error);
   }
 
@@ -111,7 +113,13 @@ export async function submitLeadMagnet({ email, name, resourceName, source }: Le
     emailed,
   });
 
-  return { subscribed, emailed };
+  const code = subscribed
+    ? undefined
+    : securityCheckFailed
+      ? 'S-browser'
+      : subResult.code;
+
+  return { subscribed, emailed, code };
 }
 
 export function triggerDownload(filename: string) {

@@ -35,6 +35,7 @@ export const DownloadModal = ({
   const [submitted, setSubmitted] = useState(false);
   const [emailSent, setEmailSent] = useState(false);
   const [deliveryWarning, setDeliveryWarning] = useState('');
+  const [downloadStarted, setDownloadStarted] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -44,9 +45,13 @@ export const DownloadModal = ({
     try {
       // The guide is free: start the download immediately and never make it wait
       // for EmailJS or Brevo. Those services are best-effort lead capture.
-      triggerDownload(resourceFilename);
+      // On a retry the file is already downloaded, so do not download it twice.
+      if (!downloadStarted) {
+        triggerDownload(resourceFilename);
+        setDownloadStarted(true);
+      }
 
-      const { subscribed, emailed } = await submitLeadMagnet({
+      const { subscribed, emailed, code } = await submitLeadMagnet({
         email,
         name,
         resourceName,
@@ -55,15 +60,28 @@ export const DownloadModal = ({
 
       setEmailSent(emailed);
 
+      const codeNote = code ? ` (code ${code})` : '';
+
       if (!subscribed && !emailed) {
+        // Keep the form open so the visitor can read the message and retry.
         setDeliveryWarning(
-          'Your download has started, but we could not save your details or send the email. Please try again later.'
+          code?.startsWith('S-')
+            ? `Your download has started, but the security check did not finish, so we could not email you the guide. Please press the button again.${codeNote}`
+            : `Your download has started, but we could not save your details or send the email. Please try again.${codeNote}`
         );
+        return;
       }
 
       setSubmitted(true);
 
-      // Close modal after 2 seconds
+      if (!subscribed) {
+        setDeliveryWarning(
+          `We could not add you to our email list, so you will only receive this guide.${codeNote}`
+        );
+        return;
+      }
+
+      // Close after 6 seconds: long enough to read the confirmation.
       setTimeout(() => {
         onClose();
         setEmail('');
@@ -71,7 +89,8 @@ export const DownloadModal = ({
         setSubmitted(false);
         setEmailSent(false);
         setDeliveryWarning('');
-      }, 2000);
+        setDownloadStarted(false);
+      }, 6000);
     } catch (error) {
       console.error('Error submitting lead magnet:', error);
       setDeliveryWarning(
@@ -106,7 +125,7 @@ export const DownloadModal = ({
               <p className="text-gray-600 mb-6">{description}</p>
 
               {deliveryWarning && (
-                <div className="mb-4 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                <div role="alert" className="mb-4 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
                   {deliveryWarning}
                 </div>
               )}
@@ -165,7 +184,7 @@ export const DownloadModal = ({
                   className="w-full bg-emerald-600 text-white py-3 rounded-lg hover:bg-emerald-700 transition font-semibold flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   <Download size={18} />
-                  {isLoading ? 'Preparing...' : 'Download Guide'}
+                  {isLoading ? 'Preparing...' : downloadStarted ? 'Try Again' : 'Download Guide'}
                 </button>
 
                 {/* Privacy Note */}

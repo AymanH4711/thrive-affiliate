@@ -10,6 +10,8 @@ export interface SubscribeResult {
   success: boolean;
   message: string;
   emailed: boolean;
+  /** Which step failed, e.g. S-server (security check) or B-401 (Brevo). */
+  code?: string;
   /** False means the server's EmailJS configuration is incomplete. */
   emailConfigured?: boolean;
   /** True means the browser should use its legacy EmailJS fallback. */
@@ -36,7 +38,7 @@ export async function subscribeToNewsletter(
         resourceName,
         turnstileToken: turnstileToken || undefined,
       }),
-      signal: AbortSignal.timeout(15000),
+      signal: AbortSignal.timeout(30000),
     });
 
     const data = await response.json().catch(() => ({}));
@@ -45,6 +47,7 @@ export async function subscribeToNewsletter(
       return {
         success: false,
         message: data.message || 'Subscription failed. Please try again.',
+        code: typeof data.code === 'string' ? data.code : `H-${response.status}`,
         emailed: data.emailed === true,
         emailConfigured:
           typeof data.emailConfigured === 'boolean' ? data.emailConfigured : undefined,
@@ -71,6 +74,7 @@ export async function subscribeToNewsletter(
     return {
       success: false,
       message: 'Subscription failed. Please try again.',
+      code: 'N-network',
       emailed: false,
     };
   }

@@ -228,6 +228,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         {
           success: false,
           message: 'Security check failed. Please refresh the page and try again.',
+          code: 'S-server',
         },
         403
       );
@@ -266,11 +267,14 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     });
 
   let brevoSuccess = false;
+  // Short code shown to the visitor so a failure can be traced without logs.
+  let brevoCode = 'B-error';
   let brevoMessage = 'Subscription failed. Please try again.';
 
   if (!apiKey) {
     console.error('subscribe function: BREVO_API_KEY is not set');
     brevoMessage = 'Subscription service is not configured';
+    brevoCode = 'B-config';
   } else {
     try {
       // First attempt: full attribution + configured list.
@@ -307,6 +311,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         brevoMessage = 'Successfully subscribed!';
       } else {
         const thirdError = await response.text();
+        brevoCode = `B-${response.status}`;
         console.error(
           'Brevo subscribe error (no list):',
           response.status,
@@ -333,6 +338,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
       {
         success: false,
         message: brevoMessage,
+        code: brevoCode,
         emailed: emailResult.sent,
         emailConfigured: emailResult.configured,
         emailClientFallback: emailResult.clientFallback,
