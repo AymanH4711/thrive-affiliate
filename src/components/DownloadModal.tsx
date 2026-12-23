@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { X, Download, Mail, FileText } from 'lucide-react';
 import { submitLeadMagnet, triggerDownload } from '@/api/leadMagnet';
+import { suggestEmailCorrection } from '@/utils/emailTypos';
 
 interface DownloadModalProps {
   isOpen: boolean;
@@ -36,9 +37,18 @@ export const DownloadModal = ({
   const [emailSent, setEmailSent] = useState(false);
   const [deliveryWarning, setDeliveryWarning] = useState('');
   const [downloadStarted, setDownloadStarted] = useState(false);
+  const [typoShownFor, setTypoShownFor] = useState('');
+  const suggestedEmail = suggestEmailCorrection(email);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    // Ask once about a likely typo; pressing the button again keeps the address.
+    if (suggestedEmail && typoShownFor !== email) {
+      setTypoShownFor(email);
+      return;
+    }
+
     setIsLoading(true);
     setDeliveryWarning('');
 
@@ -176,6 +186,20 @@ export const DownloadModal = ({
                     />
                   </div>
                 </div>
+
+                {suggestedEmail && typoShownFor === email && (
+                  <div role="alert" className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                    Did you mean <strong>{suggestedEmail}</strong>?{' '}
+                    <button
+                      type="button"
+                      onClick={() => setEmail(suggestedEmail)}
+                      className="font-semibold underline"
+                    >
+                      Use this address
+                    </button>
+                    . If yours is correct, press the button below again.
+                  </div>
+                )}
 
                 {/* Submit Button */}
                 <button

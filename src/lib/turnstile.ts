@@ -116,8 +116,17 @@ function loadTurnstile(): Promise<TurnstileApi> {
   return scriptPromise;
 }
 
-function createChallengeOverlay() {
+// Time for the check to load and run by itself, and time for a visitor to
+// answer once the box is on screen.
+const AUTOMATIC_TIMEOUT_MS = 20000;
+const INTERACTIVE_TIMEOUT_MS = 120000;
+
+function createChallengeOverlay(action: string, onSkip: () => void) {
+  const isGuide = action === 'lead_magnet';
   const overlay = document.createElement('div');
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-label', 'Security check');
   overlay.setAttribute('data-thrive-turnstile', 'overlay');
   overlay.style.position = 'fixed';
   overlay.style.inset = '0';
@@ -142,17 +151,19 @@ function createChallengeOverlay() {
   card.style.textAlign = 'center';
 
   const title = document.createElement('p');
-  title.textContent = 'Quick security check';
+  title.textContent = isGuide ? 'One more step to get your email' : 'One more step to send your message';
   title.style.margin = '0 0 0.35rem';
   title.style.fontWeight = '700';
   title.style.color = '#0f172a';
-  title.style.fontSize = '0.95rem';
+  title.style.fontSize = '1.1rem';
 
   const description = document.createElement('p');
-  description.textContent = 'This helps us stop automated spam. It usually takes a few seconds.';
+  description.textContent = isGuide
+    ? 'Your download has started. Please complete this check so we can also email you the guide.'
+    : 'Please complete this check so we can send your message.';
   description.style.margin = '0 0 0.9rem';
-  description.style.color = '#64748b';
-  description.style.fontSize = '0.75rem';
+  description.style.color = '#475569';
+  description.style.fontSize = '0.9rem';
   description.style.lineHeight = '1.35';
 
   const widget = document.createElement('div');
@@ -160,7 +171,18 @@ function createChallengeOverlay() {
   widget.style.justifyContent = 'center';
   widget.style.minHeight = '65px';
 
-  card.append(title, description, widget);
+  // The box covers the page, so there must always be a way out of it.
+  const skip = document.createElement('button');
+  skip.type = 'button';
+  skip.textContent = isGuide ? 'Skip, I do not need the email' : 'Cancel';
+  skip.style.marginTop = '0.9rem';
+  skip.style.padding = '0.5rem';
+  skip.style.fontSize = '0.85rem';
+  skip.style.color = '#475569';
+  skip.style.textDecoration = 'underline';
+  skip.addEventListener('click', onSkip);
+
+  card.append(title, description, widget, skip);
   overlay.appendChild(card);
 
   return { overlay, widget };
@@ -181,7 +203,9 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
   const turnstile = await loadTurnstile();
 
   return new Promise<string>((resolve, reject) => {
-    const { overlay, widget } = createChallengeOverlay();
+    const { overlay, widget } = createChallengeOverlay(action, () =>
+      finish(new Error('The security check was skipped.'))
+    );
     let widgetId = '';
     let settled = false;
     let timeoutId = 0;
@@ -211,7 +235,15 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
       }
     };
 
+    const startTimeout = (ms: number) => {
+      window.clearTimeout(timeoutId);
+      timeoutId = window.setTimeout(() => {
+        finish(new Error('The security check timed out. Please try again.'));
+      }, ms);
+    };
+
     const showOverlay = () => {
+      startTimeout(INTERACTIVE_TIMEOUT_MS);
       overlay.style.visibility = 'visible';
       overlay.style.opacity = '1';
     };
@@ -223,9 +255,7 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
 
     document.body.appendChild(overlay);
 
-    timeoutId = window.setTimeout(() => {
-      finish(new Error('The security check timed out. Please try again.'));
-    }, 20000);
+    startTimeout(AUTOMATIC_TIMEOUT_MS);
 
     try {
       widgetId = turnstile.render(widget, {
