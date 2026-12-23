@@ -1,5 +1,5 @@
 import { subscribeToNewsletter } from '@/api/subscribe';
-import { getTurnstileToken } from '@/lib/turnstile';
+import { getTurnstileToken, SecurityCheckError } from '@/lib/turnstile';
 import analytics from '@/utils/analytics';
 
 interface LeadMagnetInput {
@@ -81,14 +81,15 @@ export async function submitLeadMagnet({
   downloadFilename,
 }: LeadMagnetInput) {
   let turnstileToken: string | null = null;
-  let securityCheckFailed = false;
+  let securityCheckCode = '';
 
   try {
     turnstileToken = await getTurnstileToken('lead_magnet');
   } catch (error) {
     // The download must still work. The server will reject the lead capture if
     // it has Turnstile enforcement enabled, so we surface a warning below.
-    securityCheckFailed = true;
+    securityCheckCode =
+      error instanceof SecurityCheckError ? `S-browser-${error.code}` : 'S-browser';
     console.warn('Turnstile challenge could not be completed:', error);
   }
 
@@ -130,9 +131,7 @@ export async function submitLeadMagnet({
 
   const code = subscribed
     ? undefined
-    : securityCheckFailed
-      ? 'S-browser'
-      : subResult.code;
+    : securityCheckCode || subResult.code;
 
   return { subscribed, emailed, code };
 }

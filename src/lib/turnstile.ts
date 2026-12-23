@@ -16,7 +16,9 @@ interface TurnstileRenderOptions {
   execution?: 'render' | 'execute';
   size?: 'normal' | 'compact' | 'flexible';
   callback?: (token: string) => void;
-  'error-callback'?: (errorCode: string) => void;
+  retry?: 'auto' | 'never';
+  'retry-interval'?: number;
+  'error-callback'?: (errorCode: string) => boolean | void;
   'expired-callback'?: () => void;
   'timeout-callback'?: () => void;
   'before-interactive-callback'?: () => void;
@@ -121,6 +123,25 @@ function loadTurnstile(): Promise<TurnstileApi> {
 const AUTOMATIC_TIMEOUT_MS = 20000;
 const INTERACTIVE_TIMEOUT_MS = 120000;
 
+// Turnstile retries failed challenges by itself and reports every failure, so
+// one error is not final. Give up only after several, or at once for errors
+// that a retry cannot fix (wrong key or domain, wrong device clock).
+// https://developers.cloudflare.com/turnstile/troubleshooting/client-side-errors/
+const MAX_CHALLENGE_ERRORS = 4;
+const RETRY_INTERVAL_MS = 3000;
+const isPermanentError = (code: string) => /^(1100|1101|1102|10[0-9]|200100|400)/.test(code);
+
+/** Carries a short code (Cloudflare's number, or skip/timeout/load/...). */
+export class SecurityCheckError extends Error {
+  code: string;
+
+  constructor(message: string, code: string) {
+    super(message);
+    this.name = 'SecurityCheckError';
+    this.code = code;
+  }
+}
+
 function createChallengeOverlay(action: string, onSkip: () => void) {
   const isGuide = action === 'lead_magnet';
   const overlay = document.createElement('div');
@@ -182,10 +203,16 @@ function createChallengeOverlay(action: string, onSkip: () => void) {
   skip.style.textDecoration = 'underline';
   skip.addEventListener('click', onSkip);
 
-  card.append(title, description, widget, skip);
+  const status = document.createElement('p');
+  status.setAttribute('role', 'status');
+  status.style.margin = '0.6rem 0 0';
+  status.style.fontSize = '0.85rem';
+  status.style.color = '#92400e';
+
+  card.append(title, description, widget, status, skip);
   overlay.appendChild(card);
 
-  return { overlay, widget };
+  return { overlay, widget, status };
 }
 
 /**
@@ -200,15 +227,23 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
     return null;
   }
 
-  const turnstile = await loadTurnstile();
+  const turnstile = await loadTurnstile().catch((error: unknown) => {
+    throw new SecurityCheckError(
+      error instanceof Error ? error.message : 'The security check could not load.',
+      'load'
+    );
+  });
 
   return new Promise<string>((resolve, reject) => {
-    const { overlay, widget } = createChallengeOverlay(action, () =>
-      finish(new Error('The security check was skipped.'))
+    const { overlay, widget, status } = createChallengeOverlay(action, () =>
+      finish(new SecurityCheckError('The security check was skipped.', 'skip'))
     );
     let widgetId = '';
     let settled = false;
     let timeoutId = 0;
+    let errorCount = 0;
+    let lastErrorCode = '';
+    let overlayShown = false;
 
     const cleanup = () => {
       window.clearTimeout(timeoutId);
@@ -231,26 +266,50 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
       } else if (token) {
         resolve(token);
       } else {
-        reject(new Error('Cloudflare Turnstile returned an empty token.'));
+        reject(new SecurityCheckError('Cloudflare Turnstile returned an empty token.', 'empty'));
       }
     };
 
     const startTimeout = (ms: number) => {
       window.clearTimeout(timeoutId);
       timeoutId = window.setTimeout(() => {
-        finish(new Error('The security check timed out. Please try again.'));
+        finish(
+          new SecurityCheckError(
+            'The security check timed out. Please try again.',
+            lastErrorCode || 'timeout'
+          )
+        );
       }, ms);
     };
 
     const showOverlay = () => {
+      overlayShown = true;
+      status.textContent = '';
       startTimeout(INTERACTIVE_TIMEOUT_MS);
       overlay.style.visibility = 'visible';
       overlay.style.opacity = '1';
     };
 
-    const hideOverlay = () => {
-      overlay.style.visibility = 'hidden';
-      overlay.style.opacity = '0';
+    // The box stays open until there is a result, so a retry is never invisible.
+    const showChecking = () => {
+      status.textContent = 'Checking, please wait...';
+    };
+
+    const handleError = (errorCode: string) => {
+      const code = String(errorCode);
+      errorCount += 1;
+      lastErrorCode = code;
+
+      if (isPermanentError(code) || errorCount >= MAX_CHALLENGE_ERRORS) {
+        finish(
+          new SecurityCheckError(`The security check failed (${code}). Please try again.`, code)
+        );
+        return;
+      }
+
+      // Turnstile starts the next attempt itself.
+      status.textContent = 'That did not go through. Trying again, please wait...';
+      startTimeout(overlayShown ? INTERACTIVE_TIMEOUT_MS : AUTOMATIC_TIMEOUT_MS);
     };
 
     document.body.appendChild(overlay);
@@ -266,19 +325,27 @@ export async function getTurnstileToken(action: string): Promise<string | null> 
         execution: 'execute',
         size: 'flexible',
         'before-interactive-callback': showOverlay,
-        'after-interactive-callback': hideOverlay,
+        retry: 'auto',
+        'retry-interval': RETRY_INTERVAL_MS,
+        'after-interactive-callback': showChecking,
         callback: (token) => finish(undefined, token),
-        'error-callback': (errorCode) =>
-          finish(new Error(`The security check failed (${errorCode}). Please try again.`)),
+        'error-callback': handleError,
         'expired-callback': () =>
-          finish(new Error('The security check expired. Please try again.')),
-        'timeout-callback': () =>
-          finish(new Error('The security check timed out. Please try again.')),
+          finish(new SecurityCheckError('The security check expired. Please try again.', 'expired')),
+        // Turnstile refreshes the box itself; our own timer still ends the wait.
+        'timeout-callback': () => {
+          status.textContent = 'The check expired. Please answer the new one.';
+        },
       });
 
       turnstile.execute(widgetId);
     } catch (error) {
-      finish(error instanceof Error ? error : new Error('The security check could not start.'));
+      finish(
+        new SecurityCheckError(
+          error instanceof Error ? error.message : 'The security check could not start.',
+          'start'
+        )
+      );
     }
   });
 }

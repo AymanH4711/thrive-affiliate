@@ -70,7 +70,9 @@ export const DownloadModal = ({
       if (!subscribed && !emailed) {
         // Keep the form open so the visitor can read the message and retry.
         setDeliveryWarning(
-          code?.startsWith('S-')
+          code === 'S-browser-skip'
+            ? 'Your download has started. You skipped the check, so we did not email you the guide.'
+            : code?.startsWith('S-')
             ? `Your download has started, but the security check did not finish, so we could not email you the guide. Please press the button again.${codeNote}`
             : `Your download has started, but we could not save your details or send the email. Please try again.${codeNote}`
         );
