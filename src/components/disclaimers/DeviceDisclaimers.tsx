@@ -82,8 +82,8 @@ export function DeviceAffiliateDisclaimerHub() {
             <h3 className="font-bold text-blue-900 text-lg mb-2">💰 AFFILIATE DISCLOSURE</h3>
             <p className="text-blue-800">
               We may earn a commission from purchases made through links on this page. This helps us
-              continue providing free, evidence-based content. We only recommend devices we've
-              thoroughly researched. <strong> Your purchase price remains the same.</strong>
+              continue providing free, evidence-based content.
+              <strong> Your purchase price remains the same.</strong>
             </p>
           </div>
         </div>

@@ -11,7 +11,7 @@ export default function DiabetesSolutionKitGuide() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Diabetes Solution Kit",
-    "description": "A 100+ page digital guide covering a 3-phase approach to blood sugar management, medically fronted by Scott Saunders, MD."
+    "description": "A 100+ page digital guide covering a 3-phase approach to blood sugar management, published by Barton Publishing."
   };
 
   // Emerald palette, matching Blood Sugar Support's category color
@@ -43,11 +43,11 @@ export default function DiabetesSolutionKitGuide() {
     },
     {
       q: 'Is this guide written by a doctor?',
-      a: 'It\u2019s medically fronted by Scott Saunders, MD, and published by Barton Publishing. As with any published health material, use it alongside — not instead of — care from your own healthcare provider.'
+      a: 'It is published by Barton Publishing. We have not independently confirmed who wrote or medically reviewed it, so treat it as general education and use it alongside — not instead of — care from your own healthcare provider.'
     },
     {
       q: 'What if the guide isn\u2019t a good fit for me?',
-      a: 'The publisher offers a 365-day money-back guarantee, so you have a full year to decide whether it\u2019s useful for your situation.'
+      a: 'Read the refund terms on the checkout page before you buy, and keep your receipt. Refunds are handled by the seller, not by ThriveHealth360.'
     },
   ];
 
@@ -79,7 +79,7 @@ export default function DiabetesSolutionKitGuide() {
               Diabetes Solution Kit
             </h1>
             <p className={`text-xl ${colors.text} leading-relaxed mb-10`}>
-              A structured, 3-phase approach to blood sugar management from Barton Publishing, medically fronted by Scott Saunders, MD.
+              A structured, 3-phase approach to blood sugar management from Barton Publishing.
             </p>
 
             <a
@@ -141,7 +141,7 @@ export default function DiabetesSolutionKitGuide() {
                 </div>
                 <h3 className="font-bold text-gray-900 mb-2">Created By</h3>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  Barton Publishing, medically fronted by Scott Saunders, MD.
+                  Barton Publishing.
                 </p>
               </div>
 
@@ -149,9 +149,9 @@ export default function DiabetesSolutionKitGuide() {
                 <div className={`inline-flex p-2 ${colors.iconBg} rounded-lg mb-4`}>
                   <Clock className="w-5 h-5" />
                 </div>
-                <h3 className="font-bold text-gray-900 mb-2">365-Day Guarantee</h3>
+                <h3 className="font-bold text-gray-900 mb-2">Refund Terms</h3>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  A full year to decide whether the guide is useful for you, directly from the publisher.
+                  Check the seller's current refund terms on the checkout page before you buy.
                 </p>
               </div>
             </div>
@@ -203,7 +203,7 @@ export default function DiabetesSolutionKitGuide() {
           <div className="container mx-auto px-4 py-16 text-center max-w-2xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">Ready to see the full 3-phase plan?</h2>
             <p className={`${colors.text} mb-8`}>
-              Backed by a 365-day money-back guarantee from the publisher.
+              Check the price and refund terms on the seller's page before you buy.
             </p>
             <a
               href={affiliateLink}

@@ -37,13 +37,12 @@ export default function BloodSugarSupportCategory() {
         // already treats its one guide entry.
         type: "guide" as const,
         tagline: "100+ Page Digital Guide by Barton Publishing",
-        description: "A digital guide bundle covering a 3-phase approach to blood sugar management, medically fronted by Scott Saunders, MD. Includes the Low Blood Sugar Cookbook, a Carb-Counting Cheatsheet, and a Type 2 Grocery List.",
+        description: "A digital guide bundle covering a 3-phase approach to blood sugar management. Includes the Low Blood Sugar Cookbook, a Carb-Counting Cheatsheet, and a Type 2 Grocery List.",
         benefits: [
           "3-phase plan framework, explained in plain language",
-          "Includes a cookbook, carb-counting cheatsheet, and grocery list",
-          "365-day money-back guarantee from the publisher"
+          "Includes a cookbook, carb-counting cheatsheet, and grocery list"
         ],
-        creator: "Barton Publishing / Scott Saunders, MD",
+        creator: "Barton Publishing",
         internalLink: "/guides/diabetes-solution-kit",
         icon: ShieldCheck
       }

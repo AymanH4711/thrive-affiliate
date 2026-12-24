@@ -122,7 +122,7 @@ export default function PrivacyPolicy() {
             <p>
               Some links on {SITE_NAME} are affiliate links. If you click one and make a purchase, we may earn a
               commission at no additional cost to you. Affiliate partners may set tracking cookies when you click
-              their links. We only recommend products we believe are genuinely useful — see our{' '}
+              their links. See our{' '}
               <Link to="/affiliate-disclosure" className="text-emerald-600 hover:underline">full Affiliate Disclosure</Link>.
             </p>
             <p>Third-party services we may use include:</p>

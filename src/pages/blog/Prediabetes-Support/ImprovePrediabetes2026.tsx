@@ -950,7 +950,7 @@ const ImprovePrediabetes2026: React.FC = () => {
                 </div>
                 <p className="text-xs text-blue-800 leading-relaxed">
                   ThriveHealth360 may earn a commission from affiliate partnerships via links in this article.
-                  <strong> This does not affect product pricing.</strong> We only recommend products we believe in based on published research and quality standards.{' '}
+                  <strong> This does not affect product pricing.</strong>{' '}
                   <a href="/affiliate-disclosure" className="underline font-semibold hover:text-blue-900">
                     Full Affiliate Disclosure →
                   </a>

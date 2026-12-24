@@ -18,8 +18,8 @@ const AffiliateDisclosurePage: React.FC = () => {
       description: 'We may participate in affiliate programmes run by online retailers and marketplaces, earning a small commission on qualifying purchases of supplements, monitors, and wellness products linked from our pages. The specific retailers we work with may change or expand over time.',
     },
     {
-      name: 'Direct Brand Partnerships',
-      description: 'We maintain affiliate relationships with selected supplement brands (such as Thorne, NOW Foods, and others). These brands are featured only when they meet our independent product vetting criteria.',
+      name: 'Digistore24 Marketplace',
+      description: 'We take part in the Digistore24 affiliate marketplace and may earn a commission when you buy a product through one of our Digistore24 links.',
     },
     {
       name: 'Other Retail Programmes',
@@ -36,9 +36,9 @@ const AffiliateDisclosurePage: React.FC = () => {
     },
     {
       icon: Star,
-      title: 'Genuine Belief in Recommendations',
+      title: 'No Paid Recommendations',
       description:
-        'We only recommend products and services that we genuinely believe may be helpful based on our review of the evidence. No brand can pay to be recommended — they can only be recommended if they pass our independent vetting process.',
+        'No brand can pay to be recommended — they can only be recommended if they pass our independent vetting process.',
     },
     {
       icon: Eye,

@@ -1008,8 +1008,7 @@ const LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle: React.FC = () =
             <h4 className="font-bold text-blue-900 mb-3">💰 Affiliate Disclosure</h4>
             <p className="text-xs text-blue-800 leading-relaxed">
               ThriveHealth360 may earn a commission from affiliate partnerships in some articles. This
-              does not affect product pricing. We only recommend products we believe in based on
-              research and quality standards. See the affiliate note above the CTA for the current
+              does not affect product pricing. See the affiliate note above the CTA for the current
               disclosure on this page.
             </p>
           </div>
