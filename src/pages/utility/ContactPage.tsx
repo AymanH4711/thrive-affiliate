@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 import { CONTACT_CONFIG } from '@/config/contact';
 import { SEO } from "@/components/seo/SEO";
-import { getTurnstileToken } from '@/lib/turnstile';
+import { getTurnstileToken, SecurityCheckError } from '@/lib/turnstile';
 
 const TOPIC_TAGS = [
   { icon: Leaf, label: 'Supplement Article Enquiries' },
@@ -32,7 +32,13 @@ export default function ContactPage() {
   });
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
+  // Set when sending failed, so the visitor can send the same text by email.
+  const [offerEmail, setOfferEmail] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
+
+  const emailLink = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent(
+    formData.subject
+  )}&body=${encodeURIComponent(`${formData.message}\n\n${formData.name}`)}`;
 
   // ✅ Initialize EmailJS safely
   useEffect(() => {
@@ -50,6 +56,7 @@ export default function ContactPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
+    setOfferEmail(false);
 
     // Honeypot: silently accept, but never send, anything a bot fills in.
     if (formData.hp_contact_7c3a91.trim()) {
@@ -66,9 +73,13 @@ export default function ContactPage() {
       turnstileToken = await getTurnstileToken('contact');
     } catch (tokenError) {
       console.warn('Contact Turnstile challenge failed:', tokenError);
+      const code = tokenError instanceof SecurityCheckError ? tokenError.code : 'unknown';
       setError(
-        'The security check could not be completed. Please refresh the page and try again.'
+        code === 'skip'
+          ? 'Your message was not sent because the security check was cancelled. Press the send button to try again.'
+          : `Your message was not sent because the security check did not work in this browser. You can try again, or send it by email instead. (Code: C-browser-${code})`
       );
+      setOfferEmail(true);
       setIsLoading(false);
       return;
     }
@@ -118,9 +129,10 @@ export default function ContactPage() {
       console.error('Contact form error:', err);
       setError(
         err?.message === 'SECURITY_CHECK_FAILED'
-          ? 'The security check failed. Please refresh the page and try again.'
+          ? 'Your message was not sent because the security check was not accepted. You can try again, or send it by email instead. (Code: C-server)'
           : `Failed to send message. Please try again later, or email us directly at ${CONTACT_CONFIG.email}.`
       );
+      setOfferEmail(true);
     } finally {
       setIsLoading(false);
     }
@@ -268,8 +280,16 @@ export default function ContactPage() {
               )}
 
               {error && (
-                <div className="bg-red-50 text-red-800 p-4 rounded-lg mb-6 text-sm border border-red-100">
+                <div role="alert" className="bg-red-50 text-red-800 p-4 rounded-lg mb-6 text-sm border border-red-100">
                   ❌ {error}
+                  {offerEmail && (
+                    <a
+                      href={emailLink}
+                      className="mt-3 block w-fit rounded-lg bg-red-800 px-4 py-2 font-bold text-white hover:bg-red-900"
+                    >
+                      Send by email instead
+                    </a>
+                  )}
                 </div>
               )}
 
