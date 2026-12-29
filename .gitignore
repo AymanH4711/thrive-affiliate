@@ -24,6 +24,7 @@ dist-ssr
 *.sw?
 
 .vercel
+.env
 .env*.local
 
 # Stray editor/backup copies. This repo deploys, and src/pages/blog/**/*.tsx
