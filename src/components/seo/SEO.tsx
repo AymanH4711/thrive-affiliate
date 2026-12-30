@@ -15,6 +15,16 @@ interface SEOProps {
   url?: string;
   type?: string;
   author?: string;
+  /** Optional job title; when supplied, the schema author is a Person instead of an Organization. */
+  authorJobTitle?: string;
+  /** Optional author profile URL or site-relative path for the Person schema. */
+  authorUrl?: string;
+  /** Optional schema.org contributor object(s). */
+  contributor?: object;
+  /** Optional schema.org dateModified; never defaults to today's date. */
+  dateModified?: string;
+  /** Optional schema.org lastReviewed date; emitted only when explicitly supplied. */
+  lastReviewed?: string;
   /** Optional reference URLs for the schema.org `citation` array. */
   citationUrls?: string[];
   schema?: object;
@@ -114,6 +124,11 @@ export function SEO({
   url,
   type,
   author = 'ThriveHealth360',
+  authorJobTitle,
+  authorUrl,
+  contributor,
+  dateModified,
+  lastReviewed,
   citationUrls,
   schema,
   // NEW parameters
@@ -159,6 +174,9 @@ export function SEO({
 
   // Generate Medical Schema Markup
   const generateMedicalSchema = React.useCallback(() => {
+    const authorProfileUrl = authorUrl
+      ? new URL(authorUrl, siteUrl.endsWith('/') ? siteUrl : `${siteUrl}/`).toString()
+      : siteUrl;
     const baseSchema = {
       "@context": "https://schema.org",
       "@type": schemaType,
@@ -166,11 +184,18 @@ export function SEO({
       description: description,
       url: fullUrl,
       image: imageUrl,
-      author: {
-        "@type": "Organization",
-        name: author,
-        url: siteUrl
-      },
+      author: authorJobTitle
+        ? {
+            "@type": "Person",
+            name: author,
+            jobTitle: authorJobTitle,
+            url: authorProfileUrl
+          }
+        : {
+            "@type": "Organization",
+            name: author,
+            url: siteUrl
+          },
       publisher: {
         "@type": "Organization",
         name: "ThriveHealth360",
@@ -180,6 +205,18 @@ export function SEO({
 
     if (citationUrls && citationUrls.length > 0) {
       Object.assign(baseSchema, { citation: citationUrls });
+    }
+
+    if (contributor) {
+      Object.assign(baseSchema, { contributor });
+    }
+
+    if (dateModified) {
+      Object.assign(baseSchema, { dateModified });
+    }
+
+    if (lastReviewed) {
+      Object.assign(baseSchema, { lastReviewed });
     }
 
     // Add review info ONLY when both a real reviewer name and a real review
@@ -265,6 +302,11 @@ export function SEO({
     fullUrl,
     imageUrl,
     author,
+    authorJobTitle,
+    authorUrl,
+    contributor,
+    dateModified,
+    lastReviewed,
     citationUrls,
     siteUrl,
     medicallyReviewed,

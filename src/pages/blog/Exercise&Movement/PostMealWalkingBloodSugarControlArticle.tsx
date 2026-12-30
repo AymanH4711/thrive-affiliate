@@ -1,17 +1,31 @@
 // ThriveHealth360 — manually revised article (2026-12-30)
-// Replaces the auto-generated version; pending clinical sign-off.
+// Replaces the auto-generated version; pending scoped reviewer sign-off date.
 // Review log, citation verification, and open items: docs/content-reviews/post-meal-walking-2026-12-30.md
 //
-// ── TODO BEFORE PUBLISH ──
-// 1. Add a real author + qualified medical reviewer byline (placeholder below).
+// Author/editor: Ayman Hathoot, Founder & Editor.
+// Scoped reviewer: Salma Ayman, 4th-year Doctor of Physical Therapy student,
+// Cairo University — movement and exercise-safety passages only; not a licensed
+// clinician. The reviewer byline and schema lastReviewed remain hidden until
+// SIGNOFF_DATE is set by a human.
 //
 // Images live in public/images/blog/post-meal-walking-blood-sugar-control/ :
 //   hero.webp, benefits.webp, precautions.webp, thumb.webp
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArticleLayout } from '@/components/layout/ArticleLayout';
 import type { BlogArticleMeta } from '@/data/types';
 import { CitationList, type Citation } from '@/components/clinical/CitationList';
 import { AdvisorModeBox } from '@/components/clinical/AdvisorModeBox';
+
+const ABOUT_URL = "/about";
+const AUTHOR_NAME = "Ayman Hathoot";
+const AUTHOR_ROLE = "Founder & Editor";
+const REVIEWER_NAME = "Salma Ayman";
+const REVIEWER_ROLE = "4th-year Doctor of Physical Therapy student, Cairo University";
+const REVIEWER_SCOPE = "movement and exercise-safety passages only; not a licensed clinician";
+// Leave empty until Salma Ayman supplies her sign-off date (ISO YYYY-MM-DD).
+const SIGNOFF_DATE = "";
+const HAS_REVIEWER_SIGNOFF = SIGNOFF_DATE.trim().length > 0;
 
 interface SectionImage { path: string; alt: string; caption?: string; }
 interface Section { heading: string; body: string; actionTip?: string; image?: SectionImage | null; }
@@ -336,12 +350,25 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         image: "/images/blog/post-meal-walking-blood-sugar-control/hero.webp",
         url: "/blog/post-meal-walking-blood-sugar-control",
         articleType: "educational",
+        author: AUTHOR_NAME,
+        authorJobTitle: AUTHOR_ROLE,
+        authorUrl: ABOUT_URL,
+        contributor: {
+          "@type": "Person",
+          name: REVIEWER_NAME,
+          description: `${REVIEWER_ROLE} — reviewed ${REVIEWER_SCOPE.replace(" only", "")}`,
+          affiliation: {
+            "@type": "EducationalOrganization",
+            name: "Cairo University",
+          },
+        },
+        dateModified: "2026-12-30",
+        lastReviewed: HAS_REVIEWER_SIGNOFF ? SIGNOFF_DATE : undefined,
         lastUpdated: "2026-12-30",
         citationUrls: citations.map((citation) => citation.url),
       }}
       category="lifestyle"
       title="Post-Meal Walking for Blood Sugar Control: Evidence-Based Guide"
-      author="ThriveHealth360 Editorial Team"
       readTime="7 min read"
       publishedDate="2026-12-30"
       referencesCount={citations.length}
@@ -350,7 +377,33 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         <img src="/images/blog/post-meal-walking-blood-sugar-control/hero.webp" alt="A dinner plate with vegetables, grilled fish and brown rice, with a blood glucose meter" width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>A balanced dinner plate and a glucose meter — a short walk after eating can blunt the glucose rise that follows a meal.</figcaption>
       </figure>
-      {/* TODO: replace with a real byline + qualified medical reviewer before publishing (YMYL/E-E-A-T). */}
+      <div className="mb-6">
+        <p className="text-sm text-gray-700 mb-1">
+          {"By "}
+          <Link
+            to={ABOUT_URL}
+            className="font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-2 hover:text-emerald-800"
+          >
+            {AUTHOR_NAME}
+          </Link>
+          {`, ${AUTHOR_ROLE} — ThriveHealth360 · Updated December 30, 2026`}
+        </p>
+        <p className="text-sm text-gray-600 leading-relaxed">
+          {"Our team are not licensed medical professionals. This guide cites NIDDK, ADA, and peer-reviewed trials and does not replace your care team's advice. See our "}
+          <Link
+            to={ABOUT_URL}
+            className="text-emerald-700 underline decoration-emerald-300 underline-offset-2 hover:text-emerald-800"
+          >
+            editorial policy
+          </Link>
+          {"."}
+        </p>
+        {HAS_REVIEWER_SIGNOFF && (
+          <p className="text-sm text-gray-600 leading-relaxed mt-1">
+            {`Movement & exercise-safety passages reviewed by ${REVIEWER_NAME}, ${REVIEWER_ROLE}.`}
+          </p>
+        )}
+      </div>
       <nav style={{ background: "#fafafa", border: "1px solid #e5e7eb", borderRadius: ".875rem", padding: "1.25rem 1.5rem", margin: "2rem 0" }}>
         <div style={{ fontWeight: 700, color: "#064e3b", fontSize: ".9rem", textTransform: "uppercase", letterSpacing: ".05em", marginBottom: ".75rem" }}>
           📋 In This Article

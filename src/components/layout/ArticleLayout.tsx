@@ -82,6 +82,18 @@ export interface ArticleLayoutSEOProps {
   articleType?: 'educational' | 'product-review' | 'comparison' | 'how-to';
   pillarId?: string;
   lastUpdated?: string;
+  /** Optional author name; article may render its own custom hero byline. */
+  author?: string;
+  /** Optional job title; makes the schema author a Person instead of an Organization. */
+  authorJobTitle?: string;
+  /** Optional author profile URL or site-relative path for the Person schema. */
+  authorUrl?: string;
+  /** Optional schema.org contributor object(s). */
+  contributor?: object;
+  /** Optional schema.org dateModified; never defaults to today's date. */
+  dateModified?: string;
+  /** Optional schema.org lastReviewed date; emitted only when explicitly supplied. */
+  lastReviewed?: string;
   /** Reference URLs emitted in the MedicalWebPage `citation` array. */
   citationUrls?: string[];
 }
@@ -264,7 +276,12 @@ export function ArticleLayout({
         articleType={seo.articleType || 'educational'}
         pillarId={seo.pillarId}
         lastUpdated={lastReviewed ?? seo.lastUpdated}
-        author={author}
+        author={author ?? seo.author}
+        authorJobTitle={seo.authorJobTitle}
+        authorUrl={seo.authorUrl}
+        contributor={seo.contributor}
+        dateModified={seo.dateModified}
+        lastReviewed={seo.lastReviewed}
         citationUrls={seo.citationUrls}
         // No reviewedBy/lastReviewed schema is emitted until both optional
         // props are supplied by a real clinician sign-off.
