@@ -46,9 +46,13 @@ import {
   LifestyleMedicalDisclaimerCompact,
   LifestyleAffiliateDisclaimerProductCompact,
 } from '@/components/disclaimers/LifestyleDisclaimers';
+import {
+  PatternMedicalDisclaimerCompact,
+  PatternAffiliateDisclaimerProductCompact,
+} from '@/components/disclaimers/PatternDisclaimers';
 import { StickyAffiliateCTA } from '@/components/conversion/StickyAffiliateCTA';
 
-export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'supplement';
+export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'supplement' | 'pattern-general';
 
 const disclaimersByCategory: Record<
   DisclaimerCategory,
@@ -58,10 +62,17 @@ const disclaimersByCategory: Record<
   diet:       { top: DietMedicalDisclaimerCompact,        bottom: DietAffiliateDisclaimerProductCompact },
   device:     { top: DeviceMedicalDisclaimerCompact,      bottom: DeviceAffiliateDisclaimerProductCompact },
   lifestyle:  { top: LifestyleMedicalDisclaimerCompact,    bottom: LifestyleAffiliateDisclaimerProductCompact },
+  'pattern-general': { top: PatternMedicalDisclaimerCompact, bottom: PatternAffiliateDisclaimerProductCompact },
 };
 
 function CategoryDisclaimer({ category, position }: { category: DisclaimerCategory; position: 'top' | 'bottom' }) {
-  const Component = disclaimersByCategory[category][position];
+  // Keep runtime values safe even if JavaScript or imported data bypasses the
+  // TypeScript union. Unknown categories fall back to the existing lifestyle
+  // disclaimer instead of throwing while reading `top` or `bottom`.
+  const entry = Object.prototype.hasOwnProperty.call(disclaimersByCategory, category)
+    ? disclaimersByCategory[category]
+    : disclaimersByCategory.lifestyle;
+  const Component = entry[position] ?? entry.top;
   return <Component />;
 }
 
@@ -70,7 +81,14 @@ const categoryLabels: Record<DisclaimerCategory, string> = {
   diet: 'Nutrition',
   device: 'Devices & Monitoring',
   lifestyle: 'Lifestyle',
+  'pattern-general': 'Pattern Guides',
 };
+
+function getCategoryLabel(category: DisclaimerCategory): string {
+  return Object.prototype.hasOwnProperty.call(categoryLabels, category)
+    ? categoryLabels[category]
+    : categoryLabels.lifestyle;
+}
 
 export interface ArticleLayoutSEOProps {
   title: string;
@@ -82,6 +100,20 @@ export interface ArticleLayoutSEOProps {
   articleType?: 'educational' | 'product-review' | 'comparison' | 'how-to';
   pillarId?: string;
   lastUpdated?: string;
+  /** Optional author name; article may render its own custom hero byline. */
+  author?: string;
+  /** Optional job title; makes the schema author a Person instead of an Organization. */
+  authorJobTitle?: string;
+  /** Optional author profile URL or site-relative path for the Person schema. */
+  authorUrl?: string;
+  /** Optional schema.org contributor object(s). */
+  contributor?: object;
+  /** Optional schema.org dateModified; never defaults to today's date. */
+  dateModified?: string;
+  /** Optional schema.org lastReviewed date; emitted only when explicitly supplied. */
+  lastReviewed?: string;
+  /** Reference URLs emitted in the MedicalWebPage `citation` array. */
+  citationUrls?: string[];
 }
 
 export interface ArticleLayoutAffiliateCTA {
@@ -99,6 +131,12 @@ export interface ArticleLayoutProps {
   title: string;
   readTime?: string;
   publishedDate?: string;
+  /** Optional byline author. No byline is rendered when omitted. */
+  author?: string;
+  /** Optional medical reviewer. Only pass once a real clinician has signed off. */
+  reviewedBy?: string;
+  /** Optional medical review date. Only pass with a real reviewedBy value. */
+  lastReviewed?: string;
   /** Powers the "N verified references" text in the header meta bar and
       trust-badge strip. Pass citations.length from the article. */
   referencesCount?: number;
@@ -232,6 +270,9 @@ export function ArticleLayout({
   title,
   readTime,
   publishedDate,
+  author,
+  reviewedBy,
+  lastReviewed,
   referencesCount,
   affiliateCTA,
   hasAffiliateLinks = Boolean(affiliateCTA),
@@ -252,11 +293,18 @@ export function ArticleLayout({
         schema={seo.schema}
         articleType={seo.articleType || 'educational'}
         pillarId={seo.pillarId}
-        lastUpdated={seo.lastUpdated}
-        // No medicallyReviewed here: there's no real named reviewer yet, and
-        // SEO.tsx now requires reviewedByName + lastUpdated to emit that
-        // schema at all. Pass medicallyReviewed + reviewedByName explicitly
-        // once a real reviewer (RD/CDCES) is in place.
+        lastUpdated={lastReviewed ?? seo.lastUpdated}
+        author={author ?? seo.author}
+        authorJobTitle={seo.authorJobTitle}
+        authorUrl={seo.authorUrl}
+        contributor={seo.contributor}
+        dateModified={seo.dateModified}
+        lastReviewed={seo.lastReviewed}
+        citationUrls={seo.citationUrls}
+        // No reviewedBy/lastReviewed schema is emitted until both optional
+        // props are supplied by a real clinician sign-off.
+        medicallyReviewed={Boolean(reviewedBy && lastReviewed)}
+        reviewedByName={reviewedBy}
       />
 
       <div className="min-h-screen bg-white">
@@ -274,7 +322,7 @@ export function ArticleLayout({
         <article className={`max-w-4xl mx-auto px-6 py-16 ${affiliateCTA ? 'pb-28' : ''}`}>
           <header className="mb-12">
             <span className="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mb-4">
-              {categoryLabels[category]}
+              {getCategoryLabel(category)}
             </span>
             <h1
               className="text-5xl md:text-6xl font-bold mb-6 leading-tight pb-3"
@@ -299,6 +347,14 @@ export function ArticleLayout({
                 </>
               )}
             </div>
+
+            {(author || reviewedBy || lastReviewed) && (
+              <p className="text-sm text-gray-600 mb-2">
+                {author && <>By {author}</>}
+                {reviewedBy && <>{author ? ' · ' : ''}Reviewed by {reviewedBy}</>}
+                {lastReviewed && <>{author || reviewedBy ? ' · ' : ''}Last reviewed {lastReviewed}</>}
+              </p>
+            )}
 
             {hasAffiliateLinks && (
               <div className="text-xs text-gray-500 bg-gray-50 border border-gray-200 rounded px-3 py-2 mb-4">

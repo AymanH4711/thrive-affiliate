@@ -627,7 +627,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
                   <p className="mt-1 text-sm text-gray-600">A side-by-side look at effect sizes, tolerability, interactions, and why they are not interchangeable.</p>
                 </li>
                 <li className="bg-white rounded-lg p-5 border-l-4 border-blue-500">
-                  <Link to="/blog/post-meal-walks" className="font-bold text-lg text-blue-700 hover:text-blue-900 hover:underline">
+                  <Link to="/blog/post-meal-walking-blood-sugar-control" className="font-bold text-lg text-blue-700 hover:text-blue-900 hover:underline">
                     Why a short walk after meals can blunt a glucose spike
                   </Link>
                   <p className="mt-1 text-sm text-gray-600">Practical timing, realistic expectations, and how to build the habit without overtraining.</p>
@@ -683,7 +683,7 @@ const InsulinSensitivityFAQ2026: React.FC = () => {
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>
               <Link
-                to="/blog/post-meal-walks"
+                to="/blog/post-meal-walking-blood-sugar-control"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/70 px-5 py-3 font-bold text-white hover:bg-white/10 transition"
               >
                 Read the post-meal walking guide

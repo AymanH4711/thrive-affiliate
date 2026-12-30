@@ -45,7 +45,7 @@ import IntermittentFastingBloodSugar from "./pages/blog/Diet&BloodSugar-Control/
 import BestFoodsBloodSugar from "./pages/blog/Diet&BloodSugar-Control/BestFoodsBloodSugar";
 import LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-diet-for-diabetes-blood-sugar-c-article";
 import LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-restaurant-dining-for-diabetes-evidence-based-diet-article";
-import PostMealWalks from "./pages/blog/Exercise&Movement/PostMealWalks";
+import PostMealWalkingBloodSugarControlArticle from "./pages/blog/Exercise&Movement/PostMealWalkingBloodSugarControlArticle";
 import ExerciseForBloodSugarControlInType2DiabetesScienceArticle from "./pages/blog/Exercise&Movement/ExerciseForBloodSugarControlInType2DiabetesScienceArticle";
 import CGMvsBloodGlucoseMeter from "./pages/blog/Glucose-Monitoring/CGMvsBloodGlucoseMeter";
 import BerberineVsMetformin from "./pages/blog/Supplements&Natural-Health/BerberineVsMetformin";
@@ -59,6 +59,7 @@ import BestSupplementStackingForType2DiabetesScienceBackeArticle from "./pages/b
 // BlogArticlePage is the fallback for any article not given its own route
 import BlogArticlePage from "./pages/BlogArticlePage";
 import BlogPage from "./pages/BlogPage";
+import TopicsPage from "./pages/TopicsPage";
 
 const AboutPage        = lazy(() => import("./pages/AboutPage"));
 const ResourcesPage     = lazy(() => import("./pages/ResourcesPage"));
@@ -139,6 +140,8 @@ export function AppShell() {
               <Route path="/"          element={<HomePage />} />
               <Route path="/about"     element={<AboutPage />} />
               <Route path="/blog"      element={<BlogPage />} />
+              {/* Pattern articles use explicit static /topics/<slug> routes as they are added. */}
+              <Route path="/topics"    element={<TopicsPage />} />
               <Route path="/resources" element={<ResourcesPage />} />
 
               {/* ── Blog: Prediabetes Support ──────────────────────────────── */}
@@ -155,7 +158,8 @@ export function AppShell() {
               <Route path="/blog/low-carb-restaurant-dining-for-diabetes-evidence-based-dieta" element={<LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle />} />
 
               {/* ── Blog: Exercise & Movement ───────────────────────────────── */}
-              <Route path="/blog/post-meal-walks"                  element={<PostMealWalks />} />
+              <Route path="/blog/post-meal-walking-blood-sugar-control" element={<PostMealWalkingBloodSugarControlArticle />} />
+              <Route path="/blog/post-meal-walk-blood-sugar-control-evidence-based-dietary-gu" element={<Navigate to="/blog/post-meal-walking-blood-sugar-control" replace />} />
               <Route path="/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science" element={<ExerciseForBloodSugarControlInType2DiabetesScienceArticle />} />
 
               {/* ── Blog: Glucose Monitoring ─────────────────────────────────── */}

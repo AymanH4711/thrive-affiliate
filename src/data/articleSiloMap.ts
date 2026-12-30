@@ -62,27 +62,6 @@ export const articleSiloMap: ArticleMetadata[] = [
     isPublished: false,
   },
   {
-    // Both this and the Ceylon entry below currently render the site's
-    // ComingSoon placeholder (their files/pages have isPublished: false).
-    // Included so the map is complete once they publish. No page that calls
-    // useSiloLinks emits them today: the only live source is berberine, where
-    // each scores 0.3 and is filtered by the > 0.3 threshold.
-    id: 'post-meal-walks',
-    title: 'Post-Meal Walks: The Most Powerful Blood Sugar Tool',
-    slug: 'post-meal-walks',
-    primarySilo: 'weight-wellness',
-    secondarySilos: ['prediabetes', 'natural-blood-sugar'],
-    keywords: [
-      'prediabetes exercise',
-      'best exercises for blood sugar',
-      'strength training',
-      'walking for blood sugar control',
-    ],
-    publishedDate: '2026-08-22',
-    difficulty: 'beginner',
-    isPublished: false,
-  },
-  {
     id: 'ceylon-cinnamon-diabetes',
     title: 'Why Use Ceylon Cinnamon for Diabetes? Complete 2026 Clinical Guide',
     slug: 'ceylon-cinnamon-diabetes',
