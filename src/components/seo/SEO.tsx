@@ -15,6 +15,8 @@ interface SEOProps {
   url?: string;
   type?: string;
   author?: string;
+  /** Optional reference URLs for the schema.org `citation` array. */
+  citationUrls?: string[];
   schema?: object;
   // NEW: Medical/Authority props
   pillarId?: string;
@@ -112,6 +114,7 @@ export function SEO({
   url,
   type,
   author = 'ThriveHealth360',
+  citationUrls,
   schema,
   // NEW parameters
   pillarId,
@@ -174,6 +177,10 @@ export function SEO({
         url: siteUrl
       }
     };
+
+    if (citationUrls && citationUrls.length > 0) {
+      Object.assign(baseSchema, { citation: citationUrls });
+    }
 
     // Add review info ONLY when both a real reviewer name and a real review
     // date were explicitly passed in. No fallback organization name and no
@@ -258,6 +265,7 @@ export function SEO({
     fullUrl,
     imageUrl,
     author,
+    citationUrls,
     siteUrl,
     medicallyReviewed,
     reviewedByName,

@@ -82,6 +82,8 @@ export interface ArticleLayoutSEOProps {
   articleType?: 'educational' | 'product-review' | 'comparison' | 'how-to';
   pillarId?: string;
   lastUpdated?: string;
+  /** Reference URLs emitted in the MedicalWebPage `citation` array. */
+  citationUrls?: string[];
 }
 
 export interface ArticleLayoutAffiliateCTA {
@@ -99,6 +101,12 @@ export interface ArticleLayoutProps {
   title: string;
   readTime?: string;
   publishedDate?: string;
+  /** Optional byline author. No byline is rendered when omitted. */
+  author?: string;
+  /** Optional medical reviewer. Only pass once a real clinician has signed off. */
+  reviewedBy?: string;
+  /** Optional medical review date. Only pass with a real reviewedBy value. */
+  lastReviewed?: string;
   /** Powers the "N verified references" text in the header meta bar and
       trust-badge strip. Pass citations.length from the article. */
   referencesCount?: number;
@@ -232,6 +240,9 @@ export function ArticleLayout({
   title,
   readTime,
   publishedDate,
+  author,
+  reviewedBy,
+  lastReviewed,
   referencesCount,
   affiliateCTA,
   hasAffiliateLinks = Boolean(affiliateCTA),
@@ -252,11 +263,13 @@ export function ArticleLayout({
         schema={seo.schema}
         articleType={seo.articleType || 'educational'}
         pillarId={seo.pillarId}
-        lastUpdated={seo.lastUpdated}
-        // No medicallyReviewed here: there's no real named reviewer yet, and
-        // SEO.tsx now requires reviewedByName + lastUpdated to emit that
-        // schema at all. Pass medicallyReviewed + reviewedByName explicitly
-        // once a real reviewer (RD/CDCES) is in place.
+        lastUpdated={lastReviewed ?? seo.lastUpdated}
+        author={author}
+        citationUrls={seo.citationUrls}
+        // No reviewedBy/lastReviewed schema is emitted until both optional
+        // props are supplied by a real clinician sign-off.
+        medicallyReviewed={Boolean(reviewedBy && lastReviewed)}
+        reviewedByName={reviewedBy}
       />
 
       <div className="min-h-screen bg-white">
@@ -299,6 +312,14 @@ export function ArticleLayout({
                 </>
               )}
             </div>
+
+            {(author || reviewedBy || lastReviewed) && (
+              <p className="text-sm text-gray-600 mb-2">
+                {author && <>By {author}</>}
+                {reviewedBy && <>{author ? ' · ' : ''}Reviewed by {reviewedBy}</>}
+                {lastReviewed && <>{author || reviewedBy ? ' · ' : ''}Last reviewed {lastReviewed}</>}
+              </p>
+            )}
 
             {hasAffiliateLinks && (
               <div className="text-xs text-gray-500 bg-gray-50 border border-gray-200 rounded px-3 py-2 mb-4">

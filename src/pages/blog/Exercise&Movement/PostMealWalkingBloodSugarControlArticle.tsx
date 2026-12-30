@@ -337,9 +337,11 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         url: "/blog/post-meal-walking-blood-sugar-control",
         articleType: "educational",
         lastUpdated: "2026-12-30",
+        citationUrls: citations.map((citation) => citation.url),
       }}
       category="lifestyle"
       title="Post-Meal Walking for Blood Sugar Control: Evidence-Based Guide"
+      author="ThriveHealth360 Editorial Team"
       readTime="7 min read"
       publishedDate="2026-12-30"
       referencesCount={citations.length}
@@ -349,7 +351,6 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         <figcaption style={{ background: "#f3f4f6", textAlign: "center", fontSize: ".8rem", color: "#4b5563", padding: ".5rem 1rem", fontStyle: "italic" }}>A balanced dinner plate and a glucose meter — a short walk after eating can blunt the glucose rise that follows a meal.</figcaption>
       </figure>
       {/* TODO: replace with a real byline + qualified medical reviewer before publishing (YMYL/E-E-A-T). */}
-      <p className="text-sm text-gray-500 mb-6">By the ThriveHealth360 Editorial Team · Updated December 30, 2026 · Educational content — not a substitute for medical advice.</p>
       <nav style={{ background: "#fafafa", border: "1px solid #e5e7eb", borderRadius: ".875rem", padding: "1.25rem 1.5rem", margin: "2rem 0" }}>
         <div style={{ fontWeight: 700, color: "#064e3b", fontSize: ".9rem", textTransform: "uppercase", letterSpacing: ".05em", marginBottom: ".75rem" }}>
           📋 In This Article
