@@ -46,6 +46,7 @@ import BestFoodsBloodSugar from "./pages/blog/Diet&BloodSugar-Control/BestFoodsB
 import LowCarbDietForDiabetesBloodSugarControlEvidenceBasArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-diet-for-diabetes-blood-sugar-c-article";
 import LowcarbRestaurantDiningForDiabetesEvidenceBasedDieArticle from "./pages/blog/Diet&BloodSugar-Control/low-carb-restaurant-dining-for-diabetes-evidence-based-diet-article";
 import PostMealWalks from "./pages/blog/Exercise&Movement/PostMealWalks";
+import PostMealWalkingBloodSugarControlArticle from "./pages/blog/Exercise&Movement/PostMealWalkingBloodSugarControlArticle";
 import ExerciseForBloodSugarControlInType2DiabetesScienceArticle from "./pages/blog/Exercise&Movement/ExerciseForBloodSugarControlInType2DiabetesScienceArticle";
 import CGMvsBloodGlucoseMeter from "./pages/blog/Glucose-Monitoring/CGMvsBloodGlucoseMeter";
 import BerberineVsMetformin from "./pages/blog/Supplements&Natural-Health/BerberineVsMetformin";
@@ -156,6 +157,8 @@ export function AppShell() {
 
               {/* ── Blog: Exercise & Movement ───────────────────────────────── */}
               <Route path="/blog/post-meal-walks"                  element={<PostMealWalks />} />
+              <Route path="/blog/post-meal-walking-blood-sugar-control" element={<PostMealWalkingBloodSugarControlArticle />} />
+              <Route path="/blog/post-meal-walk-blood-sugar-control-evidence-based-dietary-gu" element={<Navigate to="/blog/post-meal-walking-blood-sugar-control" replace />} />
               <Route path="/blog/exercise-for-blood-sugar-control-in-type-2-diabetes-science" element={<ExerciseForBloodSugarControlInType2DiabetesScienceArticle />} />
 
               {/* ── Blog: Glucose Monitoring ─────────────────────────────────── */}
