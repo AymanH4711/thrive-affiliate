@@ -91,58 +91,6 @@ const articles: Record<string, any> = {
       { label: 'Average weekly weight loss', value: '1-2 lbs' }
     ]
   },
-  'post-meal-walks': {
-    title: 'Post-Meal Walks: The Most Powerful Blood Sugar Tool',
-    description: 'Why 10 minutes after eating is the perfect time to walk. Science-backed timing and protocol for maximum glucose reduction.',
-    category: 'Exercise & Movement',
-    pillarId: 'weight-wellness',
-    readTime: '7 min read',
-    image: '/images/og-default.png',
-    hasAffiliateLinks: false,
-    url: '/blog/post-meal-walks',
-    keywords: 'prediabetes exercise, best exercises for blood sugar, strength training, walking for blood sugar control',
-    author: 'Thrive Health Editorial Team',
-    evidenceLevel: 'high',
-    content: [
-      {
-        heading: 'Why Post-Meal Walks Work',
-        text: 'A 10-minute walk after eating is one of the most powerful tools for controlling blood sugar. When muscles contract, they pull glucose from your bloodstream WITHOUT requiring insulin. This simple action can reduce glucose spikes by 20-30% with zero side effects.'
-      },
-      {
-        heading: 'The Science: Muscle Glucose Uptake',
-        text: 'During exercise, your muscles increase glucose uptake by up to 50%. This happens through GLUT4 translocation—the same mechanism that insulin uses. So walking = natural insulin mimicry. The best part? This effect lasts for hours after the walk ends.'
-      },
-      {
-        heading: 'The Perfect Timing: Within 15 Minutes of Eating',
-        text: 'Research shows the best time to walk is within 15 minutes of finishing a meal. This catches the glucose spike right as it\'s climbing. A 10-minute walk can reduce the peak glucose spike by 20-30%. A 30-minute walk reduces it even more.'
-      },
-      {
-        heading: 'The 3-Walk Protocol',
-        text: 'For maximum benefit, take 3 walks per day:\n\nWalk #1: After breakfast (catches morning carbs)\nWalk #2: After lunch (prevents afternoon energy crash)\nWalk #3: After dinner (improves overnight glucose)\n\nDoing this daily can improve your A1C by 0.5-1% within 8 weeks.'
-      },
-      {
-        heading: 'Walking Pace & Intensity',
-        text: 'You don\'t need to run or even walk fast. A moderate pace (3-4 mph) is perfect. The key is muscle contraction, not heart rate. Even a gentle stroll works. Aim for:\n\n• Pace: 3-4 mph (leisurely to moderate)\n• Duration: 10 minutes minimum (20-30 minutes is ideal)\n• Intensity: Conversational (can talk but slightly breathless)'
-      },
-      {
-        heading: 'Reported Outcomes',
-        text: 'Research and reader-reported experiences suggest the following general patterns for those who adopt a consistent post-meal walking protocol. These are not guaranteed outcomes — individual results vary based on diet, baseline glucose, and overall health:\n\n• Fasting glucose may drop 10-15 mg/dL within 2 weeks\n• A1C improvements of 0.5-1% may occur within 8 weeks\n• More stable energy throughout the day\n• Better sleep quality\n• Possible reduction in medication needs (always work with your doctor before changing medications)\n• Weight loss varies by individual\n\nThis is one of the most accessible and well-researched lifestyle interventions for blood sugar management. Always consult your healthcare provider before making significant changes to your health routine.',
-        icon: 'info'
-      }
-    ],
-    resources: [
-      // The 3-walk protocol PDF was never produced, so the download link was
-      // removed rather than pointing at a file that does not exist.
-      { text: 'Get a walking tracker app', action: 'link' },
-      { text: 'Find local walking routes', action: 'link' },
-      { text: 'Join a walking community', action: 'link' }
-    ],
-    stats: [
-      { label: 'Glucose spike reduction', value: '20-30%' },
-      { label: 'Potential A1C improvement', value: '0.5-1%' },
-      { label: 'Muscle glucose uptake increase', value: '50%' }
-    ]
-  },
   'cgm-vs-bgm': {
     title: 'CGM vs Blood Glucose Meter: Which Should You Use in 2025?',
     description: 'Complete guide to glucose monitoring devices. Compare CGM systems (Dexcom, Freestyle Libre) vs traditional meters. Reviews, buying guide, and app recommendations.',

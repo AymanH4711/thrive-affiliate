@@ -99,7 +99,7 @@ const defaultRelatedArticles = [
     placement: 'after-verdict'
   },
   {
-    toSlug: 'post-meal-walks',
+    toSlug: 'post-meal-walking-blood-sugar-control',
     toTitle: 'Post‑Meal Walks and Blood Sugar',
     reason: 'How a short walk after meals can help limit the rise in blood sugar.',
     relevanceScore: 0.85,

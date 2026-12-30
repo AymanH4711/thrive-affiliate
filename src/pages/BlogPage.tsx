@@ -98,12 +98,7 @@ const COMING_SOON: Record<BlogCategoryKey, Article[]> = {
   diet: [
     { title: 'Coming Soon: Meal Prep for Blood Sugar Success', excerpt: 'Easy meal prep strategies to stay consistent with your diet plan.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
   ],
-  exercise: [
-    // PostMealWalks.tsx is a real placeholder file discovered dynamically
-    // now (isPublished: false in its own blogMeta) — no invented stand-in
-    // needed here. Add more real entries by giving new files blogMeta with
-    // isPublished: false, not by adding fake objects to this array.
-  ],
+  exercise: [],
   monitoring: [
     // Same — CGMvsBloodGlucoseMeter.tsx is now a real discovered
     // placeholder (isPublished: false), not an invented stand-in.
