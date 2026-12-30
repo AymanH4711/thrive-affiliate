@@ -87,3 +87,27 @@ export interface BlogArticleMeta {
       the "Coming Soon" lock overlay instead of "Read More" on /blog). */
   isPublished?: boolean;
 }
+
+// ============================================================================
+// TOPIC LISTING SYSTEM
+// ============================================================================
+
+// Pattern articles live outside src/pages/blog and export topicMeta instead of
+// blogMeta. category groups cards on /topics; it is deliberately separate from
+// the ArticleLayout disclaimer category, which must be 'pattern-general'.
+export type TopicCategoryKey = 'natural-ways';
+
+export interface TopicArticleMeta {
+  title: string;
+  excerpt: string;
+  readTime: string;
+  image: string;
+  /** Optional smaller listing-page image. TopicsPage uses thumbnail ?? image. */
+  thumbnail?: string;
+  /** Explicit static route, e.g. '/topics/natural-ways-example'. */
+  path: string;
+  /** Listing category used by TopicsPage; not a generated Target/Audience value. */
+  category: TopicCategoryKey;
+  /** Defaults to true when omitted; false renders a Coming Soon card. */
+  isPublished?: boolean;
+}

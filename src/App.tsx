@@ -60,6 +60,7 @@ import BestSupplementStackingForType2DiabetesScienceBackeArticle from "./pages/b
 // BlogArticlePage is the fallback for any article not given its own route
 import BlogArticlePage from "./pages/BlogArticlePage";
 import BlogPage from "./pages/BlogPage";
+import TopicsPage from "./pages/TopicsPage";
 
 const AboutPage        = lazy(() => import("./pages/AboutPage"));
 const ResourcesPage     = lazy(() => import("./pages/ResourcesPage"));
@@ -140,6 +141,8 @@ export function AppShell() {
               <Route path="/"          element={<HomePage />} />
               <Route path="/about"     element={<AboutPage />} />
               <Route path="/blog"      element={<BlogPage />} />
+              {/* Pattern articles use explicit static /topics/<slug> routes as they are added. */}
+              <Route path="/topics"    element={<TopicsPage />} />
               <Route path="/resources" element={<ResourcesPage />} />
 
               {/* ── Blog: Prediabetes Support ──────────────────────────────── */}

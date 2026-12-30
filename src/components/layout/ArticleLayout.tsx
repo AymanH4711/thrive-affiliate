@@ -46,9 +46,13 @@ import {
   LifestyleMedicalDisclaimerCompact,
   LifestyleAffiliateDisclaimerProductCompact,
 } from '@/components/disclaimers/LifestyleDisclaimers';
+import {
+  PatternMedicalDisclaimerCompact,
+  PatternAffiliateDisclaimerProductCompact,
+} from '@/components/disclaimers/PatternDisclaimers';
 import { StickyAffiliateCTA } from '@/components/conversion/StickyAffiliateCTA';
 
-export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'supplement';
+export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'supplement' | 'pattern-general';
 
 const disclaimersByCategory: Record<
   DisclaimerCategory,
@@ -58,10 +62,17 @@ const disclaimersByCategory: Record<
   diet:       { top: DietMedicalDisclaimerCompact,        bottom: DietAffiliateDisclaimerProductCompact },
   device:     { top: DeviceMedicalDisclaimerCompact,      bottom: DeviceAffiliateDisclaimerProductCompact },
   lifestyle:  { top: LifestyleMedicalDisclaimerCompact,    bottom: LifestyleAffiliateDisclaimerProductCompact },
+  'pattern-general': { top: PatternMedicalDisclaimerCompact, bottom: PatternAffiliateDisclaimerProductCompact },
 };
 
 function CategoryDisclaimer({ category, position }: { category: DisclaimerCategory; position: 'top' | 'bottom' }) {
-  const Component = disclaimersByCategory[category][position];
+  // Keep runtime values safe even if JavaScript or imported data bypasses the
+  // TypeScript union. Unknown categories fall back to the existing lifestyle
+  // disclaimer instead of throwing while reading `top` or `bottom`.
+  const entry = Object.prototype.hasOwnProperty.call(disclaimersByCategory, category)
+    ? disclaimersByCategory[category]
+    : disclaimersByCategory.lifestyle;
+  const Component = entry[position] ?? entry.top;
   return <Component />;
 }
 
@@ -70,7 +81,14 @@ const categoryLabels: Record<DisclaimerCategory, string> = {
   diet: 'Nutrition',
   device: 'Devices & Monitoring',
   lifestyle: 'Lifestyle',
+  'pattern-general': 'Pattern Guides',
 };
+
+function getCategoryLabel(category: DisclaimerCategory): string {
+  return Object.prototype.hasOwnProperty.call(categoryLabels, category)
+    ? categoryLabels[category]
+    : categoryLabels.lifestyle;
+}
 
 export interface ArticleLayoutSEOProps {
   title: string;
@@ -304,7 +322,7 @@ export function ArticleLayout({
         <article className={`max-w-4xl mx-auto px-6 py-16 ${affiliateCTA ? 'pb-28' : ''}`}>
           <header className="mb-12">
             <span className="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full mb-4">
-              {categoryLabels[category]}
+              {getCategoryLabel(category)}
             </span>
             <h1
               className="text-5xl md:text-6xl font-bold mb-6 leading-tight pb-3"
