@@ -1,12 +1,12 @@
 // ThriveHealth360 — manually revised article (2026-12-30)
 // Replaces the auto-generated version; pending clinical sign-off.
+// Review log, citation verification, and open items: docs/content-reviews/post-meal-walking-2026-12-30.md
 //
 // ── TODO BEFORE PUBLISH ──
 // 1. Add a real author + qualified medical reviewer byline (placeholder below).
-// 2. Close the schema gap reported during integration (Article + FAQPage JSON-LD).
 //
 // Images live in public/images/blog/post-meal-walking-blood-sugar-control/ :
-//   hero.webp, benefits.webp, precautions.webp (thumbnail uses hero.webp)
+//   hero.webp, benefits.webp, precautions.webp, thumb.webp
 import React, { useState } from 'react';
 import { ArticleLayout } from '@/components/layout/ArticleLayout';
 import type { BlogArticleMeta } from '@/data/types';
@@ -86,7 +86,7 @@ const articleContent: ArticleContent = {
 <p>This table is an example, not a prescription. NIDDK recommends at least 150 minutes of moderate-intensity activity per week for adults with diabetes — three 10-minute walks a day covers a substantial share of that (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes" target="_blank" rel="noopener" title="Managing Diabetes">NIDDK, 2023</a>).</p>
 <h3><strong>Safety first: if you take insulin or sulfonylureas</strong></h3>
 <p>Physical activity can lower blood glucose during the walk and for hours afterward — up to 24 hours (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). Check your glucose before walking (and during or after if your care team advises), carry a fast-acting carbohydrate such as glucose tablets or a juice box, and ask whether you need a snack or medication adjustment (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). For insulin users, ADA guidance suggests taking 15–30 g of fast-acting carbohydrate before starting activity if pre-exercise glucose is below 90 mg/dL; your own team may set a different personal threshold (<a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/27926890/" target="_blank" rel="noopener" title="Physical Activity/Exercise and Diabetes: A Position Statement of the American Diabetes Association">ADA position statement, 2016</a>).</p>
-<p><strong>If your glucose is below 70 mg/dL — or below your personal target — treat it before you walk:</strong> take 15–20 grams of fast-acting carbohydrate right away (for example, 4 glucose tablets or ½ cup / 4 oz of regular fruit juice), wait 15 minutes, and recheck. Repeat until you are back in range (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). Fast-acting carbohydrate is the recommended first-line treatment; a low-carbohydrate snack is not reliable for rapid correction. If your next meal is more than an hour away, have a snack — such as crackers or a piece of fruit — to keep glucose in range (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). If you take a medicine that slows carbohydrate digestion (such as acarbose), use glucose tablets or gel specifically — other carbohydrate sources won't raise glucose quickly enough (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>).</p>`,
+<p><strong>If your glucose is below 70 mg/dL — or below your personal target — treat it before you walk:</strong> take 15–20 grams of fast-acting carbohydrate right away (for example, 4 glucose tablets or ½ cup / 4 oz of regular fruit juice), wait 15 minutes, and recheck. Repeat until you are back in range (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). If your next meal is more than an hour away, have a snack — such as crackers or a piece of fruit — to keep glucose in range (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>). If you take a medicine that slows carbohydrate digestion — such as acarbose (<a class="cite" href="https://medlineplus.gov/druginfo/meds/a696015.html" target="_blank" rel="noopener" title="Acarbose">MedlinePlus, 2026</a>) — use glucose tablets or gel specifically; other carbohydrate sources won't raise glucose quickly enough (<a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener" title="Low Blood Glucose (Hypoglycemia)">NIDDK, 2021</a>).</p>`,
       actionTip: "Keep walking shoes by the door and glucose tablets in your pocket or bag.",
       image: null
     },
@@ -147,7 +147,7 @@ const articleContent: ArticleContent = {
 <tr class="tbl-row-odd"><td class="tbl-td">Weight loss (if at risk)</td><td class="tbl-td">Losing 5–7% of starting weight may prevent or delay type 2 diabetes</td><td class="tbl-td"><a class="cite" href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes" target="_blank" rel="noopener" title="Preventing Type 2 Diabetes">NIDDK, 2016</a></td></tr>
 <tr class="tbl-row-even"><td class="tbl-td">Metformin (prescribed)</td><td class="tbl-td">Lowers glucose from food and from the liver; improves the body's response to insulin</td><td class="tbl-td"><a class="cite" href="https://medlineplus.gov/druginfo/meds/a696005.html" target="_blank" rel="noopener" title="Metformin">MedlinePlus, 2026</a></td></tr>
 </tbody></table></div>
-<p>These options act on different parts of the problem and are usually combined rather than chosen between. One honest caveat: none of the sources cited here establishes that post-meal walking lowers HbA1c over months — be skeptical of any source promising a specific HbA1c drop from walking alone. Bring this comparison to your next appointment and ask which mix fits your goals.</p>`,
+<p>These options act on different parts of the problem and are usually combined rather than chosen between. One honest caveat: none of the sources cited here establishes a long-term HbA1c reduction from post-meal walking — be skeptical of any source promising a specific HbA1c drop from walking alone. Bring this comparison to your next appointment and ask which mix fits your goals.</p>`,
       actionTip: "Bring this table to your next appointment and ask which combination fits your goals.",
       image: null
     },
@@ -306,6 +306,15 @@ const citations: Citation[] = [
     status: "verified"
   },
   {
+    id: "MedlinePlus2026Acarbose",
+    authors: "MedlinePlus, US National Library of Medicine",
+    year: 2026,
+    title: "Acarbose",
+    journal: "MedlinePlus Drug Information",
+    url: "https://medlineplus.gov/druginfo/meds/a696015.html",
+    status: "verified"
+  },
+  {
     id: "IDF2025",
     authors: "International Diabetes Federation",
     year: 2025,
@@ -327,9 +336,13 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         image: "/images/blog/post-meal-walking-blood-sugar-control/hero.webp",
         url: "/blog/post-meal-walking-blood-sugar-control",
         articleType: "educational",
+        lastUpdated: "2026-12-30",
       }}
       category="lifestyle"
       title="Post-Meal Walking for Blood Sugar Control: Evidence-Based Guide"
+      readTime="7 min read"
+      publishedDate="2026-12-30"
+      referencesCount={citations.length}
     >
       <figure style={{ marginBottom: "2rem", borderRadius: "0.75rem", overflow: "hidden", boxShadow: "0 4px 14px rgba(0,0,0,.08)" }}>
         <img src="/images/blog/post-meal-walking-blood-sugar-control/hero.webp" alt="A dinner plate with vegetables, grilled fish and brown rice, with a blood glucose meter" width={800} height={480} loading="eager" style={{ width: "100%", height: "auto", display: "block", aspectRatio: "5/3", objectFit: "cover" }} />
@@ -376,7 +389,8 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
         <AdvisorModeBox
           title="Clinical Advisor Summary"
           evidence="limited"
-          summary="Moderate for post-meal glucose spikes; low/insufficient for HbA1c and cardiovascular outcomes. Easy 10–15-minute walks after meals blunt same-day glucose rises (randomized trials + two meta-analyses; small, short studies). If you take insulin or sulfonylureas, check glucose before walking and carry fast-acting carbohydrate."
+          summary="Limited overall: moderate-quality evidence that 10–15-minute walks after meals blunt same-day glucose spikes (randomized trials + two meta-analyses; small, short studies); low/insufficient evidence for HbA1c and cardiovascular outcomes. If you take insulin or sulfonylureas, check glucose before walking and carry fast-acting carbohydrate."
+          caveats={["Results are not uniform: one randomized trial in older adults at cardiovascular risk found no benefit over rest."]}
         />
       </div>
       {articleContent.sections.map((sec, idx) => (
@@ -431,7 +445,7 @@ export const blogMeta: BlogArticleMeta = {
   excerpt: "Short walks after eating are one of the best-studied ways to blunt post-meal glucose spikes. What the trials show, how to start, and how to stay safe.",
   readTime: "7 min read",
   image: "/images/blog/post-meal-walking-blood-sugar-control/hero.webp",
-  thumbnail: "/images/blog/post-meal-walking-blood-sugar-control/hero.webp", // thumb.webp was never generated; reuse hero or create a real thumbnail
+  thumbnail: "/images/blog/post-meal-walking-blood-sugar-control/thumb.webp",
   path: "/blog/post-meal-walking-blood-sugar-control",
   category: "exercise",
 };
