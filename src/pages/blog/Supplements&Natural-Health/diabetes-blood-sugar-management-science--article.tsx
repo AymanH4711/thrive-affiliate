@@ -293,7 +293,7 @@ const DiabetesBloodSugarManagementScienceBackedBenefitsHArticle: React.FC = () =
       <div className="mb-10">
         <AdvisorModeBox
           title="Clinical Advisor Summary"
-          evidence="moderate" // starting default — review per-article before publishing
+          evidence="moderate" // TODO-REVIEW-EVIDENCE: review whether "moderate" is the right rating for this article's evidence before publishing
           summary={articleContent.keyTakeaways[0] || articleContent.intro.replace(/<[^>]+>/g, "").slice(0, 200)}
         />
       </div>

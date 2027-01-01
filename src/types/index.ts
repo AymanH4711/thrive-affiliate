@@ -28,6 +28,8 @@ export enum ArticleType {
 // article files (via the pSEO tool's .tsx export) already pass this as a
 // plain lowercase string, e.g.:
 //   <AdvisorModeBox evidence="moderate" ... />
+// New articles should include a TODO-REVIEW-EVIDENCE comment on the evidence
+// prop until a human has confirmed the rating.
 // A numeric/named enum would require EvidenceStrength.Moderate at every call
 // site and break every already-exported article. This type just gives that
 // existing string prop compile-time safety without changing how it's used.

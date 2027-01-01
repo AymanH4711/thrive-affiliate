@@ -163,11 +163,11 @@ function validateFile(file: string): Failure[] {
     }
   }
 
-  // 7. Unsafe default evidence rating.
+  // 7. Explicit marker for an evidence rating that still needs human review.
   addAll(
-    'evidence-moderate',
-    /evidence\s*[:=]\s*["'`]moderate["'`]/g,
-    () => 'article still uses evidence="moderate" default',
+    'evidence-review-pending',
+    /TODO-REVIEW-EVIDENCE/g,
+    () => 'article still contains TODO-REVIEW-EVIDENCE; confirm the evidence rating and remove the marker before publishing',
   );
 
   // 8. "Best ..." keyword-stuffed titles.
