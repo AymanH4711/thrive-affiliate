@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, AlertCircle, ClipboardList, Heart, Zap, ShieldCheck, Activity } from 'lucide-react';
+import { ArrowRight, CheckCircle, AlertCircle, Heart, Zap, ShieldCheck, Activity } from 'lucide-react';
 import { SEO } from "@/components/seo/SEO";
 
 export default function GeneralWellnessCategory() {
@@ -19,9 +19,9 @@ export default function GeneralWellnessCategory() {
 
   // NOTE: "products" here is a broader category than the other three pages —
   // it can hold supplements, guides, or programs. It currently lists one
-  // spreadsheet tool and one digital guide. The Diabetes Solution Kit
-  // guide (formerly "Fix Blood Sugar") moved to Blood Sugar Support —
-  // see BloodSugarSupportCategory.tsx.
+  // digital guide. The Diabetes Solution Kit guide (formerly "Fix Blood Sugar")
+  // moved to Blood Sugar Support — see BloodSugarSupportCategory.tsx.
+  // A previously listed spreadsheet tool card was removed on 2027-01-01.
   const categoryData = {
     id: 'general-wellness',
     name: 'General Wellness Resources',
@@ -39,21 +39,6 @@ export default function GeneralWellnessCategory() {
     // and the card first, since a mismatch or an AVOID-flagged product has
     // reached the shop page before without this check.
     products: [
-      {
-        id: "diabetes-self-tracking-pos",
-        name: "Diabetes Self-Tracking Personal Operating System",
-        type: "spreadsheet" as const,
-        tagline: "Digital Spreadsheet for Personal Tracking & Awareness — $899",
-        description: "A downloadable Excel/Google Sheets system for logging diabetes-related lifestyle data in one place, with automatic weekly and monthly summary dashboards. This is a self-tracking tool for personal awareness only — it does not provide medical advice, diagnosis, or treatment.",
-        benefits: [
-          "Daily tracking sheets plus automatic weekly/monthly summaries",
-          "Works in Microsoft Excel or Google Sheets — no app or subscription",
-          "One-time payment, no subscription — check the seller's refund terms on the checkout page before you buy"
-        ],
-        creator: "Independent creator (Digistore24 marketplace)",
-        affiliateLink: "https://www.checkout-ds24.com/redir/665557/Ayman_Hathoot/",
-        icon: ClipboardList
-      },
       {
         id: "metabolic-health-habit-dashboard",
         name: "Metabolic Health Habit Dashboard",
@@ -167,7 +152,7 @@ export default function GeneralWellnessCategory() {
 
         {/* PRODUCTS GRID */}
         <div className="container mx-auto px-4 py-16">
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto items-stretch">
+          <div className={`grid gap-8 mx-auto items-stretch ${categoryData.products.length === 1 ? 'max-w-xl' : 'md:grid-cols-2 max-w-4xl'}`}>
             {categoryData.products.map((product) => (
               <div
                 key={product.id}
@@ -180,10 +165,10 @@ export default function GeneralWellnessCategory() {
                       <product.icon className="w-6 h-6" />
                     </div>
                     {/* No star rating shown — we don't have a genuine third-party
-                        rating for either product, and fabricating one isn't worth
+                        rating for this product, and fabricating one isn't worth
                         the small visual polish it would add. */}
                     <div className="flex items-center gap-1 bg-gray-50 px-2 py-1 rounded text-xs font-bold text-gray-600 border border-gray-200">
-                      {product.type === 'spreadsheet' ? 'Digital Spreadsheet' : 'Digital Guide'}
+                      Digital Guide
                     </div>
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 mb-1">{product.name}</h3>
@@ -210,7 +195,7 @@ export default function GeneralWellnessCategory() {
                   </div>
 
                   <div className="mt-auto pt-6 border-t border-gray-100">
-                    <div className="text-xs text-gray-500 mb-1">{product.type === 'spreadsheet' ? 'Sold via:' : 'Created By:'}</div>
+                    <div className="text-xs text-gray-500 mb-1">Created By:</div>
                     <div className="font-semibold text-gray-900 mb-4 flex items-center gap-1">
                       <ShieldCheck className={`w-4 h-4 ${colors.icon}`} />
                       {product.creator}
@@ -221,7 +206,7 @@ export default function GeneralWellnessCategory() {
                       rel="noopener noreferrer sponsored"
                       className={`flex items-center justify-center gap-2 w-full bg-gray-900 text-white font-bold py-3 rounded-xl transition-colors shadow-lg shadow-gray-200 ${colors.button}`}
                     >
-                      {product.type === 'spreadsheet' ? 'Get It Now' : "See What's Inside"}
+                      See What's Inside
                       <ArrowRight className="w-4 h-4" />
                     </a>
                   </div>

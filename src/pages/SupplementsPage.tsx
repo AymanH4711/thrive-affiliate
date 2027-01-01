@@ -63,8 +63,8 @@ export default function SupplementsPage() {
       description: 'Structured, self-directed guides and tools to support your blood sugar management alongside your care team',
       icon: ShieldCheck,
       color: 'teal',
-      productCount: 2,
-      products: ['Diabetes Self-Tracking Personal Operating System', 'Metabolic Health Habit Dashboard'],
+      productCount: 1,
+      products: ['Metabolic Health Habit Dashboard'],
       pillarLink: '/natural-blood-sugar',
       pillarName: 'Natural Blood Sugar Control',
       bestFor: 'A structured starting point to bring to your own care team'
