@@ -199,7 +199,7 @@ export default function ContactPage() {
                   <div>
                     <h4 className="font-bold text-amber-900 mb-1 text-sm">Medical Safety Notice</h4>
                     <p className="text-xs text-amber-800 leading-relaxed">
-                      ThriveHealth360 provides general educational content only. It is <strong>not a substitute for professional medical advice, diagnosis, or treatment</strong>. Our team are not licensed medical professionals. Content has not been evaluated by the FDA, MHRA, TGA, or Health Canada and is not intended to diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare provider before making any health decisions.
+                      ThriveHealth360 provides general educational content only. It is <strong>not a substitute for professional medical advice, diagnosis, or treatment</strong>. Our team is not licensed medical professionals. Content has not been evaluated by the FDA, MHRA, TGA, or Health Canada and is not intended to diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare provider before making any health decisions.
                     </p>
                     <p className="text-xs text-amber-900 font-bold mt-2">
                       🚨 For medical emergencies: call <strong>999</strong> (UK) · <strong>911</strong> (US/CA) · <strong>000</strong> (AU) · or your local emergency number immediately.

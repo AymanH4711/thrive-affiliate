@@ -109,7 +109,7 @@ const AboutPage: React.FC = () => {
                   data started.
                 </p>
                 <div className="bg-amber-50 border border-amber-200 rounded-xl px-4 py-3 mb-4 text-sm text-amber-800 leading-relaxed">
-                  <strong>Editorial Note:</strong> Ayman and the ThriveHealth360 team are not licensed medical
+                  <strong>Editorial Note:</strong> Ayman and the ThriveHealth360 team is not licensed medical
                   professionals (MD, RD, or equivalent). Ayman's story reflects his personal experience, not
                   medical advice — individual results vary, and no outcome is guaranteed. All content is for
                   informational purposes only. Please consult a qualified healthcare provider for personal
@@ -303,7 +303,7 @@ const AboutPage: React.FC = () => {
         {/* Last Updated & Contact */}
         <section className="py-6 bg-white border-t border-gray-100">
           <div className="container mx-auto px-6 max-w-3xl text-center">
-            <p className="text-sm text-gray-500 mb-2">Last updated: September 2026</p>
+            <p className="text-sm text-gray-500 mb-2">Last updated: December 2026</p>
             <p className="text-sm text-gray-600">
               Questions, corrections, or feedback? Reach us through our{' '}
               <Link to="/contact" className="text-emerald-600 font-semibold hover:text-emerald-700">

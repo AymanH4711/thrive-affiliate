@@ -389,7 +389,7 @@ const PostMealWalkingBloodSugarControlArticle: React.FC = () => {
           {`, ${AUTHOR_ROLE} — ThriveHealth360 · Updated December 30, 2026`}
         </p>
         <p className="text-sm text-gray-600 leading-relaxed">
-          {"Our team are not licensed medical professionals. This guide cites NIDDK, ADA, and peer-reviewed trials and does not replace your care team's advice. See our "}
+          {"Our team is not licensed medical professionals. This guide cites NIDDK, ADA, and peer-reviewed trials and does not replace your care team's advice. See our "}
           <Link
             to={ABOUT_URL}
             className="text-emerald-700 underline decoration-emerald-300 underline-offset-2 hover:text-emerald-800"
