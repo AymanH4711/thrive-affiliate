@@ -52,7 +52,7 @@ import {
 } from '@/components/disclaimers/PatternDisclaimers';
 import { StickyAffiliateCTA } from '@/components/conversion/StickyAffiliateCTA';
 
-export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'supplement' | 'pattern-general';
+export type DisclaimerCategory = 'device' | 'diet' | 'lifestyle' | 'sleep' | 'supplement' | 'pattern-general';
 
 const disclaimersByCategory: Record<
   DisclaimerCategory,
@@ -62,6 +62,7 @@ const disclaimersByCategory: Record<
   diet:       { top: DietMedicalDisclaimerCompact,        bottom: DietAffiliateDisclaimerProductCompact },
   device:     { top: DeviceMedicalDisclaimerCompact,      bottom: DeviceAffiliateDisclaimerProductCompact },
   lifestyle:  { top: LifestyleMedicalDisclaimerCompact,    bottom: LifestyleAffiliateDisclaimerProductCompact },
+  sleep:      { top: LifestyleMedicalDisclaimerCompact,    bottom: LifestyleAffiliateDisclaimerProductCompact },
   'pattern-general': { top: PatternMedicalDisclaimerCompact, bottom: PatternAffiliateDisclaimerProductCompact },
 };
 
@@ -81,6 +82,7 @@ const categoryLabels: Record<DisclaimerCategory, string> = {
   diet: 'Nutrition',
   device: 'Devices & Monitoring',
   lifestyle: 'Lifestyle',
+  sleep: 'Sleep',
   'pattern-general': 'Pattern Guides',
 };
 

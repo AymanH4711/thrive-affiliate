@@ -57,6 +57,7 @@ import FiveWarningSignsPrediabetes from "./pages/blog/Featured-Article/5WarningS
 import BestSupplementStackingForType2DiabetesScienceBackeArticle from "./pages/blog/Supplements&Natural-Health/best-supplement-stacking-for-type-2-diab-article";
 import BestDiabetesSupplementStackingForBloodSugarControlArticle from "./pages/blog/Supplements&Natural-Health/BestDiabetesSupplementStackingForBloodSugarControlArticle";
 
+import SleepQualityAndType2DiabetesScienceBackedGuideArticle from "./pages/blog/Sleep&Stress-Management/SleepQualityAndType2DiabetesScienceBackedGuideArticle";
 // BlogArticlePage is the fallback for any article not given its own route
 import BlogArticlePage from "./pages/BlogArticlePage";
 import BlogPage from "./pages/BlogPage";
@@ -200,6 +201,7 @@ export function AppShell() {
               />
 
               {/* ── Blog: Sleep & Stress Management ─────────────────────────── */}
+              <Route path="/blog/sleep-quality-and-type-2-diabetes-science-backed-guide" element={<SleepQualityAndType2DiabetesScienceBackedGuideArticle />} />
               {/* <Route path="/blog/sleep-blood-sugar" element={<SleepBloodSugar />} /> */}
 
               {/* ── Blog: Featured Article ─────────────────────────────────── */}
