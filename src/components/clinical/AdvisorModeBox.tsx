@@ -1,7 +1,7 @@
 // src/components/clinical/AdvisorModeBox.tsx
 import { ShieldCheck, AlertTriangle, Info } from 'lucide-react';
 
-type EvidenceLevel = 'strong' | 'moderate' | 'limited' | 'emerging';
+type EvidenceLevel = 'strong' | 'moderate' | 'limited' | 'emerging' | 'mixed';
 
 interface AdvisorModeBoxProps {
   title: string;
@@ -57,6 +57,16 @@ const evidenceConfig: Record<EvidenceLevel, {
     headerBg: 'bg-purple-100',
     iconColor: 'text-purple-700',
     labelBg: 'bg-purple-600',
+    labelText: 'text-white',
+    Icon: Info,
+  },
+  mixed: {
+    label: 'Mixed Evidence',
+    bgColor: 'bg-slate-50',
+    borderColor: 'border-slate-300',
+    headerBg: 'bg-slate-100',
+    iconColor: 'text-slate-700',
+    labelBg: 'bg-slate-600',
     labelText: 'text-white',
     Icon: Info,
   },

@@ -188,8 +188,12 @@ export function AppShell() {
 
               {/* ── NEW: Best Supplement Stacking for Type 2 Diabetes ── */}
               <Route
-                path="/blog/best-supplement-stacking-for-type-2-diabetes-science-backed-"
+                path="/blog/best-supplement-stacking-for-type-2-diabetes-science-backed"
                 element={<BestSupplementStackingForType2DiabetesScienceBackeArticle />}
+              />
+              <Route
+                path="/blog/best-supplement-stacking-for-type-2-diabetes-science-backed-"
+                element={<Navigate to="/blog/best-supplement-stacking-for-type-2-diabetes-science-backed" replace />}
               />
 
               {/* ── Blog: Sleep & Stress Management ─────────────────────────── */}
