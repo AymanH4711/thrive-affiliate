@@ -13,6 +13,7 @@
     "install-deps": "pnpm install",
     "test": "node scripts/check-sitemap.mjs",
     "test:sitemap": "node scripts/check-sitemap.mjs",
+    "validate:articles": "node --experimental-strip-types scripts/validate-articles.ts",
     "audit:metadata": "node scripts/audit-metadata-leaks.mjs"
   },
   "dependencies": {
