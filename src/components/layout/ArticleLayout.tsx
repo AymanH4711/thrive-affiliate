@@ -352,7 +352,7 @@ export function ArticleLayout({
 
             {(author || reviewedBy || lastReviewed) && (
               <p className="text-sm text-gray-600 mb-2">
-                {author && <>By {author}</>}
+                {author && <>Written by {author}</>}
                 {reviewedBy && <>{author ? ' · ' : ''}Reviewed by {reviewedBy}</>}
                 {lastReviewed && <>{author || reviewedBy ? ' · ' : ''}Last reviewed {lastReviewed}</>}
               </p>
