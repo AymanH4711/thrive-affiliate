@@ -104,7 +104,6 @@ const COMING_SOON: Record<BlogCategoryKey, Article[]> = {
     // placeholder (isPublished: false), not an invented stand-in.
   ],
   supplements: [
-    { title: 'Coming Soon: Supplement Stacking for Maximum Results', excerpt: 'How to combine supplements safely for enhanced glucose control.', readTime: 'Coming soon', path: '#', image: '/images/og-default.png', isPublished: false },
   ],
   sleep: [
     // Same — SleepBloodSugar.tsx is now a real discovered placeholder

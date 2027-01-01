@@ -55,6 +55,7 @@ import FiveWarningSignsPrediabetes from "./pages/blog/Featured-Article/5WarningS
 
 // ── NEW articles ──────────────────────────────────────────────────────────────
 import BestSupplementStackingForType2DiabetesScienceBackeArticle from "./pages/blog/Supplements&Natural-Health/best-supplement-stacking-for-type-2-diab-article";
+import BestDiabetesSupplementStackingForBloodSugarControlArticle from "./pages/blog/Supplements&Natural-Health/BestDiabetesSupplementStackingForBloodSugarControlArticle";
 
 // BlogArticlePage is the fallback for any article not given its own route
 import BlogArticlePage from "./pages/BlogArticlePage";
@@ -169,6 +170,8 @@ export function AppShell() {
               <Route path="/blog/berberine-vs-metformin" element={<BerberineVsMetformin />} />
               <Route path="/blog/berberine-metformin" element={<Navigate to="/blog/berberine-vs-metformin" replace />} />
               <Route path="/blog/ceylon-cinnamon-diabetes" element={<ComingSoon title="Ceylon Cinnamon for Diabetes — Coming Soon" />} />
+              <Route path="/blog/best-diabetes-supplement-stacking-for-blood-sugar-control" element={<BestDiabetesSupplementStackingForBloodSugarControlArticle />} />
+              <Route path="/blog/best-diabetes-supplement-stacking-for-blood-sugar-control-sc" element={<Navigate to="/blog/best-diabetes-supplement-stacking-for-blood-sugar-control" replace />} />
 
               {/* GlucoTrust article */}
               <Route
