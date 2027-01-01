@@ -43,12 +43,12 @@ export default function GeneralWellnessCategory() {
         id: "diabetes-self-tracking-pos",
         name: "Diabetes Self-Tracking Personal Operating System",
         type: "spreadsheet" as const,
-        tagline: "Digital Spreadsheet for Personal Tracking & Awareness — $8",
+        tagline: "Digital Spreadsheet for Personal Tracking & Awareness — $899",
         description: "A downloadable Excel/Google Sheets system for logging diabetes-related lifestyle data in one place, with automatic weekly and monthly summary dashboards. This is a self-tracking tool for personal awareness only — it does not provide medical advice, diagnosis, or treatment.",
         benefits: [
           "Daily tracking sheets plus automatic weekly/monthly summaries",
           "Works in Microsoft Excel or Google Sheets — no app or subscription",
-          "60-day money-back guarantee, one-time $8 payment"
+          "One-time payment, no subscription — check the seller's refund terms on the checkout page before you buy"
         ],
         creator: "Independent creator (Digistore24 marketplace)",
         affiliateLink: "https://www.checkout-ds24.com/redir/665557/Ayman_Hathoot/",
@@ -63,7 +63,7 @@ export default function GeneralWellnessCategory() {
         benefits: [
           "Nine daily habits built from published diabetes-prevention trials",
           "Includes protein and eating-window calculators",
-          "Free online edition included, 60-day money-back guarantee"
+          "Free online edition included — check the seller's refund terms on the checkout page before you buy"
         ],
         creator: "Health Secrets Editorial Team",
         affiliateLink: "https://healthsecrets.com/products/metabolic-health-habit-dashboard?aff=Ayman_Hathoot",
